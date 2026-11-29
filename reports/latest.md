@@ -1,6 +1,6 @@
 # 100-Bagger Scan
 
-_2026-11-22 14:20 UTC — 2101 filers examined, 1346 cleared the gates._
+_2026-11-29 15:21 UTC — 2100 filers examined, 1346 cleared the gates._
 
 **This is a reading list, not a recommendation.** The scan answers only the 
 questions SEC XBRL can answer. It cannot tell you whether you understand the 
@@ -13,7 +13,7 @@ it wanted to.
 
 ### CAMT — CAMTEK LTD
 
-`score 100%` · `coverage 96%` · $4,088m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001109138&type=10-K)
+`score 100%` · `coverage 96%` · $4,545m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001109138&type=10-K)
 
 **Passed (21)**
 - `2.1` ROIC avg 48.0%, min 25.8% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25,7 +25,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 21% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 44.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.60x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.18 (P/E 52.0 ÷ EPS growth 44%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.32 (P/E 57.8 ÷ EPS growth 44%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 44.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 153,245,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.5` interest coverage after a 30% revenue decline = 1624.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -36,14 +36,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 85% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -6.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 10% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 60,567,431 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 57,717,384 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### NVMI — NOVA LTD.
 
-`score 100%` · `coverage 88%` · $8,223m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001109345&type=10-K)
+`score 100%` · `coverage 88%` · $8,984m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001109345&type=10-K)
 
 **Passed (19)**
 - `2.1` ROIC avg 121.6%, min 44.4% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -54,7 +54,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 10% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 1269.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.38x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.05 (P/E 60.3 ÷ EPS growth 1269%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.05 (P/E 65.9 ÷ EPS growth 1269%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 1269.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = 34.5x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -64,7 +64,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 90% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +2.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 144,089,956 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 132,700,477 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -73,7 +73,7 @@ it wanted to.
 
 ### IGIC — International General Insurance Holdings Ltd.
 
-`score 100%` · `coverage 72%` · $1,019m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001794338&type=10-K)
+`score 100%` · `coverage 72%` · $1,057m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001794338&type=10-K)
 
 **Passed (15)**
 - `2.5` revenue CAGR 19.4% — near Mayer's band (SOURCED: Mayer)
@@ -81,7 +81,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 62.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.14 (P/E 8.6 ÷ EPS growth 63%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.14 (P/E 8.9 ÷ EPS growth 63%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 62.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -90,7 +90,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 204% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,818,609 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,816,851 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -103,14 +103,14 @@ it wanted to.
 
 ### UVSP — UNIVEST FINANCIAL Corp
 
-`score 100%` · `coverage 68%` · $1,043m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000102212&type=10-K)
+`score 100%` · `coverage 68%` · $1,066m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000102212&type=10-K)
 
 **Passed (14)**
 - `2.10` FCF ÷ net income (3y) = 118% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 2% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 14.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.01 (P/E 14.7 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.03 (P/E 15.0 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 14.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 375,000 due within 3 years vs 401,850,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -119,7 +119,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 113% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,700,639 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,620,919 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -133,13 +133,13 @@ it wanted to.
 
 ### HAFC — HANMI FINANCIAL CORP
 
-`score 100%` · `coverage 60%` · $898m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001109242&type=10-K)
+`score 100%` · `coverage 60%` · $924m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001109242&type=10-K)
 
 **Passed (12)**
 - `2.10` FCF ÷ net income (3y) = 123% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 23.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.47 (P/E 11.2 ÷ EPS growth 24%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.49 (P/E 11.5 ÷ EPS growth 24%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 23.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count -1.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -147,7 +147,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 128% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,602,813 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,328,827 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -163,7 +163,7 @@ it wanted to.
 
 ### BOW — Bowhead Specialty Holdings Inc.
 
-`score 100%` · `coverage 56%` · $1,128m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002002473&type=10-K)
+`score 100%` · `coverage 56%` · $1,122m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002002473&type=10-K)
 
 **Passed (11)**
 - `2.10` FCF ÷ net income (3y) = 1130% (need ≥ 80%) — SOURCED: Smith
@@ -176,7 +176,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 1130% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,009,457 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,411,285 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -206,7 +206,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 140% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 58,522,338 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 58,670,218 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -223,7 +223,7 @@ it wanted to.
 
 ### EP — EMPIRE PETROLEUM CORP
 
-`score 100%` · `coverage 52%` · $109m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000887396&type=10-K)
+`score 100%` · `coverage 52%` · $132m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000887396&type=10-K)
 
 **Passed (10)**
 - `2.5` revenue CAGR 16.6% — near Mayer's band (SOURCED: Mayer)
@@ -235,7 +235,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -14.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 86,130 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 87,532 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -253,7 +253,7 @@ it wanted to.
 
 ### CURB — Curbline Properties Corp.
 
-`score 100%` · `coverage 52%` · $3,458m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002027317&type=10-K)
+`score 100%` · `coverage 52%` · $3,574m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002027317&type=10-K)
 
 **Passed (10)**
 - `2.10` FCF ÷ net income (3y) = 192% (need ≥ 80%) — SOURCED: Smith
@@ -265,7 +265,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 192% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 36,790,542 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 36,439,946 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -283,7 +283,7 @@ it wanted to.
 
 ### PAYC — Paycom Software, Inc.
 
-`score 98%` · `coverage 100%` · $10,882m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590955&type=10-K)
+`score 98%` · `coverage 100%` · $11,058m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590955&type=10-K)
 
 **Failed (1)**
 - `7.2` receivables growing +34.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
@@ -298,7 +298,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 33.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.31x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.95 (P/E 31.9 ÷ EPS growth 34%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.96 (P/E 32.4 ÷ EPS growth 34%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 33.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 263,225,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 5,325,000 due within 3 years vs 1,171,200,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -309,11 +309,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 7.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 86% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 148,950,932 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 152,439,853 (need ≥ 50,000) — JUDGMENT threshold
 
 ### PSIG — PS International Group Ltd.
 
-`score 97%` · `coverage 68%` · $58m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001997201&type=10-K)
+`score 97%` · `coverage 68%` · $60m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001997201&type=10-K)
 
 **Failed (1)**
 - `2.11` gross margin = 9% (need ≥ 35%) — JUDGMENT threshold
@@ -331,7 +331,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 118% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -80.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,094,688 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,381,275 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -361,7 +361,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 134% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -84.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,495,500 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,733,875 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -377,7 +377,7 @@ it wanted to.
 
 ### ITRN — Ituran Location & Control Ltd.
 
-`score 94%` · `coverage 96%` · $880m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001337117&type=10-K)
+`score 94%` · `coverage 96%` · $909m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001337117&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 9.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -391,7 +391,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 12% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 45.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 3.62x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.40 (P/E 18.3 ÷ EPS growth 46%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.41 (P/E 18.9 ÷ EPS growth 46%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 45.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 76,661,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 731,000 due within 3 years vs 266,292,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -409,7 +409,7 @@ it wanted to.
 
 ### UTMD — UTAH MEDICAL PRODUCTS INC
 
-`score 94%` · `coverage 96%` · $198m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000706698&type=10-K)
+`score 94%` · `coverage 96%` · $210m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000706698&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 6.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -422,7 +422,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 10% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 15.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.16x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.75 (P/E 11.9 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.79 (P/E 12.6 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 15.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 82,976,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 9,117 due within 3 years vs 147,902,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -441,7 +441,7 @@ it wanted to.
 
 ### ACLS — AXCELIS TECHNOLOGIES INC
 
-`score 93%` · `coverage 92%` · $2,788m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001113232&type=10-K)
+`score 93%` · `coverage 92%` · $3,181m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001113232&type=10-K)
 
 **Failed (1)**
 - `2.1` ROIC avg 261.0%, min 9.6% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -454,7 +454,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 23% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 71.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.97x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.16 (P/E 11.3 ÷ EPS growth 72%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.18 (P/E 12.9 ÷ EPS growth 72%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 71.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 542,284,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.5` interest coverage after a 30% revenue decline = 22.1x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -465,7 +465,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 87% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -8.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 41,253,333 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 40,639,020 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -473,7 +473,7 @@ it wanted to.
 
 ### INMD — InMode Ltd.
 
-`score 93%` · `coverage 92%` · $787m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001742692&type=10-K)
+`score 93%` · `coverage 92%` · $817m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001742692&type=10-K)
 
 **Failed (1)**
 - `5.11` diluted share count +19.7%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -488,7 +488,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 37.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.16x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.11 (P/E 4.0 ÷ EPS growth 37%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.11 (P/E 4.1 ÷ EPS growth 37%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 37.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -497,7 +497,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 101% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -12.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,832,128 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,774,648 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `5.1` net debt ÷ EBITDA: not derivable from filings
@@ -505,7 +505,7 @@ it wanted to.
 
 ### BKE — BUCKLE INC
 
-`score 93%` · `coverage 88%` · $2,274m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000885245&type=10-K)
+`score 93%` · `coverage 88%` · $2,288m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000885245&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 11.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -518,7 +518,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 23% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 18.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.46x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.56 (P/E 10.3 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.57 (P/E 10.4 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 18.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -537,10 +537,10 @@ it wanted to.
 
 ### MANH — MANHATTAN ASSOCIATES INC
 
-`score 92%` · `coverage 84%` · $14,109m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001056696&type=10-K)
+`score 92%` · `coverage 84%` · $14,711m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001056696&type=10-K)
 
 **Failed (1)**
-- `3.2` PEG 2.89 (P/E 79.9 ÷ EPS growth 28%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.01 (P/E 83.3 ÷ EPS growth 28%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 
 **Passed (17)**
 - `2.5` revenue CAGR 16.6% — near Mayer's band (SOURCED: Mayer)
@@ -559,7 +559,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 147% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +1.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 139,841,953 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 141,038,585 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -569,7 +569,7 @@ it wanted to.
 
 ### ALX — ALEXANDERS INC
 
-`score 92%` · `coverage 76%` · $1,186m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000003499&type=10-K)
+`score 92%` · `coverage 76%` · $1,241m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000003499&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 4.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -579,7 +579,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 14% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 34.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.33 (P/E 11.6 ÷ EPS growth 35%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.35 (P/E 12.1 ÷ EPS growth 35%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 34.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 494,000,000 due within 3 years vs 789,229,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
@@ -601,7 +601,7 @@ it wanted to.
 
 ### UVE — UNIVERSAL INSURANCE HOLDINGS, INC.
 
-`score 92%` · `coverage 76%` · $1,342m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000891166&type=10-K)
+`score 92%` · `coverage 76%` · $1,319m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000891166&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 9.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -611,7 +611,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 54.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.37 (P/E 20.1 ÷ EPS growth 55%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.36 (P/E 19.7 ÷ EPS growth 55%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 54.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 301,065,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 101,103,000 due within 3 years vs 603,164,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -621,7 +621,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 535% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,300,544 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,557,943 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -633,7 +633,7 @@ it wanted to.
 
 ### WING — Wingstop Inc.
 
-`score 92%` · `coverage 100%` · $4,099m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001636222&type=10-K)
+`score 92%` · `coverage 100%` · $4,241m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001636222&type=10-K)
 
 **Failed (2)**
 - `5.1` net debt ÷ EBITDA = 7.08x (need ≤ 1.50x) — JUDGMENT threshold
@@ -649,7 +649,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 44.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.11x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.32 (P/E 58.4 ÷ EPS growth 44%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.36 (P/E 60.4 ÷ EPS growth 44%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 44.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 472,800,000 due within 3 years vs 558,214,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
@@ -659,11 +659,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 110% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 150,639,287 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 145,754,051 (need ≥ 50,000) — JUDGMENT threshold
 
 ### LSCC — LATTICE SEMICONDUCTOR CORP
 
-`score 92%` · `coverage 100%` · $13,982m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000855658&type=10-K)
+`score 92%` · `coverage 100%` · $14,737m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000855658&type=10-K)
 
 **Failed (2)**
 - `2.13` goodwill + intangibles = 38% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -678,7 +678,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 10% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 76.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.73x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.70 (P/E 54.0 ÷ EPS growth 77%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.74 (P/E 56.9 ÷ EPS growth 77%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 76.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.01x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 158,750,000 due within 3 years vs 892,215,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -689,7 +689,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 130% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -21.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 38% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 203,398,974 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 205,029,147 (need ≥ 50,000) — JUDGMENT threshold
 
 ### YALA — Yalla Group Ltd
 
@@ -714,7 +714,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 161% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,540,596 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,558,956 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -725,7 +725,7 @@ it wanted to.
 
 ### CPF — CENTRAL PACIFIC FINANCIAL CORP
 
-`score 92%` · `coverage 72%` · $935m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000701347&type=10-K)
+`score 92%` · `coverage 72%` · $959m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000701347&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 11.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -735,7 +735,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 9% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 17.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.89 (P/E 15.9 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.91 (P/E 16.3 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 17.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 25,000,000 due within 3 years vs 389,430,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -744,7 +744,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 127% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,827,945 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,741,251 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -757,7 +757,7 @@ it wanted to.
 
 ### HCI — HCI Group, Inc.
 
-`score 92%` · `coverage 72%` · $2,344m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001400810&type=10-K)
+`score 92%` · `coverage 72%` · $2,301m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001400810&type=10-K)
 
 **Failed (1)**
 - `5.11` diluted share count +6.9%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -768,7 +768,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 19% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 36.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.82 (P/E 29.7 ÷ EPS growth 36%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.81 (P/E 29.1 ÷ EPS growth 36%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 36.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 460,087,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -776,7 +776,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 566% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 28,728,302 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 29,329,541 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -789,7 +789,7 @@ it wanted to.
 
 ### KNSL — Kinsale Capital Group, Inc.
 
-`score 92%` · `coverage 72%` · $8,972m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001669162&type=10-K)
+`score 92%` · `coverage 72%` · $9,365m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001669162&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 38.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -799,7 +799,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 50.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.58 (P/E 29.1 ÷ EPS growth 51%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.60 (P/E 30.4 ÷ EPS growth 51%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 50.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 51,000,000 due within 3 years vs 2,715,958,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -821,7 +821,7 @@ it wanted to.
 
 ### NSSC — NAPCO SECURITY TECHNOLOGIES, INC
 
-`score 92%` · `coverage 96%` · $1,025m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000069633&type=10-K)
+`score 92%` · `coverage 96%` · $1,103m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000069633&type=10-K)
 
 **Failed (2)**
 - `2.10` FCF ÷ net income (3y) = 75% (need ≥ 80%) — SOURCED: Smith
@@ -835,7 +835,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 2% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 47.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.42x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.43 (P/E 20.6 ÷ EPS growth 48%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.47 (P/E 22.1 ÷ EPS growth 48%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 47.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 95,272,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.5` interest coverage after a 30% revenue decline = 287.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -853,7 +853,7 @@ it wanted to.
 
 ### PCTY — Paylocity Holding Corp
 
-`score 92%` · `coverage 96%` · $9,012m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001591698&type=10-K)
+`score 92%` · `coverage 96%` · $9,407m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001591698&type=10-K)
 
 **Failed (2)**
 - `6.15` stock-based comp ÷ revenue = 11.4% (need ≤ 10.0%) — JUDGMENT threshold
@@ -869,7 +869,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 18% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 42.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.44x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.03 (P/E 43.6 ÷ EPS growth 42%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.07 (P/E 45.5 ÷ EPS growth 42%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 42.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 238,686,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
@@ -885,7 +885,7 @@ it wanted to.
 
 ### IOSP — INNOSPEC INC.
 
-`score 92%` · `coverage 96%` · $1,861m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001054905&type=10-K)
+`score 92%` · `coverage 96%` · $1,961m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001054905&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 10.9%, min 2.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -899,7 +899,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 21% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 68.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 3.86x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.19 (P/E 13.4 ÷ EPS growth 69%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.21 (P/E 14.1 ÷ EPS growth 69%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 68.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 235,400,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
@@ -917,11 +917,11 @@ it wanted to.
 
 ### FIX — COMFORT SYSTEMS USA INC
 
-`score 92%` · `coverage 92%` · $36,472m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035983&type=10-K)
+`score 92%` · `coverage 92%` · $39,486m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035983&type=10-K)
 
 **Failed (2)**
 - `2.11` gross margin = 19% (need ≥ 35%) — JUDGMENT threshold
-- `3.2` PEG 3.74 (P/E 112.8 ÷ EPS growth 30%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 4.05 (P/E 122.1 ÷ EPS growth 30%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 
 **Passed (18)**
 - `2.1` ROIC avg 29.7%, min 15.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -941,7 +941,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 136% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 24% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 655,973,169 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 645,784,163 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -949,7 +949,7 @@ it wanted to.
 
 ### CMRE — Costamare Inc.
 
-`score 92%` · `coverage 76%` · $1,493m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001503584&type=10-K)
+`score 92%` · `coverage 76%` · $1,542m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001503584&type=10-K)
 
 **Failed (1)**
 - `2.1` ROIC avg 8.2%, min 1.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -1000,7 +1000,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 130% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,439,127 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,161,277 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1013,7 +1013,7 @@ it wanted to.
 
 ### LITS — Lite Strategy, Inc.
 
-`score 91%` · `coverage 56%` · $24m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001262104&type=10-K)
+`score 91%` · `coverage 56%` · $26m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001262104&type=10-K)
 
 **Failed (2)**
 - `2.16` worst peak-to-trough revenue decline 93% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -1028,7 +1028,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = -0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 237,762 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 234,962 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1045,7 +1045,7 @@ it wanted to.
 
 ### MTG — MGIC INVESTMENT CORP
 
-`score 91%` · `coverage 68%` · $5,308m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000876437&type=10-K)
+`score 91%` · `coverage 68%` · $5,499m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000876437&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR -1.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -1055,7 +1055,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 5% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 26.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.29 (P/E 7.4 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.30 (P/E 7.7 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 26.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count -5.7%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -1063,7 +1063,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 101% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 56,135,791 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 55,081,106 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1077,7 +1077,7 @@ it wanted to.
 
 ### ESNT — Essent Group Ltd.
 
-`score 91%` · `coverage 68%` · $5,667m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001448893&type=10-K)
+`score 91%` · `coverage 68%` · $5,804m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001448893&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 5.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -1087,7 +1087,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 3% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 18.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.43 (P/E 8.1 ÷ EPS growth 19%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.44 (P/E 8.3 ÷ EPS growth 19%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 18.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count +1.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -1109,7 +1109,7 @@ it wanted to.
 
 ### PLMR — Palomar Holdings, Inc.
 
-`score 91%` · `coverage 68%` · $4,302m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001761312&type=10-K)
+`score 91%` · `coverage 68%` · $4,406m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001761312&type=10-K)
 
 **Failed (1)**
 - `5.11` diluted share count +8.3%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -1120,14 +1120,14 @@ it wanted to.
 - `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 133.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.41 (P/E 54.3 ÷ EPS growth 134%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.42 (P/E 55.6 ÷ EPS growth 134%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 133.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 4.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 245% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 31,636,765 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 32,185,596 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1141,7 +1141,7 @@ it wanted to.
 
 ### LPG — DORIAN LPG LTD.
 
-`score 91%` · `coverage 88%` · $1,899m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001596993&type=10-K)
+`score 91%` · `coverage 88%` · $1,969m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001596993&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 10.8%, min 5.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -1153,7 +1153,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 59.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.97x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.10 (P/E 6.2 ÷ EPS growth 60%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.11 (P/E 6.4 ÷ EPS growth 60%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 59.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.64x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 247,212,805 due within 3 years vs 1,434,288,920 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -1164,7 +1164,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 138% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 27,767,693 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 27,071,553 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -1190,7 +1190,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 2435% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,959,374 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,060,285 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1205,7 +1205,7 @@ it wanted to.
 
 ### INOD — INNODATA INC
 
-`score 90%` · `coverage 68%` · $968m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000903651&type=10-K)
+`score 90%` · `coverage 68%` · $1,123m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000903651&type=10-K)
 
 **Failed (1)**
 - `5.11` diluted share count +4.5%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -1255,7 +1255,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -36.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 13% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 271,230 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 273,477 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1269,7 +1269,7 @@ it wanted to.
 
 ### CLBT — Cellebrite DI Ltd.
 
-`score 90%` · `coverage 68%` · $2,686m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001854587&type=10-K)
+`score 90%` · `coverage 68%` · $3,036m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001854587&type=10-K)
 
 **Failed (1)**
 - `5.11` diluted share count +11.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -1287,7 +1287,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 139% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -11.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 22,649,219 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,518,189 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1315,7 +1315,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 23% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,878,329 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,798,333 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1333,7 +1333,7 @@ it wanted to.
 
 ### CON — Concentra Group Holdings Parent, Inc.
 
-`score 90%` · `coverage 52%` · $5,294m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002014596&type=10-K)
+`score 90%` · `coverage 52%` · $5,515m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002014596&type=10-K)
 
 **Failed (2)**
 - `2.13` goodwill + intangibles = 61% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -1347,7 +1347,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 115% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -5.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 31,313,718 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 32,943,448 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1365,7 +1365,7 @@ it wanted to.
 
 ### CSW — CSW INDUSTRIALS, INC.
 
-`score 90%` · `coverage 96%` · $4,411m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001624794&type=10-K)
+`score 90%` · `coverage 96%` · $4,821m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001624794&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 17.3%, min 9.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -1379,7 +1379,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 35.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.65x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.24 (P/E 43.4 ÷ EPS growth 35%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.35 (P/E 47.4 ÷ EPS growth 35%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 35.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 225,845,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 90,000,000 due within 3 years vs 669,116,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -1390,14 +1390,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 121% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -18.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 36,789,033 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 35,283,144 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### DIN — Dine Brands Global, Inc.
 
-`score 90%` · `coverage 64%` · $442m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049754&type=10-K)
+`score 90%` · `coverage 64%` · $450m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049754&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 6.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -1414,7 +1414,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 198% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 16% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,564,736 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,999,728 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1429,7 +1429,7 @@ it wanted to.
 
 ### CIA — CITIZENS, INC.
 
-`score 89%` · `coverage 60%` · $158m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000024090&type=10-K)
+`score 89%` · `coverage 60%` · $161m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000024090&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR -0.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -1445,7 +1445,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 138% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 457,443 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 451,952 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1461,7 +1461,7 @@ it wanted to.
 
 ### CPSS — CONSUMER PORTFOLIO SERVICES, INC.
 
-`score 89%` · `coverage 72%` · $193m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000889609&type=10-K)
+`score 89%` · `coverage 72%` · $180m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000889609&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 9.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -1471,7 +1471,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 362% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 25.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.17 (P/E 4.3 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.15 (P/E 4.0 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 25.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 21,843,000 due within 3 years vs 723,976,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -1480,7 +1480,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 535% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 207,260 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 207,536 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1493,7 +1493,7 @@ it wanted to.
 
 ### CNA — CNA FINANCIAL CORP
 
-`score 89%` · `coverage 72%` · $12,995m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021175&type=10-K)
+`score 89%` · `coverage 72%` · $13,168m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021175&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 9.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -1503,7 +1503,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 215% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 20.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.53 (P/E 10.8 ÷ EPS growth 20%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.53 (P/E 10.9 ÷ EPS growth 20%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 20.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 500,000,000 due within 3 years vs 8,346,000,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -1512,7 +1512,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 199% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 20,045,779 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 19,710,703 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1525,7 +1525,7 @@ it wanted to.
 
 ### JACK — JACK IN THE BOX INC
 
-`score 89%` · `coverage 92%` · $253m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000807882&type=10-K)
+`score 89%` · `coverage 92%` · $278m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000807882&type=10-K)
 
 **Failed (3)**
 - `2.16` worst peak-to-trough revenue decline 44% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -1538,7 +1538,7 @@ it wanted to.
 - `2.11` gross margin = 68% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 12% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 17.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.11 (P/E 1.9 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.12 (P/E 2.1 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 17.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 67,994,000 due within 3 years vs 473,505,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
@@ -1549,7 +1549,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 113% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -14.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,109,044 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,906,995 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1557,7 +1557,7 @@ it wanted to.
 
 ### IDCC — InterDigital, Inc.
 
-`score 89%` · `coverage 88%` · $6,525m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001405495&type=10-K)
+`score 89%` · `coverage 88%` · $6,703m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001405495&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 36.2%, min 3.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -1570,7 +1570,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 21% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 74.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 3.87x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.41 (P/E 30.5 ÷ EPS growth 74%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.42 (P/E 31.3 ÷ EPS growth 74%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 74.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 486,436,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 459,986,000 due within 3 years vs 1,586,603,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -1580,7 +1580,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 200% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 21% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 62,189,877 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 60,435,175 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -1612,7 +1612,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 77% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 254,167 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 264,528 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
@@ -1621,7 +1621,7 @@ it wanted to.
 
 ### GPOR — GULFPORT ENERGY CORP
 
-`score 89%` · `coverage 76%` · $2,662m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874499&type=10-K)
+`score 89%` · `coverage 76%` · $2,764m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874499&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 19.1%, min -49.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -1641,7 +1641,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -39.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 44,215,162 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 43,885,669 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -1653,7 +1653,7 @@ it wanted to.
 
 ### GSL — Global Ship Lease, Inc.
 
-`score 89%` · `coverage 76%` · $1,405m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001430725&type=10-K)
+`score 89%` · `coverage 76%` · $1,443m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001430725&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 15.5%, min 7.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -1673,7 +1673,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 135% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,591,522 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,758,244 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.11` gross margin: not derivable from filings
@@ -1685,7 +1685,7 @@ it wanted to.
 
 ### PSIX — POWER SOLUTIONS INTERNATIONAL, INC.
 
-`score 89%` · `coverage 76%` · $652m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001137091&type=10-K)
+`score 89%` · `coverage 76%` · $779m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001137091&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 1.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -1717,7 +1717,7 @@ it wanted to.
 
 ### ELMD — Electromed, Inc.
 
-`score 88%` · `coverage 100%` · $188m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001488917&type=10-K)
+`score 88%` · `coverage 100%` · $202m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001488917&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 16.1%, min 9.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -1732,7 +1732,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 47.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 3.13x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.52 (P/E 24.9 ÷ EPS growth 48%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.56 (P/E 26.8 ÷ EPS growth 48%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 47.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 14,117,875 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 1,101,000 due within 3 years vs 48,680,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -1743,11 +1743,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 99% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -10.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,313,216 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,179,055 (need ≥ 50,000) — JUDGMENT threshold
 
 ### LFVN — Lifevantage Corp
 
-`score 88%` · `coverage 100%` · $53m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000849146&type=10-K)
+`score 88%` · `coverage 100%` · $57m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000849146&type=10-K)
 
 **Failed (2)**
 - `2.3` return on incremental invested capital -47.5% (need ≥ 15%) — JUDGMENT
@@ -1761,7 +1761,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 14% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 46.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 4.98x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.11 (P/E 5.4 ÷ EPS growth 47%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.12 (P/E 5.8 ÷ EPS growth 47%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 46.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 12,020,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 5,500,000 due within 3 years vs 48,407,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -1777,7 +1777,7 @@ it wanted to.
 
 ### BOOT — Boot Barn Holdings, Inc.
 
-`score 88%` · `coverage 100%` · $4,055m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001610250&type=10-K)
+`score 88%` · `coverage 100%` · $4,187m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001610250&type=10-K)
 
 **Failed (2)**
 - `2.10` FCF ÷ net income (3y) = 22% (need ≥ 80%) — SOURCED: Smith
@@ -1792,7 +1792,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 33.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.38x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.82 (P/E 27.6 ÷ EPS growth 34%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.85 (P/E 28.5 ÷ EPS growth 34%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 33.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.90x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 6,000,000 due within 3 years vs 421,664,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -1830,7 +1830,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 178% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 37,633,127 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 37,812,850 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -1839,7 +1839,7 @@ it wanted to.
 
 ### HRI — HERC HOLDINGS INC
 
-`score 88%` · `coverage 84%` · $4,469m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001364479&type=10-K)
+`score 88%` · `coverage 84%` · $4,851m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001364479&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR -30.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -1851,7 +1851,7 @@ it wanted to.
 - `2.11` gross margin = 88% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 10% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 69.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.19 (P/E 12.9 ÷ EPS growth 69%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.20 (P/E 14.0 ÷ EPS growth 69%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 69.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 70,800,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 544,000,000 due within 3 years vs 2,873,000,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -1871,7 +1871,7 @@ it wanted to.
 
 ### UFCS — UNITED FIRE GROUP INC
 
-`score 88%` · `coverage 56%` · $1,280m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000101199&type=10-K)
+`score 88%` · `coverage 56%` · $1,274m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000101199&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 0.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -1886,7 +1886,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,581,520 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,384,699 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1918,7 +1918,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 236% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 121,450 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 129,055 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1935,7 +1935,7 @@ it wanted to.
 
 ### CARE — Carter Bankshares, Inc.
 
-`score 88%` · `coverage 56%` · $624m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001829576&type=10-K)
+`score 88%` · `coverage 56%` · $634m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001829576&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR -1.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -1950,7 +1950,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 9.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 231% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,188,985 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,890,842 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1967,7 +1967,7 @@ it wanted to.
 
 ### UAN — CVR PARTNERS, LP
 
-`score 88%` · `coverage 72%` · $1,005m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001425292&type=10-K)
+`score 88%` · `coverage 72%` · $1,054m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001425292&type=10-K)
 
 **Failed (2)**
 - `2.11` gross margin = 34% (need ≥ 35%) — JUDGMENT threshold
@@ -1986,7 +1986,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 165% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -34.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,468,275 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,923,276 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -1999,7 +1999,7 @@ it wanted to.
 
 ### CTS — CTS CORP
 
-`score 88%` · `coverage 96%` · $1,567m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000026058&type=10-K)
+`score 88%` · `coverage 96%` · $1,670m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000026058&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 9.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2014,7 +2014,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 10% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 21.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.03x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.20 (P/E 25.9 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.27 (P/E 27.6 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 21.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.57x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = 5.3x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -2024,14 +2024,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 239% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -10.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,456,871 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,420,624 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### PLAB — PHOTRONICS INC
 
-`score 88%` · `coverage 96%` · $1,418m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000810136&type=10-K)
+`score 88%` · `coverage 96%` · $1,578m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000810136&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 16.8%, min 6.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -2044,7 +2044,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 14% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 57.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 4.30x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.20 (P/E 11.3 ÷ EPS growth 58%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.22 (P/E 12.6 ÷ EPS growth 58%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 57.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 429,782,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 35,693,000 due within 3 years vs 1,054,119,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -2063,7 +2063,7 @@ it wanted to.
 
 ### TGLS — Tecnoglass Holdings Inc.
 
-`score 88%` · `coverage 96%` · $2,117m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001534675&type=10-K)
+`score 88%` · `coverage 96%` · $2,633m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001534675&type=10-K)
 
 **Failed (2)**
 - `2.10` FCF ÷ net income (3y) = 48% (need ≥ 80%) — SOURCED: Smith
@@ -2077,7 +2077,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 13% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 95.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.92x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.12 (P/E 11.6 ÷ EPS growth 96%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.15 (P/E 14.4 ÷ EPS growth 96%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 95.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 28,220,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 261,682,000 due within 3 years vs 320,128,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -2088,14 +2088,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -7.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,133,241 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,528,608 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### ASC — Ardmore Shipping Corp
 
-`score 88%` · `coverage 68%` · $696m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001577437&type=10-K)
+`score 88%` · `coverage 68%` · $736m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001577437&type=10-K)
 
 **Failed (2)**
 - `5.11` diluted share count +6.0%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -2113,7 +2113,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 183% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,871,243 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,787,099 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2144,7 +2144,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 503% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 31,485,550 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 31,958,011 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2159,7 +2159,7 @@ it wanted to.
 
 ### BRBR — BELLRING BRANDS, INC.
 
-`score 87%` · `coverage 92%` · $1,696m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001772016&type=10-K)
+`score 87%` · `coverage 92%` · $1,872m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001772016&type=10-K)
 
 **Failed (2)**
 - `5.1` net debt ÷ EBITDA = 2.66x (need ≤ 1.50x) — JUDGMENT threshold
@@ -2174,7 +2174,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 38.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.89x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.18 (P/E 6.9 ÷ EPS growth 39%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.20 (P/E 7.6 ÷ EPS growth 39%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 38.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 0 due within 3 years vs 665,200,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -2191,7 +2191,7 @@ it wanted to.
 
 ### CELH — Celsius Holdings, Inc.
 
-`score 87%` · `coverage 92%` · $7,131m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341766&type=10-K)
+`score 87%` · `coverage 92%` · $7,569m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341766&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 116.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2204,7 +2204,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 102.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.92x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.31 (P/E 31.4 ÷ EPS growth 103%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.32 (P/E 33.4 ÷ EPS growth 103%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 102.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 883,190,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 21,000,000 due within 3 years vs 1,261,545,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -2215,47 +2215,15 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 214% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -24.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 199,877,460 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 194,061,812 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.1` fewer than 3 years of derivable ROIC
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
-### FCFS — FirstCash Holdings, Inc.
-
-`score 87%` · `coverage 76%` · $7,106m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000840489&type=10-K)
-
-**Failed (3)**
-- `2.5` revenue CAGR 8.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `2.13` goodwill + intangibles = 44% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `7.8` goodwill + intangibles ÷ assets = 44% (need ≤ 40%) — JUDGMENT threshold
-
-**Passed (13)**
-- `2.10` FCF ÷ net income (3y) = 162% (need ≥ 80%) — SOURCED: Smith
-- `2.11` gross margin = 40% (need ≥ 35%) — JUDGMENT threshold
-- `2.16` worst peak-to-trough revenue decline 9% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `2.17` diluted EPS CAGR 23.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.39 (P/E 32.4 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
-- `3.7` EPS growth alone delivers 23.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
-- `5.4` 581,378,000 due within 3 years vs 1,243,077,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
-- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
-- `5.11` diluted share count +0.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
-- `5.12` no preferred stock outstanding — JUDGMENT
-- `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
-- `7.1` FCF ÷ net income (5y) = 155% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 82,027,787 (need ≥ 50,000) — JUDGMENT threshold
-
-**Unanswered (6)**
-- `2.1` fewer than 3 years of derivable ROIC
-- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
-- `2.18` operating income growth ÷ revenue growth: not derivable from filings
-- `5.1` net debt ÷ EBITDA: not derivable from filings
-- `5.5` interest coverage after a 30% revenue decline: not derivable from filings
-- `7.2` receivables or revenue history incomplete
-
 ### SXC — SunCoke Energy, Inc.
 
-`score 87%` · `coverage 88%` · $803m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001514705&type=10-K)
+`score 87%` · `coverage 88%` · $873m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001514705&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 5.1%, min -9.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -2268,7 +2236,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 19% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 147.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.37x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.09 (P/E 14.0 ÷ EPS growth 148%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.10 (P/E 15.2 ÷ EPS growth 148%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 147.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.14x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 0 due within 3 years vs 609,000,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -2278,7 +2246,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 1063% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -8.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,157,524 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,016,728 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -2287,7 +2255,7 @@ it wanted to.
 
 ### APOG — APOGEE ENTERPRISES, INC.
 
-`score 87%` · `coverage 100%` · $907m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006845&type=10-K)
+`score 87%` · `coverage 100%` · $1,008m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006845&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 12.0%, min 2.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -2301,7 +2269,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 12% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 97.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 15.34x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.09 (P/E 9.1 ÷ EPS growth 97%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.10 (P/E 10.1 ÷ EPS growth 97%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 97.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.37x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 0 due within 3 years vs 529,168,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -2313,11 +2281,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 165% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -1.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 27% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,728,532 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,721,156 (need ≥ 50,000) — JUDGMENT threshold
 
 ### LWAY — Lifeway Foods, Inc.
 
-`score 87%` · `coverage 100%` · $290m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000814586&type=10-K)
+`score 87%` · `coverage 100%` · $298m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000814586&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 14.7%, min 2.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -2332,7 +2300,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 24% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 41.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.04x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.77 (P/E 32.1 ÷ EPS growth 42%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.79 (P/E 33.1 ÷ EPS growth 42%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 41.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 15,069,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 2,750,000 due within 3 years vs 37,614,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -2343,11 +2311,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 99% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 20% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,610,315 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,463,978 (need ≥ 50,000) — JUDGMENT threshold
 
 ### ENPH — Enphase Energy, Inc.
 
-`score 87%` · `coverage 100%` · $2,597m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001463101&type=10-K)
+`score 87%` · `coverage 100%` · $2,870m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001463101&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 43.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2362,7 +2330,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 7% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 20% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 48.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.12 (P/E 5.9 ÷ EPS growth 48%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.14 (P/E 6.5 ÷ EPS growth 48%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 48.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 239,848,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 19,521,000 due within 3 years vs 3,301,365,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -2373,11 +2341,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 149% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -56.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 152,437,170 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 152,109,483 (need ≥ 50,000) — JUDGMENT threshold
 
 ### KRP — Kimbell Royalty Partners, LP
 
-`score 86%` · `coverage 52%` · $377m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001657788&type=10-K)
+`score 86%` · `coverage 52%` · $378m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001657788&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 48.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2391,7 +2359,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 4.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,112,971 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,269,978 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2409,7 +2377,7 @@ it wanted to.
 
 ### ACT — Enact Holdings, Inc.
 
-`score 86%` · `coverage 52%` · $5,940m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001823529&type=10-K)
+`score 86%` · `coverage 52%` · $6,073m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001823529&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 1.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2423,7 +2391,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 84% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 16,885,608 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 16,376,265 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2441,7 +2409,7 @@ it wanted to.
 
 ### NLOP — Net Lease Office Properties
 
-`score 86%` · `coverage 52%` · $101m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001952976&type=10-K)
+`score 86%` · `coverage 52%` · $105m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001952976&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 8.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2455,7 +2423,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 1.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 20% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,198,685 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,262,743 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2473,7 +2441,7 @@ it wanted to.
 
 ### IBCP — INDEPENDENT BANK CORP /MI/
 
-`score 86%` · `coverage 52%` · $770m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000039311&type=10-K)
+`score 86%` · `coverage 52%` · $783m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000039311&type=10-K)
 
 **Failed (1)**
 - `2.5` revenue CAGR 11.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2487,7 +2455,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 120% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,239,765 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,117,402 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2505,7 +2473,7 @@ it wanted to.
 
 ### CNX — CNX Resources Corp
 
-`score 86%` · `coverage 64%` · $4,952m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001070412&type=10-K)
+`score 86%` · `coverage 64%` · $5,169m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001070412&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 39.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2522,7 +2490,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 264% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -58.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 58,880,340 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 56,813,122 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2537,7 +2505,7 @@ it wanted to.
 
 ### NRP — NATURAL RESOURCE PARTNERS LP
 
-`score 86%` · `coverage 64%` · $1,517m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001171486&type=10-K)
+`score 86%` · `coverage 64%` · $1,566m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001171486&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 13.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2554,7 +2522,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 169% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -30.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,681,154 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,582,312 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2569,7 +2537,7 @@ it wanted to.
 
 ### AGYS — AGILYSYS INC
 
-`score 86%` · `coverage 76%` · $3,119m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078749&type=10-K)
+`score 86%` · `coverage 76%` · $3,404m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078749&type=10-K)
 
 **Failed (3)**
 - `2.13` goodwill + intangibles = 44% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -2589,7 +2557,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 247% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -12.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 26,529,773 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 26,242,290 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2601,7 +2569,7 @@ it wanted to.
 
 ### INVX — Innovex International, Inc.
 
-`score 86%` · `coverage 76%` · $1,567m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001042893&type=10-K)
+`score 86%` · `coverage 76%` · $1,705m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001042893&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 11.8%, min -13.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -2633,10 +2601,10 @@ it wanted to.
 
 ### QLYS — QUALYS, INC.
 
-`score 86%` · `coverage 88%` · $6,490m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001107843&type=10-K)
+`score 86%` · `coverage 88%` · $7,203m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001107843&type=10-K)
 
 **Failed (2)**
-- `3.2` PEG 1.99 (P/E 42.8 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.21 (P/E 47.5 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `6.15` stock-based comp ÷ revenue = 12.5% (need ≤ 10.0%) — JUDGMENT threshold
 
 **Passed (17)**
@@ -2656,7 +2624,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 179% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -0.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 138,320,083 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 136,325,637 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -2665,7 +2633,7 @@ it wanted to.
 
 ### CIX — COMPX INTERNATIONAL INC
 
-`score 86%` · `coverage 96%` · $495m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001049606&type=10-K)
+`score 86%` · `coverage 96%` · $536m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001049606&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 12.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2679,7 +2647,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 8% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 30.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.41x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.72 (P/E 21.9 ÷ EPS growth 30%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.78 (P/E 23.7 ÷ EPS growth 30%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 30.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 77,656,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 18,480,000 due within 3 years vs 170,179,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -2690,18 +2658,18 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 85% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -15.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 16% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 443,944 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 448,779 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `6.15` stock-based comp ÷ revenue: not derivable from filings
 
 ### CRAI — CRA INTERNATIONAL, INC.
 
-`score 86%` · `coverage 84%` · $1,387m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001053706&type=10-K)
+`score 86%` · `coverage 84%` · $1,442m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001053706&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 7.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `3.2` PEG 1.75 (P/E 36.0 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.82 (P/E 37.5 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 
 **Passed (16)**
 - `2.1` ROIC avg 21.7%, min 15.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -2719,7 +2687,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 119% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -0.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 20,568,792 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 20,506,589 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.11` gross margin: not derivable from filings
@@ -2729,7 +2697,7 @@ it wanted to.
 
 ### MPTI — M-tron Industries, Inc.
 
-`score 86%` · `coverage 84%` · $275m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001902314&type=10-K)
+`score 86%` · `coverage 84%` · $274m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001902314&type=10-K)
 
 **Failed (2)**
 - `2.10` FCF ÷ net income (3y) = 76% (need ≥ 80%) — SOURCED: Smith
@@ -2742,7 +2710,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 64.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.87x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.55 (P/E 36.0 ÷ EPS growth 65%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.55 (P/E 35.9 ÷ EPS growth 65%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 64.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -2751,7 +2719,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 81% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,739,978 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,223,548 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -2761,7 +2729,7 @@ it wanted to.
 
 ### NODK — NI Holdings, Inc.
 
-`score 86%` · `coverage 60%` · $301m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001681206&type=10-K)
+`score 86%` · `coverage 60%` · $308m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001681206&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 452.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2777,7 +2745,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 826% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 299,376 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 297,396 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2793,7 +2761,7 @@ it wanted to.
 
 ### DAC — Danaos Corp
 
-`score 85%` · `coverage 92%` · $2,634m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001369241&type=10-K)
+`score 85%` · `coverage 92%` · $2,557m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001369241&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 19.8%, min 9.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -2808,7 +2776,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 21% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 65.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.51x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.07 (P/E 4.6 ÷ EPS growth 65%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.07 (P/E 4.4 ÷ EPS growth 65%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 65.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.31x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 740,624,000 due within 3 years vs 2,243,110,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -2817,7 +2785,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 98% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 21,095,619 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 21,242,948 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.11` gross margin: not derivable from filings
@@ -2825,7 +2793,7 @@ it wanted to.
 
 ### UE — Urban Edge Properties
 
-`score 85%` · `coverage 76%` · $2,585m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001611547&type=10-K)
+`score 85%` · `coverage 76%` · $2,659m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001611547&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 8.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -2836,7 +2804,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 3% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 20% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 38.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.27 (P/E 10.4 ÷ EPS growth 39%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.28 (P/E 10.7 ÷ EPS growth 39%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 38.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 534,523,000 due within 3 years vs 574,563,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -2845,7 +2813,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 118% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 17,583,475 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 17,348,001 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2857,7 +2825,7 @@ it wanted to.
 
 ### AX — Axos Financial, Inc.
 
-`score 85%` · `coverage 76%` · $4,791m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001299709&type=10-K)
+`score 85%` · `coverage 76%` · $4,991m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001299709&type=10-K)
 
 **Failed (2)**
 - `2.10` FCF ÷ net income (3y) = 63% (need ≥ 80%) — SOURCED: Smith
@@ -2868,7 +2836,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 3% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 29.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.37 (P/E 10.6 ÷ EPS growth 29%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.38 (P/E 11.1 ÷ EPS growth 29%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 29.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 1,621,174,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 0 due within 3 years vs 2,742,393,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -2877,7 +2845,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 93% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 28,965,957 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 28,954,295 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2889,7 +2857,7 @@ it wanted to.
 
 ### TXO — TXO Partners, L.P.
 
-`score 85%` · `coverage 52%` · $683m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001559432&type=10-K)
+`score 85%` · `coverage 52%` · $689m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001559432&type=10-K)
 
 **Failed (1)**
 - `5.11` diluted share count +10.0%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -2903,7 +2871,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -40.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,832,043 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,939,846 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2924,7 +2892,7 @@ it wanted to.
 `score 85%` · `coverage 52%` · market cap unknown · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002019505&type=10-K)
 
 **Failed (1)**
-- `8.8` median daily dollar volume 44,544 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 43,818 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (9)**
 - `2.10` FCF ÷ net income (3y) = 80% (need ≥ 80%) — SOURCED: Smith
@@ -2953,7 +2921,7 @@ it wanted to.
 
 ### PAYS — Paysign, Inc.
 
-`score 85%` · `coverage 72%` · $557m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001496443&type=10-K)
+`score 85%` · `coverage 72%` · $634m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001496443&type=10-K)
 
 **Failed (3)**
 - `2.16` worst peak-to-trough revenue decline 30% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -2972,7 +2940,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 4.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,231,585 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,302,201 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -2985,7 +2953,7 @@ it wanted to.
 
 ### MTUS — Metallus Inc.
 
-`score 85%` · `coverage 72%` · $641m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001598428&type=10-K)
+`score 85%` · `coverage 72%` · $686m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001598428&type=10-K)
 
 **Failed (3)**
 - `2.11` gross margin = 14% (need ≥ 35%) — JUDGMENT threshold
@@ -3004,7 +2972,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 524% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -21.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,603,570 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,499,197 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3017,7 +2985,7 @@ it wanted to.
 
 ### EPAC — ENERPAC TOOL GROUP CORP
 
-`score 85%` · `coverage 100%` · $1,865m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006955&type=10-K)
+`score 85%` · `coverage 100%` · $2,017m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006955&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 13.2%, min 5.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3031,7 +2999,7 @@ it wanted to.
 - `2.11` gross margin = 51% (need ≥ 35%) — JUDGMENT threshold
 - `2.17` diluted EPS CAGR 35.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 9.06x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.62 (P/E 21.8 ÷ EPS growth 35%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.67 (P/E 23.5 ÷ EPS growth 35%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 35.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.28x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 325,059,000 due within 3 years vs 361,300,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -3043,17 +3011,17 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 112% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -3.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 38% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,099,168 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,046,831 (need ≥ 50,000) — JUDGMENT threshold
 
 ### HWKN — HAWKINS INC
 
-`score 85%` · `coverage 100%` · $3,050m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000046250&type=10-K)
+`score 85%` · `coverage 100%` · $3,267m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000046250&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 13.5%, min 9.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.11` gross margin = 21% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 33% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 1.76 (P/E 40.5 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.89 (P/E 43.3 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 
 **Passed (18)**
 - `2.3` return on incremental invested capital 26.2% (need ≥ 15%) — JUDGMENT
@@ -3073,11 +3041,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 86% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -13.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 33% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,677,361 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 18,482,527 (need ≥ 50,000) — JUDGMENT threshold
 
 ### LNN — LINDSAY CORP
 
-`score 85%` · `coverage 100%` · $962m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000836157&type=10-K)
+`score 85%` · `coverage 100%` · $1,026m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000836157&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 15.8%, min 1.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3091,7 +3059,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 11% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 14.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 6.18x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.04 (P/E 14.5 ÷ EPS growth 14%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.10 (P/E 15.5 ÷ EPS growth 14%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 14.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 141,088,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 294,000 due within 3 years vs 456,477,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -3107,7 +3075,7 @@ it wanted to.
 
 ### PERI — Perion Network Ltd.
 
-`score 85%` · `coverage 100%` · $434m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001338940&type=10-K)
+`score 85%` · `coverage 100%` · $441m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001338940&type=10-K)
 
 **Failed (4)**
 - `2.13` goodwill + intangibles = 37% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -3133,11 +3101,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 150% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -18.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 37% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,618,932 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,856,330 (need ≥ 50,000) — JUDGMENT threshold
 
 ### NX — Quanex Building Products CORP
 
-`score 85%` · `coverage 100%` · $807m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001423221&type=10-K)
+`score 85%` · `coverage 100%` · $908m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001423221&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 15.7%, min -6.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3151,7 +3119,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 8% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 28.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.63x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.34 (P/E 9.8 ÷ EPS growth 29%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.38 (P/E 11.0 ÷ EPS growth 29%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 28.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.29x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 75,000,000 due within 3 years vs 426,730,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -3167,13 +3135,13 @@ it wanted to.
 
 ### FSS — FEDERAL SIGNAL CORP /DE/
 
-`score 85%` · `coverage 100%` · $6,633m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000277509&type=10-K)
+`score 85%` · `coverage 100%` · $7,188m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000277509&type=10-K)
 
 **Failed (4)**
 - `2.10` FCF ÷ net income (3y) = 65% (need ≥ 80%) — SOURCED: Smith
 - `2.11` gross margin = 26% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 35% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 2.35 (P/E 42.1 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.54 (P/E 45.7 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 
 **Passed (18)**
 - `2.1` ROIC avg 19.9%, min 16.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3193,11 +3161,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 72% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 35% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 48,075,399 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 47,173,030 (need ≥ 50,000) — JUDGMENT threshold
 
 ### XNET — Xunlei Ltd
 
-`score 85%` · `coverage 80%` · $908m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001510593&type=10-K)
+`score 85%` · `coverage 80%` · $1,018m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001510593&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg -28.8%, min -86.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3218,7 +3186,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -17.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,047,618 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,028,988 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -3261,7 +3229,7 @@ it wanted to.
 
 ### ATAT — Atour Lifestyle Holdings Ltd
 
-`score 85%` · `coverage 80%` · $15,691m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001853717&type=10-K)
+`score 85%` · `coverage 80%` · $16,875m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001853717&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 62.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -3273,7 +3241,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 88.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.25x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.76 (P/E 67.7 ÷ EPS growth 89%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.82 (P/E 72.8 ÷ EPS growth 89%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 88.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 802,890,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -3282,7 +3250,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 155% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -25.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 28,136,813 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 27,846,265 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3293,7 +3261,7 @@ it wanted to.
 
 ### GOTU — Gaotu Techedu Inc.
 
-`score 85%` · `coverage 60%` · $328m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001768259&type=10-K)
+`score 85%` · `coverage 60%` · $321m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001768259&type=10-K)
 
 **Failed (2)**
 - `2.16` worst peak-to-trough revenue decline 67% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -3309,7 +3277,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 958,188 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 970,498 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3325,7 +3293,7 @@ it wanted to.
 
 ### MGRC — MCGRATH RENTCORP
 
-`score 84%` · `coverage 96%` · $2,764m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000752714&type=10-K)
+`score 84%` · `coverage 96%` · $2,919m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000752714&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 86.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -3340,7 +3308,7 @@ it wanted to.
 - `2.11` gross margin = 83% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 17% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 19.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.81 (P/E 15.8 ÷ EPS growth 20%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.85 (P/E 16.7 ÷ EPS growth 20%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 19.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.01x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 60,000,000 due within 3 years vs 154,869,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -3350,14 +3318,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 132% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,370,689 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 18,488,447 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `7.2` receivables or revenue history incomplete
 
 ### HRTG — Heritage Insurance Holdings, Inc.
 
-`score 84%` · `coverage 76%` · $959m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001598665&type=10-K)
+`score 84%` · `coverage 76%` · $929m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001598665&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 4.5%, min -23.0% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3368,7 +3336,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 7% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 73.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 11.29x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.29 (P/E 21.2 ÷ EPS growth 73%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.28 (P/E 20.5 ÷ EPS growth 73%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 73.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 336,347,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 12,175,000 due within 3 years vs 634,241,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -3377,7 +3345,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,732,600 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,766,805 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -3389,7 +3357,7 @@ it wanted to.
 
 ### ACR — ACRES Commercial Realty Corp.
 
-`score 84%` · `coverage 56%` · $109m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001332551&type=10-K)
+`score 84%` · `coverage 56%` · $112m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001332551&type=10-K)
 
 **Failed (2)**
 - `2.16` worst peak-to-trough revenue decline 98% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -3404,7 +3372,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 3.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 487,720 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 491,534 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3436,7 +3404,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 3.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,671,231 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,633,852 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3506,7 +3474,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 138% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -41.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 23% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,842,298 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,859,050 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -3517,10 +3485,10 @@ it wanted to.
 
 ### EGP — EASTGROUP PROPERTIES INC
 
-`score 84%` · `coverage 72%` · $10,309m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049600&type=10-K)
+`score 84%` · `coverage 72%` · $10,745m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049600&type=10-K)
 
 **Failed (2)**
-- `3.2` PEG 3.01 (P/E 51.4 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.14 (P/E 53.6 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.11` diluted share count +5.0%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 
 **Passed (13)**
@@ -3536,7 +3504,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 168% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 96,821,375 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 96,470,156 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3549,7 +3517,7 @@ it wanted to.
 
 ### ZION — ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/
 
-`score 84%` · `coverage 72%` · $8,842m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000109380&type=10-K)
+`score 84%` · `coverage 72%` · $9,133m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000109380&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 7.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -3560,7 +3528,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 3% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 12.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.06 (P/E 13.0 ÷ EPS growth 12%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.10 (P/E 13.4 ÷ EPS growth 12%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 12.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 0 due within 3 years vs 2,973,000,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -3568,7 +3536,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 89% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 94,373,001 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 94,138,003 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3581,7 +3549,7 @@ it wanted to.
 
 ### PGC — PEAPACK GLADSTONE FINANCIAL CORP
 
-`score 84%` · `coverage 72%` · $768m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001050743&type=10-K)
+`score 84%` · `coverage 72%` · $783m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001050743&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 6.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -3592,7 +3560,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 5% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 25.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.62 (P/E 15.7 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.63 (P/E 16.0 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 25.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 116,808,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -3600,7 +3568,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 147% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,886,944 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,559,164 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3613,7 +3581,7 @@ it wanted to.
 
 ### NMIH — NMI Holdings, Inc.
 
-`score 84%` · `coverage 72%` · $2,864m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001547903&type=10-K)
+`score 84%` · `coverage 72%` · $2,922m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001547903&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 10.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -3624,7 +3592,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 21.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.42 (P/E 8.9 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.43 (P/E 9.1 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 21.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 4,500,000 due within 3 years vs 1,049,223,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -3632,7 +3600,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 117% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 23,265,793 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 23,368,643 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3645,7 +3613,7 @@ it wanted to.
 
 ### HBAN — HUNTINGTON BANCSHARES INC /MD/
 
-`score 84%` · `coverage 72%` · $28,780m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049196&type=10-K)
+`score 84%` · `coverage 72%` · $30,311m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049196&type=10-K)
 
 **Failed (2)**
 - `5.11` diluted share count +5.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -3657,14 +3625,14 @@ it wanted to.
 - `2.13` goodwill + intangibles = 3% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 6% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 18.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.78 (P/E 14.8 ÷ EPS growth 19%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.82 (P/E 15.5 ÷ EPS growth 19%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 18.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 8,197,000,000 due within 3 years vs 14,255,000,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `6.15` stock-based comp ÷ revenue = 6.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 140% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 379,352,540 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 368,733,982 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3677,7 +3645,7 @@ it wanted to.
 
 ### EBF — ENNIS, INC.
 
-`score 84%` · `coverage 96%` · $503m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033002&type=10-K)
+`score 84%` · `coverage 96%` · $513m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033002&type=10-K)
 
 **Failed (4)**
 - `2.3` return on incremental invested capital 6.0% (need ≥ 15%) — JUDGMENT
@@ -3691,7 +3659,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 18% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 21.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.97x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.56 (P/E 11.8 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.57 (P/E 12.0 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 21.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 41,889,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.5` interest coverage after a 30% revenue decline = 2095.2x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -3702,14 +3670,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 139% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -7.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 37% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,121,790 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,324,590 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### POWL — POWELL INDUSTRIES INC
 
-`score 84%` · `coverage 96%` · $5,402m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080420&type=10-K)
+`score 84%` · `coverage 96%` · $5,781m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080420&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 11.8%, min 0.3% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3723,7 +3691,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 324.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 15.80x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.11 (P/E 36.1 ÷ EPS growth 325%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.12 (P/E 38.6 ÷ EPS growth 325%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 324.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 475,127,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 800,000 due within 3 years vs 765,561,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -3734,14 +3702,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 127% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 107,921,396 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 104,753,244 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### DAKT — DAKTRONICS INC /SD/
 
-`score 84%` · `coverage 96%` · $871m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000915779&type=10-K)
+`score 84%` · `coverage 96%` · $900m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000915779&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 12.3%, min -0.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3755,7 +3723,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 22% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 45.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 3.74x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.55 (P/E 25.2 ÷ EPS growth 45%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.57 (P/E 26.0 ÷ EPS growth 45%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 45.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 69,312,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 10,925,000 due within 3 years vs 220,082,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -3773,7 +3741,7 @@ it wanted to.
 
 ### CHH — CHOICE HOTELS INTERNATIONAL INC /DE
 
-`score 83%` · `coverage 92%` · $5,215m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001046311&type=10-K)
+`score 83%` · `coverage 92%` · $5,470m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001046311&type=10-K)
 
 **Failed (4)**
 - `2.3` return on incremental invested capital 2.0% (need ≥ 15%) — JUDGMENT
@@ -3787,7 +3755,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 119% (need ≥ 80%) — SOURCED: Smith
 - `2.17` diluted EPS CAGR 55.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.75x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.36 (P/E 20.2 ÷ EPS growth 55%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.38 (P/E 21.2 ÷ EPS growth 55%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 55.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 0 due within 3 years vs 859,528,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -3797,7 +3765,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 121% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -21.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 34% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 59,301,528 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 58,126,813 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.11` gross margin: not derivable from filings
@@ -3805,7 +3773,7 @@ it wanted to.
 
 ### HCKT — HACKETT GROUP, INC.
 
-`score 83%` · `coverage 92%` · $312m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001057379&type=10-K)
+`score 83%` · `coverage 92%` · $336m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001057379&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 30.6%, min 3.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3819,7 +3787,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 15% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 94.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 10.64x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.10 (P/E 9.1 ÷ EPS growth 94%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.10 (P/E 9.8 ÷ EPS growth 94%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 94.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 737,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 14,376,000 due within 3 years vs 116,266,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -3829,7 +3797,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 3.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 145% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 2,461,521 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,464,564 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -3837,7 +3805,7 @@ it wanted to.
 
 ### YELP — YELP INC
 
-`score 83%` · `coverage 76%` · $991m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001345016&type=10-K)
+`score 83%` · `coverage 76%` · $1,093m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001345016&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 6.6%, min -7.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3857,7 +3825,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 476% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 24,458,030 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 24,250,100 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -3869,7 +3837,7 @@ it wanted to.
 
 ### MSB — MESABI TRUST
 
-`score 83%` · `coverage 60%` · $184m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000065172&type=10-K)
+`score 83%` · `coverage 60%` · $190m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000065172&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR -10.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -3885,7 +3853,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 95% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -43.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 727,650 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 730,539 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3901,7 +3869,7 @@ it wanted to.
 
 ### GTE — GRAN TIERRA ENERGY INC.
 
-`score 83%` · `coverage 60%` · $315m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001273441&type=10-K)
+`score 83%` · `coverage 60%` · $323m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001273441&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 38.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -3917,7 +3885,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +0.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,254,450 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,351,570 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -3933,7 +3901,7 @@ it wanted to.
 
 ### IDR — Idaho Strategic Resources, Inc.
 
-`score 83%` · `coverage 80%` · $219m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001030192&type=10-K)
+`score 83%` · `coverage 80%` · $244m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001030192&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg -3.0%, min -19.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -3954,7 +3922,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 125% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,800,892 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,858,196 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -3965,7 +3933,7 @@ it wanted to.
 
 ### MCRI — MONARCH CASINO & RESORT INC
 
-`score 83%` · `coverage 80%` · $1,844m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000907242&type=10-K)
+`score 83%` · `coverage 80%` · $1,895m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000907242&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 39.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -3976,7 +3944,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 128% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 4% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 49.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.45 (P/E 22.4 ÷ EPS growth 50%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.46 (P/E 23.0 ÷ EPS growth 50%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 49.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.10x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 46,300,000 due within 3 years vs 410,902,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -3986,7 +3954,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -34.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 17,072,569 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 16,766,784 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4016,7 +3984,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 160% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 18% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,151,290 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,280,659 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -4048,7 +4016,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 27% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 387,516 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 384,555 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -4061,7 +4029,7 @@ it wanted to.
 
 ### FC — FRANKLIN COVEY CO
 
-`score 83%` · `coverage 100%` · $150m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000886206&type=10-K)
+`score 83%` · `coverage 100%` · $149m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000886206&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 40.8%, min 7.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -4087,11 +4055,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 321% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -10.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 18% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,128,428 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,100,475 (need ≥ 50,000) — JUDGMENT threshold
 
 ### IPGP — IPG PHOTONICS CORP
 
-`score 83%` · `coverage 100%` · $2,493m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001111928&type=10-K)
+`score 83%` · `coverage 100%` · $2,707m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001111928&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 13.9%, min 8.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -4105,7 +4073,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 18% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 16.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.26x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.71 (P/E 11.4 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.78 (P/E 12.4 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 16.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 898,130,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 48,093,000 due within 3 years vs 1,486,701,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -4117,17 +4085,17 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 99% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -15.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 30,206,280 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 29,421,599 (need ≥ 50,000) — JUDGMENT threshold
 
 ### WINA — WINMARK CORP
 
-`score 83%` · `coverage 92%` · $906m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000908315&type=10-K)
+`score 83%` · `coverage 92%` · $933m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000908315&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 300.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.16` worst peak-to-trough revenue decline 98% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.18` operating income growth ÷ revenue growth = 0.03x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.78 (P/E 22.5 ÷ EPS growth 13%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.83 (P/E 23.2 ÷ EPS growth 13%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 
 **Passed (16)**
 - `2.10` FCF ÷ net income (3y) = 113% (need ≥ 80%) — SOURCED: Smith
@@ -4145,7 +4113,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 126% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -289.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 19,228,666 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 18,972,572 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4153,7 +4121,7 @@ it wanted to.
 
 ### CHE — CHEMED CORP
 
-`score 83%` · `coverage 92%` · $7,140m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000019584&type=10-K)
+`score 83%` · `coverage 92%` · $7,339m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000019584&type=10-K)
 
 **Failed (4)**
 - `2.13` goodwill + intangibles = 36% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -4200,7 +4168,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 3.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,760,740 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,968,795 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4217,7 +4185,7 @@ it wanted to.
 
 ### TCBK — TRICO BANCSHARES /
 
-`score 82%` · `coverage 68%` · $1,548m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000356171&type=10-K)
+`score 82%` · `coverage 68%` · $1,560m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000356171&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 9.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -4228,14 +4196,14 @@ it wanted to.
 - `2.13` goodwill + intangibles = 3% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 6% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 17.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.74 (P/E 13.2 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.75 (P/E 13.3 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 17.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 8.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 122% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,559,006 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,224,838 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4249,7 +4217,7 @@ it wanted to.
 
 ### TAYD — TAYLOR DEVICES, INC.
 
-`score 82%` · `coverage 80%` · $171m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000096536&type=10-K)
+`score 82%` · `coverage 80%` · $179m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000096536&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 19.9%, min -7.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -4270,7 +4238,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 102% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,834,021 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,647,222 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -4302,7 +4270,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 104% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -7.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 10% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 686,939 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 674,500 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -4313,7 +4281,7 @@ it wanted to.
 
 ### ALKS — Alkermes plc.
 
-`score 82%` · `coverage 72%` · $7,552m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001520262&type=10-K)
+`score 82%` · `coverage 72%` · $8,569m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001520262&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 6.6%, min -21.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -4345,7 +4313,7 @@ it wanted to.
 
 ### CMCT — Creative Media & Community Trust Corp
 
-`score 82%` · `coverage 52%` · $19m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000908311&type=10-K)
+`score 82%` · `coverage 52%` · $20m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000908311&type=10-K)
 
 **Failed (2)**
 - `2.16` worst peak-to-trough revenue decline 96% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -4359,7 +4327,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 102,544 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 106,218 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4377,7 +4345,7 @@ it wanted to.
 
 ### SEZL — Sezzle Inc.
 
-`score 82%` · `coverage 52%` · $4,643m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001662991&type=10-K)
+`score 82%` · `coverage 52%` · $5,045m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001662991&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 6.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -4391,7 +4359,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 3.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 64,517,889 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 63,703,677 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4409,7 +4377,7 @@ it wanted to.
 
 ### BRSP — BrightSpire Capital, Inc.
 
-`score 82%` · `coverage 52%` · $398m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001717547&type=10-K)
+`score 82%` · `coverage 52%` · $415m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001717547&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 12.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -4423,7 +4391,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 3.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,281,067 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,272,951 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4441,7 +4409,7 @@ it wanted to.
 
 ### HIPO — Hippo Holdings Inc.
 
-`score 82%` · `coverage 52%` · $950m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001828105&type=10-K)
+`score 82%` · `coverage 52%` · $970m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001828105&type=10-K)
 
 **Failed (2)**
 - `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
@@ -4455,7 +4423,7 @@ it wanted to.
 - `5.11` diluted share count -27.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,142,721 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,327,255 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4473,7 +4441,7 @@ it wanted to.
 
 ### USO — United States Oil Fund, LP
 
-`score 82%` · `coverage 52%` · $1,846m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327068&type=10-K)
+`score 82%` · `coverage 52%` · $1,822m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327068&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 8.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -4487,7 +4455,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 80% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 715,060,227 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 678,207,794 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4505,7 +4473,7 @@ it wanted to.
 
 ### BMI — BADGER METER INC
 
-`score 82%` · `coverage 96%` · $4,407m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000009092&type=10-K)
+`score 82%` · `coverage 96%` · $4,859m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000009092&type=10-K)
 
 **Failed (3)**
 - `2.17` diluted EPS CAGR -87.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
@@ -4530,14 +4498,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 129% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -9.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 50,738,239 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 50,391,842 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### XPEL — XPEL, Inc.
 
-`score 82%` · `coverage 96%` · $1,049m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001767258&type=10-K)
+`score 82%` · `coverage 96%` · $1,086m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001767258&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 35.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -4551,7 +4519,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 42.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.18x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.47 (P/E 19.9 ÷ EPS growth 42%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.49 (P/E 20.6 ÷ EPS growth 42%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 42.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 21,628,812 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 1,614,409 due within 3 years vs 115,171,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -4562,14 +4530,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -5.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 25% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,014,490 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,276,340 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### NGVT — Ingevity Corp
 
-`score 82%` · `coverage 76%` · $1,816m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653477&type=10-K)
+`score 82%` · `coverage 76%` · $1,978m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653477&type=10-K)
 
 **Failed (3)**
 - `2.3` return on incremental invested capital 6.9% (need ≥ 15%) — JUDGMENT
@@ -4589,7 +4557,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 129% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 22% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,008,675 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 18,489,811 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.17` EPS CAGR not derivable
@@ -4601,7 +4569,7 @@ it wanted to.
 
 ### FLNG — Flex LNG Ltd.
 
-`score 81%` · `coverage 92%` · $1,244m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001772253&type=10-K)
+`score 81%` · `coverage 92%` · $1,276m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001772253&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 6.6%, min 2.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -4616,7 +4584,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 146.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.35x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.07 (P/E 10.4 ÷ EPS growth 146%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.07 (P/E 10.6 ÷ EPS growth 146%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 146.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 341,511,000 due within 3 years vs 962,256,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -4625,7 +4593,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 152% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -66.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,381,351 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,562,827 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.11` gross margin: not derivable from filings
@@ -4637,7 +4605,7 @@ it wanted to.
 
 **Failed (2)**
 - `2.5` revenue CAGR 6.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `8.8` median daily dollar volume 15,180 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,311 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (12)**
 - `2.10` FCF ÷ net income (3y) = 192% (need ≥ 80%) — SOURCED: Smith
@@ -4683,7 +4651,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 951% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -25.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,064,377 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 18,046,352 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4715,7 +4683,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 7.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,656,160 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,202,650 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -4729,7 +4697,7 @@ it wanted to.
 
 ### TK — TEEKAY CORP LTD
 
-`score 81%` · `coverage 80%` · $1,126m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000911971&type=10-K)
+`score 81%` · `coverage 80%` · $1,160m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000911971&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 10.3%, min -8.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -4750,7 +4718,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +3.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,441,285 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,426,160 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -4782,7 +4750,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 195% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -17.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 23% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 41,415,656 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 41,157,810 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -4793,7 +4761,7 @@ it wanted to.
 
 ### HIG — HARTFORD INSURANCE GROUP, INC.
 
-`score 81%` · `coverage 72%` · $36,593m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874766&type=10-K)
+`score 81%` · `coverage 72%` · $37,326m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874766&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 0.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -4804,7 +4772,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 176% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 3% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 18.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.79 (P/E 14.6 ÷ EPS growth 19%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.80 (P/E 14.9 ÷ EPS growth 19%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 18.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 0 due within 3 years vs 14,202,000,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -4812,7 +4780,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 9.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 180% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 209,718,749 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 206,306,274 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4825,7 +4793,7 @@ it wanted to.
 
 ### REX — REX AMERICAN RESOURCES Corp
 
-`score 81%` · `coverage 84%` · $1,126m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000744187&type=10-K)
+`score 81%` · `coverage 84%` · $1,139m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000744187&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 11.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -4837,7 +4805,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 109% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 65.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.23 (P/E 14.8 ÷ EPS growth 66%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.23 (P/E 15.0 ÷ EPS growth 66%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 65.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 295,575,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 60,726,000 due within 3 years vs 629,996,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -4857,7 +4825,7 @@ it wanted to.
 
 ### AMPH — Amphastar Pharmaceuticals, Inc.
 
-`score 81%` · `coverage 100%` · $1,205m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001297184&type=10-K)
+`score 81%` · `coverage 100%` · $1,288m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001297184&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 7.3%, min -0.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -4873,7 +4841,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 6% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 349.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 7.17x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.03 (P/E 8.8 ÷ EPS growth 350%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.03 (P/E 9.4 ÷ EPS growth 350%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 349.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 262,863,000 due within 3 years vs 657,656,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` interest coverage after a 30% revenue decline = 3.4x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -4883,11 +4851,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 89% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 36% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,823,363 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,930,535 (need ≥ 50,000) — JUDGMENT threshold
 
 ### REPX — Riley Exploration Permian, Inc.
 
-`score 81%` · `coverage 76%` · $837m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001001614&type=10-K)
+`score 81%` · `coverage 76%` · $821m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001001614&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 35.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -4907,7 +4875,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 236% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -0.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,368,980 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,429,702 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -4919,7 +4887,7 @@ it wanted to.
 
 ### EGAN — EGAIN Corp
 
-`score 81%` · `coverage 76%` · $141m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001066194&type=10-K)
+`score 81%` · `coverage 76%` · $157m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001066194&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR -1.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -4939,7 +4907,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 91% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 989,064 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 996,216 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -4951,7 +4919,7 @@ it wanted to.
 
 ### COLL — COLLEGIUM PHARMACEUTICAL, INC
 
-`score 80%` · `coverage 92%` · $768m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001267565&type=10-K)
+`score 80%` · `coverage 92%` · $766m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001267565&type=10-K)
 
 **Failed (5)**
 - `2.13` goodwill + intangibles = 62% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -4967,7 +4935,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 11% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 14.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.96x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.08 (P/E 16.0 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.07 (P/E 15.9 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 14.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 316,978,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 11,500,000 due within 3 years vs 1,154,009,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -4983,7 +4951,7 @@ it wanted to.
 
 ### NJR — NEW JERSEY RESOURCES CORP
 
-`score 80%` · `coverage 96%` · $5,651m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000356309&type=10-K)
+`score 80%` · `coverage 96%` · $5,736m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000356309&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 14.1%, min 11.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -4998,7 +4966,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 7% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 33.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.28x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.58 (P/E 19.5 ÷ EPS growth 34%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.59 (P/E 19.8 ÷ EPS growth 34%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 33.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.04x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 60,000,000 due within 3 years vs 850,920,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -5015,7 +4983,7 @@ it wanted to.
 
 ### MGY — Magnolia Oil & Gas Corp
 
-`score 80%` · `coverage 72%` · $6,083m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001698990&type=10-K)
+`score 80%` · `coverage 72%` · $6,173m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001698990&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 33.9%, min -67.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5034,7 +5002,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 720% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -37.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 90,143,609 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 87,997,724 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -5047,7 +5015,7 @@ it wanted to.
 
 ### APLE — Apple Hospitality REIT, Inc.
 
-`score 80%` · `coverage 72%` · $4,486m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001418121&type=10-K)
+`score 80%` · `coverage 72%` · $4,668m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001418121&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 3.0%, min -1.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5066,7 +5034,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 365% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 42,293,470 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 42,428,842 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -5079,7 +5047,7 @@ it wanted to.
 
 ### NMM — Navios Maritime Partners L.P.
 
-`score 80%` · `coverage 68%` · $2,324m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001415921&type=10-K)
+`score 80%` · `coverage 68%` · $2,422m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001415921&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 79.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -5097,7 +5065,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 86% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -67.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 13,664,769 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,923,841 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -5111,7 +5079,7 @@ it wanted to.
 
 ### MIND — MIND TECHNOLOGY, INC
 
-`score 80%` · `coverage 68%` · $22m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000926423&type=10-K)
+`score 80%` · `coverage 68%` · $21m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000926423&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -13.6%, min -57.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5129,7 +5097,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -33.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 306,830 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 288,036 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -5159,7 +5127,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = -23.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 984% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 20,161,470 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 21,408,627 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -5175,7 +5143,7 @@ it wanted to.
 
 ### SUPN — Supernus, Inc.
 
-`score 80%` · `coverage 52%` · $3,377m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001625297&type=10-K)
+`score 80%` · `coverage 52%` · $3,633m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001625297&type=10-K)
 
 **Failed (2)**
 - `5.5` interest coverage after a 30% revenue decline = -15.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -5189,7 +5157,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -21.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 61,659,582 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 62,228,460 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -5207,7 +5175,7 @@ it wanted to.
 
 ### WEYS — WEYCO GROUP INC
 
-`score 80%` · `coverage 96%` · $506m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000106532&type=10-K)
+`score 80%` · `coverage 96%` · $518m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000106532&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 10.2%, min -3.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5222,7 +5190,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 4% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 14.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 4.56x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.17 (P/E 16.7 ÷ EPS growth 14%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.20 (P/E 17.1 ÷ EPS growth 14%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 14.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 39,827,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -5232,14 +5200,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 138% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -13.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,178,637 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,252,731 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### ALG — ALAMO GROUP INC
 
-`score 80%` · `coverage 96%` · $1,528m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000897077&type=10-K)
+`score 80%` · `coverage 96%` · $1,770m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000897077&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 13.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -5254,7 +5222,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 4% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 32.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.10x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.35 (P/E 11.2 ÷ EPS growth 33%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.40 (P/E 13.0 ÷ EPS growth 33%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 32.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 396,200,000 due within 3 years vs 477,501,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -5264,14 +5232,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 74% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 24% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 24,055,976 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 24,970,066 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.1` net debt ÷ EBITDA: not derivable from filings
 
 ### ROCK — GIBRALTAR INDUSTRIES, INC.
 
-`score 80%` · `coverage 96%` · $793m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000912562&type=10-K)
+`score 80%` · `coverage 96%` · $945m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000912562&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 12.0%, min 8.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5285,7 +5253,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 25% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 22.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 8.63x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.32 (P/E 7.2 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.38 (P/E 8.6 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 22.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 60,675,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 211,200,000 due within 3 years vs 883,256,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -5296,20 +5264,20 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 123% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -21.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 25% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,215,692 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,505,246 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### CHR — Cheer Holding, Inc.
 
-`score 80%` · `coverage 96%` · $10m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001738758&type=10-K)
+`score 80%` · `coverage 96%` · $11m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001738758&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 7.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.18` operating income growth ÷ revenue growth = -0.21x (need ≥ 1.00x) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -16.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
-- `8.8` median daily dollar volume 38,440 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 32,683 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (17)**
 - `2.1` ROIC avg 24.8%, min 18.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5319,7 +5287,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 12% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 3% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 497.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.00 (P/E 0.3 ÷ EPS growth 497%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.00 (P/E 0.4 ÷ EPS growth 497%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 497.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 190,189,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -5335,7 +5303,7 @@ it wanted to.
 
 ### DEA — Easterly Government Properties, Inc.
 
-`score 80%` · `coverage 84%` · $1,007m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622194&type=10-K)
+`score 80%` · `coverage 84%` · $1,040m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622194&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 5.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -5348,7 +5316,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 6% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 2% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 48.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.10 (P/E 53.6 ÷ EPS growth 49%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.14 (P/E 55.3 ÷ EPS growth 49%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 48.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -5357,7 +5325,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 649% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,208,155 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,313,071 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -5367,7 +5335,7 @@ it wanted to.
 
 ### RDVT — Red Violet, Inc.
 
-`score 80%` · `coverage 84%` · $1,093m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001720116&type=10-K)
+`score 80%` · `coverage 84%` · $1,136m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001720116&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -3.0%, min -21.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5382,14 +5350,14 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 240% (need ≥ 80%) — SOURCED: Smith
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 116.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.34 (P/E 156.1 ÷ EPS growth 116%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.39 (P/E 162.3 ÷ EPS growth 116%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 116.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 34,352,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 7.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 439% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 13,614,149 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,597,740 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.11` gross margin: not derivable from filings
@@ -5399,7 +5367,7 @@ it wanted to.
 
 ### WNC — WABASH NATIONAL Corp
 
-`score 79%` · `coverage 80%` · $405m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879526&type=10-K)
+`score 79%` · `coverage 80%` · $465m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879526&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 14.1%, min -8.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5420,7 +5388,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 132% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -26.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,613,821 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,131,531 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -5431,7 +5399,7 @@ it wanted to.
 
 ### ZUMZ — Zumiez Inc
 
-`score 79%` · `coverage 80%` · $199m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318008&type=10-K)
+`score 79%` · `coverage 80%` · $222m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318008&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 10.5%, min -16.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5463,7 +5431,7 @@ it wanted to.
 
 ### BMBL — Bumble Inc.
 
-`score 79%` · `coverage 80%` · $715m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001830043&type=10-K)
+`score 79%` · `coverage 80%` · $718m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001830043&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -1.2%, min -5.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5484,7 +5452,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 9.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 316% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +3.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,303,662 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,661,968 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -5495,7 +5463,7 @@ it wanted to.
 
 ### YRD — Yiren Digital Ltd.
 
-`score 79%` · `coverage 68%` · $48m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001631761&type=10-K)
+`score 79%` · `coverage 68%` · $43m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001631761&type=10-K)
 
 **Failed (3)**
 - `2.16` worst peak-to-trough revenue decline 60% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -5513,7 +5481,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 104% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 55,076 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 51,058 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -5527,7 +5495,7 @@ it wanted to.
 
 ### EBC — Eastern Bankshares, Inc.
 
-`score 79%` · `coverage 68%` · $4,796m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001810546&type=10-K)
+`score 79%` · `coverage 68%` · $4,994m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001810546&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR -20.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -5538,14 +5506,14 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 114% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 3% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 121.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.17 (P/E 20.7 ÷ EPS growth 121%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.18 (P/E 21.5 ÷ EPS growth 121%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 121.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count -1.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 125% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 47,777,820 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 47,169,280 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -5559,7 +5527,7 @@ it wanted to.
 
 ### VTS — Vitesse Energy, Inc.
 
-`score 79%` · `coverage 64%` · $602m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944558&type=10-K)
+`score 79%` · `coverage 64%` · $598m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944558&type=10-K)
 
 **Failed (2)**
 - `2.1` ROIC avg 15.8%, min 5.0% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5576,7 +5544,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 417% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -26.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,378,720 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,545,006 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -5589,9 +5557,41 @@ it wanted to.
 - `5.4` maturity schedule not tagged in XBRL
 - `5.5` interest coverage after a 30% revenue decline: not derivable from filings
 
+### FCFS — FirstCash Holdings, Inc.
+
+`score 79%` · `coverage 76%` · $7,697m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000840489&type=10-K)
+
+**Failed (4)**
+- `2.5` revenue CAGR 8.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
+- `2.13` goodwill + intangibles = 44% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
+- `3.2` PEG 1.51 (P/E 35.1 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `7.8` goodwill + intangibles ÷ assets = 44% (need ≤ 40%) — JUDGMENT threshold
+
+**Passed (12)**
+- `2.10` FCF ÷ net income (3y) = 162% (need ≥ 80%) — SOURCED: Smith
+- `2.11` gross margin = 40% (need ≥ 35%) — JUDGMENT threshold
+- `2.16` worst peak-to-trough revenue decline 9% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
+- `2.17` diluted EPS CAGR 23.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
+- `3.7` EPS growth alone delivers 23.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
+- `5.4` 581,378,000 due within 3 years vs 1,243,077,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
+- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
+- `5.11` diluted share count +0.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
+- `5.12` no preferred stock outstanding — JUDGMENT
+- `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
+- `7.1` FCF ÷ net income (5y) = 155% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
+- `8.8` median daily dollar volume 82,398,040 (need ≥ 50,000) — JUDGMENT threshold
+
+**Unanswered (6)**
+- `2.1` fewer than 3 years of derivable ROIC
+- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
+- `2.18` operating income growth ÷ revenue growth: not derivable from filings
+- `5.1` net debt ÷ EBITDA: not derivable from filings
+- `5.5` interest coverage after a 30% revenue decline: not derivable from filings
+- `7.2` receivables or revenue history incomplete
+
 ### LMB — Limbach Holdings, Inc.
 
-`score 79%` · `coverage 100%` · $620m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001606163&type=10-K)
+`score 79%` · `coverage 100%` · $649m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001606163&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 1.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -5608,7 +5608,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 14% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 38.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 16.07x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.77 (P/E 29.9 ÷ EPS growth 39%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.80 (P/E 31.3 ÷ EPS growth 39%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 38.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 5,103,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 46,967,000 due within 3 years vs 210,230,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -5617,11 +5617,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 293% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 14% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 13,314,431 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,987,420 (need ≥ 50,000) — JUDGMENT threshold
 
 ### KAI — KADANT INC
 
-`score 79%` · `coverage 100%` · $3,093m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000886346&type=10-K)
+`score 79%` · `coverage 100%` · $3,331m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000886346&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 11.0%, min 8.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5636,7 +5636,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 10% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 27.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.83x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.97 (P/E 26.6 ÷ EPS growth 28%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.04 (P/E 28.7 ÷ EPS growth 28%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 27.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.37x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 5,957,000 due within 3 years vs 504,917,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -5647,11 +5647,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 124% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -8.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 36,303,952 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 35,764,750 (need ≥ 50,000) — JUDGMENT threshold
 
 ### VTSI — VirTra, Inc
 
-`score 79%` · `coverage 100%` · $47m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001085243&type=10-K)
+`score 79%` · `coverage 100%` · $46m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001085243&type=10-K)
 
 **Failed (5)**
 - `2.10` FCF ÷ net income (3y) = -5% (need ≥ 80%) — SOURCED: Smith
@@ -5669,7 +5669,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 1% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 45.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 5.54x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.12 (P/E 5.4 ÷ EPS growth 45%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.12 (P/E 5.3 ÷ EPS growth 45%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 45.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 17,912,037 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 823,068 due within 3 years vs 18,040,827 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -5713,7 +5713,7 @@ it wanted to.
 
 ### MMSI — MERIT MEDICAL SYSTEMS INC
 
-`score 79%` · `coverage 84%` · $5,053m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000856982&type=10-K)
+`score 79%` · `coverage 84%` · $5,207m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000856982&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 3.7%, min -0.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5735,7 +5735,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 196% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -1.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 59,581,129 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 54,687,068 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -5745,7 +5745,7 @@ it wanted to.
 
 ### SSTK — Shutterstock, Inc.
 
-`score 78%` · `coverage 92%` · $82m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001549346&type=10-K)
+`score 78%` · `coverage 92%` · $85m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001549346&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 9.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -5761,7 +5761,7 @@ it wanted to.
 - `2.11` gross margin = 60% (need ≥ 35%) — JUDGMENT threshold
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 15.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.05 (P/E 0.7 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.05 (P/E 0.8 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 15.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.12x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -5769,7 +5769,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 5.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 166% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 3,977,612 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,828,168 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -5777,7 +5777,7 @@ it wanted to.
 
 ### CAVA — CAVA GROUP, INC.
 
-`score 78%` · `coverage 56%` · $5,707m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001639438&type=10-K)
+`score 78%` · `coverage 56%` · $6,512m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001639438&type=10-K)
 
 **Failed (3)**
 - `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
@@ -5792,7 +5792,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 184,274,061 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 178,705,314 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -5809,7 +5809,7 @@ it wanted to.
 
 ### WAY — Waystar Holding Corp.
 
-`score 78%` · `coverage 56%` · $5,102m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001990354&type=10-K)
+`score 78%` · `coverage 56%` · $5,379m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001990354&type=10-K)
 
 **Failed (3)**
 - `2.13` goodwill + intangibles = 88% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -5824,7 +5824,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 1.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +3.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 50,521,063 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 49,573,062 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -5841,7 +5841,7 @@ it wanted to.
 
 ### OPLN — OPENLANE, Inc.
 
-`score 78%` · `coverage 68%` · $4,105m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001395942&type=10-K)
+`score 78%` · `coverage 68%` · $4,362m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001395942&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 2.6%, min -6.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5859,7 +5859,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 185% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -21.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 29% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 37,314,854 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 37,134,240 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -5873,7 +5873,7 @@ it wanted to.
 
 ### DOUG — Douglas Elliman Inc.
 
-`score 78%` · `coverage 68%` · $130m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001878897&type=10-K)
+`score 78%` · `coverage 68%` · $144m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001878897&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 14.7%, min -73.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -5891,7 +5891,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 699% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -22.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 734,616 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 760,978 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -5905,7 +5905,7 @@ it wanted to.
 
 ### RDN — RADIAN GROUP INC
 
-`score 78%` · `coverage 80%` · $4,659m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000890926&type=10-K)
+`score 78%` · `coverage 80%` · $4,690m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000890926&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR -6.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -5917,7 +5917,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 23% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 23.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.33 (P/E 7.7 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.33 (P/E 7.8 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 23.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 211,386,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -5926,7 +5926,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 93% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 40,678,492 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 40,524,122 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -5937,7 +5937,7 @@ it wanted to.
 
 ### CUBE — CubeSmart
 
-`score 78%` · `coverage 80%` · $9,955m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001298675&type=10-K)
+`score 78%` · `coverage 80%` · $10,336m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001298675&type=10-K)
 
 **Failed (3)**
 - `5.5` interest coverage after a 30% revenue decline = -2.4x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -5951,14 +5951,14 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 28.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.85 (P/E 24.1 ÷ EPS growth 28%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.88 (P/E 25.1 ÷ EPS growth 28%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 28.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 68,757,000 due within 3 years vs 1,550,068,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 183% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 90,340,945 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 90,523,892 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -5969,7 +5969,7 @@ it wanted to.
 
 ### LGCY — Legacy Education Inc.
 
-`score 78%` · `coverage 88%` · $101m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001836754&type=10-K)
+`score 78%` · `coverage 88%` · $103m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001836754&type=10-K)
 
 **Failed (4)**
 - `2.10` FCF ÷ net income (3y) = 63% (need ≥ 80%) — SOURCED: Smith
@@ -5984,7 +5984,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 46.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.91x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.29 (P/E 13.4 ÷ EPS growth 46%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.29 (P/E 13.7 ÷ EPS growth 46%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 46.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 19,731,742 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 294,976 due within 3 years vs 41,088,114 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -5992,7 +5992,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 15% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 435,160 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 423,158 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -6001,7 +6001,7 @@ it wanted to.
 
 ### HTCO — High-Trend International Group
 
-`score 78%` · `coverage 76%` · $7m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001928948&type=10-K)
+`score 78%` · `coverage 76%` · $8m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001928948&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 6.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6021,7 +6021,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 339% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -7.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 158,182 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 139,230 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -6033,7 +6033,7 @@ it wanted to.
 
 ### ACNB — ACNB CORP
 
-`score 78%` · `coverage 56%` · $660m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000715579&type=10-K)
+`score 78%` · `coverage 56%` · $675m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000715579&type=10-K)
 
 **Failed (2)**
 - `2.17` diluted EPS CAGR -5.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
@@ -6048,7 +6048,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 120% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,673,176 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,658,670 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -6065,7 +6065,7 @@ it wanted to.
 
 ### CBU — COMMUNITY FINANCIAL SYSTEM, INC.
 
-`score 78%` · `coverage 56%` · $3,231m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723188&type=10-K)
+`score 78%` · `coverage 56%` · $3,309m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723188&type=10-K)
 
 **Failed (2)**
 - `2.17` diluted EPS CAGR -7.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
@@ -6080,7 +6080,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 114% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,088,087 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,939,718 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -6097,7 +6097,7 @@ it wanted to.
 
 ### JBSS — SANFILIPPO JOHN B & SON INC
 
-`score 78%` · `coverage 96%` · $496m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000880117&type=10-K)
+`score 78%` · `coverage 96%` · $497m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000880117&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 7.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6122,20 +6122,20 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 103% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,477,080 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,388,056 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### GHM — GRAHAM CORP
 
-`score 78%` · `coverage 96%` · $821m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000716314&type=10-K)
+`score 78%` · `coverage 96%` · $898m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000716314&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 0.4%, min -9.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.11` gross margin = 22% (need ≥ 35%) — JUDGMENT threshold
 - `2.16` worst peak-to-trough revenue decline 43% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `3.2` PEG 8.67 (P/E 180.2 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 9.48 (P/E 197.0 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` interest coverage after a 30% revenue decline = -21.2x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 
 **Passed (16)**
@@ -6154,14 +6154,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 4914% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -15.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,509,410 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,146,360 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
 
 ### CSV — CARRIAGE SERVICES INC
 
-`score 78%` · `coverage 96%` · $461m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001016281&type=10-K)
+`score 78%` · `coverage 96%` · $503m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001016281&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 5.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6176,7 +6176,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 2% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 34.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.40x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.40 (P/E 13.8 ÷ EPS growth 34%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.44 (P/E 15.1 ÷ EPS growth 34%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 34.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.04x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 2,835,000 due within 3 years vs 173,818,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -6186,20 +6186,20 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 179% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +0.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 33% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,580,687 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,936,413 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### AGX — ARGAN INC
 
-`score 78%` · `coverage 84%` · $3,773m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100591&type=10-K)
+`score 78%` · `coverage 84%` · $4,116m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100591&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 13.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.11` gross margin = 14% (need ≥ 35%) — JUDGMENT threshold
 - `2.16` worst peak-to-trough revenue decline 73% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `3.2` PEG 7.03 (P/E 116.6 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 7.67 (P/E 127.2 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `7.2` receivables growing +73.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 
 **Passed (13)**
@@ -6215,7 +6215,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 387% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 133,798,004 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 124,743,961 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -6225,7 +6225,7 @@ it wanted to.
 
 ### FHB — FIRST HAWAIIAN, INC.
 
-`score 78%` · `coverage 76%` · $2,811m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036377&type=10-K)
+`score 78%` · `coverage 76%` · $2,839m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036377&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 4.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6236,7 +6236,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 137% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 4% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 7% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `3.2` PEG 1.36 (P/E 12.0 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.37 (P/E 12.1 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net cash position of 276,624,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 100,020,000 due within 3 years vs 1,243,738,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -6289,7 +6289,7 @@ it wanted to.
 
 ### DEI — Douglas Emmett Inc
 
-`score 77%` · `coverage 64%` · $1,566m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001364250&type=10-K)
+`score 77%` · `coverage 64%` · $1,645m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001364250&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 137.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6306,7 +6306,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 423% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 19,396,880 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 19,398,956 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -6321,7 +6321,7 @@ it wanted to.
 
 ### SHO — Sunstone Hotel Investors, Inc.
 
-`score 77%` · `coverage 64%` · $2,250m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001295810&type=10-K)
+`score 77%` · `coverage 64%` · $2,281m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001295810&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 54.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6338,7 +6338,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 972% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 25,740,145 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 24,010,667 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -6353,7 +6353,7 @@ it wanted to.
 
 ### TIPT — TIPTREE INC.
 
-`score 77%` · `coverage 64%` · $646m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001393726&type=10-K)
+`score 77%` · `coverage 64%` · $633m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001393726&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR -76.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6385,7 +6385,7 @@ it wanted to.
 
 ### GASS — StealthGas Inc.
 
-`score 77%` · `coverage 84%` · $275m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001328919&type=10-K)
+`score 77%` · `coverage 84%` · $268m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001328919&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 2.2%, min -3.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -6398,7 +6398,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 13% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 64.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.08 (P/E 5.3 ÷ EPS growth 65%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.08 (P/E 5.2 ÷ EPS growth 65%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 64.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 18,813,174 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 32,287,305 due within 3 years vs 335,767,885 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -6407,7 +6407,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 257% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 910,314 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 914,892 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -6417,7 +6417,7 @@ it wanted to.
 
 ### ANDE — Andersons, Inc.
 
-`score 77%` · `coverage 72%` · $1,514m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000821026&type=10-K)
+`score 77%` · `coverage 72%` · $1,460m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000821026&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 3.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6429,14 +6429,14 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 252% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 5% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 133.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.11 (P/E 15.0 ÷ EPS growth 133%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.11 (P/E 14.4 ÷ EPS growth 133%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 133.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 243% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 22,479,637 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,239,137 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -6449,7 +6449,7 @@ it wanted to.
 
 ### DIOD — DIODES INC /DEL/
 
-`score 77%` · `coverage 100%` · $3,334m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000029002&type=10-K)
+`score 77%` · `coverage 100%` · $3,646m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000029002&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 15.7%, min 9.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -6463,7 +6463,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 17% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 37.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.18x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.39 (P/E 14.7 ÷ EPS growth 38%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.43 (P/E 16.0 ÷ EPS growth 38%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 37.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 294,380,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 24,279,000 due within 3 years vs 706,570,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -6475,11 +6475,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 72% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -13.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 44,860,236 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 45,081,425 (need ≥ 50,000) — JUDGMENT threshold
 
 ### PLPC — PREFORMED LINE PRODUCTS CO
 
-`score 77%` · `coverage 100%` · $1,204m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080035&type=10-K)
+`score 77%` · `coverage 100%` · $1,315m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080035&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 10.9%, min 8.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -6494,7 +6494,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 13% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 28.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.18x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.67 (P/E 19.0 ÷ EPS growth 28%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.73 (P/E 20.8 ÷ EPS growth 28%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 28.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 16,452,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 25,300,000 due within 3 years vs 254,169,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -6505,11 +6505,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -8.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 29,184,051 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 28,940,838 (need ≥ 50,000) — JUDGMENT threshold
 
 ### TNC — TENNANT CO
 
-`score 77%` · `coverage 100%` · $1,259m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097134&type=10-K)
+`score 77%` · `coverage 100%` · $1,342m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097134&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 12.1%, min 7.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -6524,7 +6524,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 12% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 47.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 3.94x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.24 (P/E 11.5 ÷ EPS growth 48%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.26 (P/E 12.3 ÷ EPS growth 48%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 47.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.42x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 1,000,000 due within 3 years vs 574,200,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -6535,16 +6535,16 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 95% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -0.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 20% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,054,900 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,102,600 (need ≥ 50,000) — JUDGMENT threshold
 
 ### FICO — FAIR ISAAC CORP
 
-`score 77%` · `coverage 100%` · $14,845m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000814547&type=10-K)
+`score 77%` · `coverage 100%` · $15,150m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000814547&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 9.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.13` goodwill + intangibles = 42% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 1.91 (P/E 28.9 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.95 (P/E 29.5 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net debt ÷ EBITDA = 3.91x (need ≤ 1.50x) — JUDGMENT threshold
 - `7.2` receivables growing +8.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 42% (need ≤ 40%) — JUDGMENT threshold
@@ -6565,11 +6565,11 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 8.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 121% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 394,353,084 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 396,232,421 (need ≥ 50,000) — JUDGMENT threshold
 
 ### HALO — HALOZYME THERAPEUTICS, INC.
 
-`score 77%` · `coverage 100%` · $10,415m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001159036&type=10-K)
+`score 77%` · `coverage 100%` · $10,808m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001159036&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 10.1%, min -5.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -6584,7 +6584,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 102% (need ≥ 80%) — SOURCED: Smith
 - `2.11` gross margin = 77% (need ≥ 35%) — JUDGMENT threshold
 - `2.17` diluted EPS CAGR 32.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.16 (P/E 37.0 ÷ EPS growth 32%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.20 (P/E 38.4 ÷ EPS growth 32%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 32.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 714,201,000 due within 3 years vs 1,238,201,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` interest coverage after a 30% revenue decline = 7.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -6599,12 +6599,12 @@ it wanted to.
 
 ### FTDR — Frontdoor, Inc.
 
-`score 77%` · `coverage 80%` · $6,021m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001727263&type=10-K)
+`score 77%` · `coverage 80%` · $6,342m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001727263&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 6.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.13` goodwill + intangibles = 112% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 2.04 (P/E 35.2 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.14 (P/E 37.1 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `7.2` receivables growing +6.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 112% (need ≤ 40%) — JUDGMENT threshold
 
@@ -6620,7 +6620,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 123% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 43,203,722 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 44,944,785 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -6631,7 +6631,7 @@ it wanted to.
 
 ### LNTH — Lantheus Holdings, Inc.
 
-`score 77%` · `coverage 80%` · $6,677m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001521036&type=10-K)
+`score 77%` · `coverage 80%` · $6,683m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001521036&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 15.7%, min -13.9% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -6652,7 +6652,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 237% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -3.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 105,517,443 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 103,733,598 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -6679,7 +6679,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 93% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,994,508 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,960,336 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -6695,7 +6695,7 @@ it wanted to.
 
 ### SEAT — Vivid Seats Inc.
 
-`score 77%` · `coverage 60%` · $18m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001856031&type=10-K)
+`score 77%` · `coverage 60%` · $30m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001856031&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 195.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6711,7 +6711,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 245% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -184.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 308,100 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 327,294 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -6727,13 +6727,13 @@ it wanted to.
 
 ### DSWL — DESWELL INDUSTRIES INC
 
-`score 77%` · `coverage 88%` · $48m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000946936&type=10-K)
+`score 77%` · `coverage 88%` · $49m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000946936&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 6.1%, min 2.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.5` revenue CAGR 2.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.11` gross margin = 20% (need ≥ 35%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 16,422 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,400 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (15)**
 - `2.10` FCF ÷ net income (3y) = 130% (need ≥ 80%) — SOURCED: Smith
@@ -6741,7 +6741,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 19% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 879.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.26x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.01 (P/E 6.2 ÷ EPS growth 879%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.01 (P/E 6.3 ÷ EPS growth 879%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 879.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -6759,7 +6759,7 @@ it wanted to.
 
 ### OLED — UNIVERSAL DISPLAY CORP \PA\
 
-`score 77%` · `coverage 88%` · $3,495m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005284&type=10-K)
+`score 77%` · `coverage 88%` · $3,896m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005284&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 10.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6773,7 +6773,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 5% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 14.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.09x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.17 (P/E 17.2 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.30 (P/E 19.2 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 14.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = 1805.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -6797,7 +6797,7 @@ it wanted to.
 - `2.5` revenue CAGR 3.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `5.5` interest coverage after a 30% revenue decline = -9.2x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `7.2` receivables growing +9.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,976 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,714 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (15)**
 - `2.10` FCF ÷ net income (3y) = 139% (need ≥ 80%) — SOURCED: Smith
@@ -6823,7 +6823,7 @@ it wanted to.
 
 ### CGNT — Cognyte Software Ltd.
 
-`score 77%` · `coverage 68%` · $533m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001824814&type=10-K)
+`score 77%` · `coverage 68%` · $599m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001824814&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 16.5%, min -12.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -6855,7 +6855,7 @@ it wanted to.
 
 ### HOS — HORNBECK OFFSHORE SERVICES, INC.
 
-`score 76%` · `coverage 76%` · $1,094m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866829&type=10-K)
+`score 76%` · `coverage 76%` · $1,227m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866829&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 0.6%, min -2.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -6875,7 +6875,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +0.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 17,581,895 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 17,825,735 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -6887,7 +6887,7 @@ it wanted to.
 
 ### DFIN — Donnelley Financial Solutions, Inc.
 
-`score 76%` · `coverage 76%` · $1,572m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001669811&type=10-K)
+`score 76%` · `coverage 76%` · $1,603m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001669811&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 20.5%, min 0.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -6919,7 +6919,7 @@ it wanted to.
 
 ### IBEX — IBEX Ltd
 
-`score 76%` · `coverage 84%` · $720m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001720420&type=10-K)
+`score 76%` · `coverage 84%` · $782m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001720420&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 4.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -6933,7 +6933,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 3% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 37.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 6.89x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.57 (P/E 21.4 ÷ EPS growth 37%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.62 (P/E 23.2 ÷ EPS growth 37%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 37.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 14,527,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -6941,7 +6941,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,219,680 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,411,282 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -6973,7 +6973,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 265% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 76,980,563 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 82,667,303 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -6983,7 +6983,7 @@ it wanted to.
 
 ### BRLT — Brilliant Earth Group, Inc.
 
-`score 76%` · `coverage 84%` · $10m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001866757&type=10-K)
+`score 76%` · `coverage 84%` · $11m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001866757&type=10-K)
 
 **Failed (4)**
 - `2.17` diluted EPS CAGR -29.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
@@ -7015,7 +7015,7 @@ it wanted to.
 
 ### GILT — GILAT SATELLITE NETWORKS LTD
 
-`score 76%` · `coverage 92%` · $351m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000897322&type=10-K)
+`score 76%` · `coverage 92%` · $369m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000897322&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 10.9%, min 1.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7039,7 +7039,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 109% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -8.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 15% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,986,140 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,050,456 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -7047,7 +7047,7 @@ it wanted to.
 
 ### SRTS — Sensus Healthcare, Inc.
 
-`score 76%` · `coverage 92%` · $37m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001494891&type=10-K)
+`score 76%` · `coverage 92%` · $35m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001494891&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 526.1%, min -32.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7063,7 +7063,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 17.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.61x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.32 (P/E 5.6 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.30 (P/E 5.3 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 17.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.11` diluted share count -0.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -7071,7 +7071,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +2.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 72,020 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 76,728 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `5.1` net debt ÷ EBITDA: not derivable from filings
@@ -7111,7 +7111,7 @@ it wanted to.
 
 ### WLKP — Westlake Chemical Partners LP
 
-`score 76%` · `coverage 64%` · $730m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001604665&type=10-K)
+`score 76%` · `coverage 64%` · $745m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001604665&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 147.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -7128,7 +7128,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 575% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -121.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 491,524 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 505,025 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -7143,7 +7143,7 @@ it wanted to.
 
 ### PJT — PJT Partners Inc.
 
-`score 76%` · `coverage 56%` · $3,490m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001626115&type=10-K)
+`score 76%` · `coverage 56%` · $3,680m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001626115&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 3.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -7158,7 +7158,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 342% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 60,721,178 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 60,575,523 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -7175,7 +7175,7 @@ it wanted to.
 
 ### NTB — Bank of N.T. Butterfield & Son Ltd
 
-`score 76%` · `coverage 56%` · $2,142m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653242&type=10-K)
+`score 76%` · `coverage 56%` · $2,192m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653242&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 5.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -7190,7 +7190,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 130% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,336,379 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,521,369 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -7207,7 +7207,7 @@ it wanted to.
 
 ### SDRL — SEADRILL Ltd
 
-`score 76%` · `coverage 64%` · $2,381m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001737706&type=10-K)
+`score 76%` · `coverage 64%` · $2,595m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001737706&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg -86.9%, min -441.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7224,7 +7224,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -17.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 27,913,808 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 27,758,221 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -7239,7 +7239,7 @@ it wanted to.
 
 ### INNV — InnovAge Holding Corp.
 
-`score 76%` · `coverage 64%` · $1,250m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001834376&type=10-K)
+`score 76%` · `coverage 64%` · $1,285m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001834376&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg -7.0%, min -12.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7256,7 +7256,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -6.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 27% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,168,662 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,122,210 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -7271,7 +7271,7 @@ it wanted to.
 
 ### SBC — SBC Medical Group Holdings Inc
 
-`score 76%` · `coverage 64%` · $532m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001930313&type=10-K)
+`score 76%` · `coverage 64%` · $603m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001930313&type=10-K)
 
 **Failed (3)**
 - `2.10` FCF ÷ net income (3y) = 67% (need ≥ 80%) — SOURCED: Smith
@@ -7288,7 +7288,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 6.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 20% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 850,398 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 880,396 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -7303,7 +7303,7 @@ it wanted to.
 
 ### PED — PEDEVCO CORP
 
-`score 76%` · `coverage 72%` · $127m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001141197&type=10-K)
+`score 76%` · `coverage 72%` · $122m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001141197&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -4.3%, min -27.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7322,7 +7322,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 4.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 229,257 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 229,250 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -7335,7 +7335,7 @@ it wanted to.
 
 ### AIRT — AIR T INC
 
-`score 76%` · `coverage 72%` · $57m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000353184&type=10-K)
+`score 76%` · `coverage 72%` · $64m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000353184&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -0.5%, min -7.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7354,7 +7354,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -11.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 524,480 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 476,254 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -7367,7 +7367,7 @@ it wanted to.
 
 ### SCOR — COMSCORE, INC.
 
-`score 76%` · `coverage 72%` · $47m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001158172&type=10-K)
+`score 76%` · `coverage 72%` · $50m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001158172&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -28.9%, min -61.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7386,7 +7386,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -5.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 146,190 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 147,920 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -7399,7 +7399,7 @@ it wanted to.
 
 ### BYRN — Byrna Technologies Inc.
 
-`score 76%` · `coverage 72%` · $72m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001354866&type=10-K)
+`score 76%` · `coverage 72%` · $75m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001354866&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -1.9%, min -24.1% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7418,7 +7418,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 4.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,243,752 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,173,456 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -7431,7 +7431,7 @@ it wanted to.
 
 ### HRMY — Harmony Biosciences Holdings, Inc.
 
-`score 76%` · `coverage 80%` · $1,914m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001802665&type=10-K)
+`score 76%` · `coverage 80%` · $2,085m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001802665&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 53.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -7452,7 +7452,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 246% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -20.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 30,909,444 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 30,894,211 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -7463,10 +7463,10 @@ it wanted to.
 
 ### TRNO — Terreno Realty Corp
 
-`score 76%` · `coverage 72%` · $7,113m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001476150&type=10-K)
+`score 76%` · `coverage 72%` · $7,346m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001476150&type=10-K)
 
 **Failed (3)**
-- `3.2` PEG 2.98 (P/E 47.0 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.07 (P/E 48.5 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.11` diluted share count +7.7%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` preferred stock of 46,000,000 ranks ahead of common
 
@@ -7495,7 +7495,7 @@ it wanted to.
 
 ### WTFC — WINTRUST FINANCIAL CORP
 
-`score 76%` · `coverage 72%` · $9,755m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001015328&type=10-K)
+`score 76%` · `coverage 72%` · $10,088m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001015328&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 9.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -7507,14 +7507,14 @@ it wanted to.
 - `2.13` goodwill + intangibles = 2% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 25.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.61 (P/E 15.7 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.63 (P/E 16.2 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 25.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 477,536,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count +1.7%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.1` FCF ÷ net income (5y) = 120% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 72,445,373 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 70,807,298 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -7527,7 +7527,7 @@ it wanted to.
 
 ### OPXS — Optex Systems Holdings Inc
 
-`score 76%` · `coverage 88%` · $53m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001397016&type=10-K)
+`score 76%` · `coverage 88%` · $52m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001397016&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 16.5%, min -3.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7541,7 +7541,7 @@ it wanted to.
 - `2.5` revenue CAGR 23.1% — in Mayer's band (SOURCED: Mayer)
 - `2.13` goodwill + intangibles = 4% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 29.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.48 (P/E 14.0 ÷ EPS growth 29%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.47 (P/E 13.7 ÷ EPS growth 29%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 29.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = 41.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -7550,7 +7550,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -17.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 167,634 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 149,792 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -7559,7 +7559,7 @@ it wanted to.
 
 ### ARRY — Array Technologies, Inc.
 
-`score 76%` · `coverage 96%` · $584m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001820721&type=10-K)
+`score 76%` · `coverage 96%` · $685m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001820721&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 9.9%, min -3.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7575,7 +7575,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 4% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 22.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.42x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.19 (P/E 4.3 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.22 (P/E 5.0 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 22.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.24x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 337,802,000 due within 3 years vs 1,007,890,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -7584,14 +7584,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 179% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -9.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 28,773,603 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 27,872,308 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### PDEX — PRO DEX INC
 
-`score 75%` · `coverage 100%` · $202m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000788920&type=10-K)
+`score 75%` · `coverage 100%` · $216m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000788920&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 14.8%, min 12.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7607,7 +7607,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 19.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.62x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.15 (P/E 22.5 ÷ EPS growth 19%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.23 (P/E 24.0 ÷ EPS growth 19%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 19.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.87x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = 5.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -7617,11 +7617,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -18.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,378,546 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,210,480 (need ≥ 50,000) — JUDGMENT threshold
 
 ### TEN — TSAKOS ENERGY NAVIGATION LTD
 
-`score 75%` · `coverage 92%` · $1,280m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001166663&type=10-K)
+`score 75%` · `coverage 92%` · $1,396m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001166663&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 4.0%, min -3.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7636,7 +7636,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 18% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 99.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 5.23x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.04 (P/E 4.3 ÷ EPS growth 100%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.05 (P/E 4.7 ÷ EPS growth 100%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 99.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 925,140,000 due within 3 years vs 1,557,869,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -7645,7 +7645,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 287% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -16.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,647,017 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,811,927 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.11` gross margin: not derivable from filings
@@ -7677,7 +7677,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 194% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 21,307,360 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,275,023 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
@@ -7685,7 +7685,7 @@ it wanted to.
 
 ### EML — EASTERN CO
 
-`score 75%` · `coverage 84%` · $183m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000031107&type=10-K)
+`score 75%` · `coverage 84%` · $185m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000031107&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 8.1%, min 6.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7739,7 +7739,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +2.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,494,734 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,964,735 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -7749,7 +7749,7 @@ it wanted to.
 
 ### MAMA — Mama's Creations, Inc.
 
-`score 75%` · `coverage 84%` · $522m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001520358&type=10-K)
+`score 75%` · `coverage 84%` · $525m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001520358&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 41.6%, min 0.9% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7771,7 +7771,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 96% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -27.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 26% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,271,945 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,252,205 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -7781,12 +7781,12 @@ it wanted to.
 
 ### PIPR — PIPER SANDLER COMPANIES
 
-`score 75%` · `coverage 76%` · $4,232m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001230245&type=10-K)
+`score 75%` · `coverage 76%` · $4,426m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001230245&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 1.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.16` worst peak-to-trough revenue decline 36% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `3.2` PEG 2.23 (P/E 49.5 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.33 (P/E 51.8 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.11` diluted share count +5.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 
 **Passed (12)**
@@ -7801,7 +7801,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 7.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 256% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 43,088,819 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 44,602,800 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -7813,7 +7813,7 @@ it wanted to.
 
 ### PECO — Phillips Edison & Company, Inc.
 
-`score 75%` · `coverage 76%` · $5,213m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001476204&type=10-K)
+`score 75%` · `coverage 76%` · $5,320m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001476204&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -73.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -7825,7 +7825,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 702% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 115.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.80 (P/E 91.7 ÷ EPS growth 115%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.81 (P/E 93.6 ÷ EPS growth 115%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 115.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 704,616,000 due within 3 years vs 877,776,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -7833,7 +7833,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 2084% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 37,672,316 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 36,765,023 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -7845,7 +7845,7 @@ it wanted to.
 
 ### MTB — M&T BANK CORP
 
-`score 75%` · `coverage 76%` · $29,877m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036270&type=10-K)
+`score 75%` · `coverage 76%` · $31,107m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036270&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -37.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -7857,7 +7857,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 168% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 4% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 16.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.68 (P/E 10.9 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.71 (P/E 11.3 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 16.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 12,814,000,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 3,560,000,000 due within 3 years vs 37,747,000,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -7865,7 +7865,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 8.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 140% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 202,522,895 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 194,040,157 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -7877,7 +7877,7 @@ it wanted to.
 
 ### HNNA — HENNESSY ADVISORS INC
 
-`score 75%` · `coverage 76%` · $79m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001145255&type=10-K)
+`score 75%` · `coverage 76%` · $78m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001145255&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -3.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -7897,7 +7897,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 133% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 52,055 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 51,769 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -7909,7 +7909,7 @@ it wanted to.
 
 ### SPOK — Spok Holdings, Inc
 
-`score 75%` · `coverage 76%` · $225m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001289945&type=10-K)
+`score 75%` · `coverage 76%` · $223m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001289945&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -3.8%, min -13.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7929,7 +7929,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 2.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -4.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,534,084 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,591,274 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -7941,7 +7941,7 @@ it wanted to.
 
 ### CARS — Cars.com Inc.
 
-`score 75%` · `coverage 76%` · $641m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001683606&type=10-K)
+`score 75%` · `coverage 76%` · $673m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001683606&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg -10.2%, min -47.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -7961,7 +7961,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +2.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 26% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,284,600 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,316,656 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -7973,7 +7973,7 @@ it wanted to.
 
 ### VNO — VORNADO REALTY TRUST
 
-`score 75%` · `coverage 60%` · $6,059m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000899689&type=10-K)
+`score 75%` · `coverage 60%` · $6,610m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000899689&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 5.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -7989,7 +7989,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 118% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 45,883,624 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 45,358,545 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -8021,7 +8021,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -1.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 10% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,093,378 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,363,966 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -8053,7 +8053,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -0.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 15% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 64,359,426 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 60,679,417 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -8085,7 +8085,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -7.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 570,967,390 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 545,940,114 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -8101,7 +8101,7 @@ it wanted to.
 
 ### CRTO — Criteo S.A.  _(borderline)_
 
-`score 75%` · `coverage 96%` · $870m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001576427&type=10-K)
+`score 75%` · `coverage 96%` · $963m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001576427&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 11.8%, min 2.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8116,7 +8116,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 30% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 15% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 25.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.25 (P/E 6.3 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.27 (P/E 7.0 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 25.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 309,457,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 2,033,000 due within 3 years vs 641,328,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -8126,14 +8126,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 209% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 30% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,138,862 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,168,437 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
 
 ### OTTR — Otter Tail Corp  _(borderline)_
 
-`score 74%` · `coverage 88%` · $3,215m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001466593&type=10-K)
+`score 74%` · `coverage 88%` · $3,343m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001466593&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 12.4%, min 7.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8147,7 +8147,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 8% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 44.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.47x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.25 (P/E 10.9 ÷ EPS growth 44%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.26 (P/E 11.4 ÷ EPS growth 44%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 44.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.36x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 122,000,000 due within 3 years vs 647,499,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -8156,7 +8156,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,061,627 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 17,922,330 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.11` gross margin: not derivable from filings
@@ -8165,12 +8165,12 @@ it wanted to.
 
 ### IRMD — IRADIMED CORP  _(borderline)_
 
-`score 74%` · `coverage 88%` · $1,036m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001325618&type=10-K)
+`score 74%` · `coverage 88%` · $1,094m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001325618&type=10-K)
 
 **Failed (5)**
 - `2.10` FCF ÷ net income (3y) = 67% (need ≥ 80%) — SOURCED: Smith
 - `2.16` worst peak-to-trough revenue decline 29% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `3.2` PEG 2.02 (P/E 53.9 ÷ EPS growth 27%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.13 (P/E 56.9 ÷ EPS growth 27%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.12` preferred stock of 140 ranks ahead of common
 - `7.2` receivables growing +6.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 
@@ -8188,7 +8188,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 78% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,144,068 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,899,113 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -8197,7 +8197,7 @@ it wanted to.
 
 ### JAKK — JAKKS PACIFIC INC  _(borderline)_
 
-`score 74%` · `coverage 88%` · $385m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001009829&type=10-K)
+`score 74%` · `coverage 88%` · $382m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001009829&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 26.6%, min -20.9% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8220,7 +8220,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 309% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -15.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,282,552 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,844,129 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.17` EPS CAGR not derivable
@@ -8229,7 +8229,7 @@ it wanted to.
 
 ### FEIM — FREQUENCY ELECTRONICS INC  _(borderline)_
 
-`score 74%` · `coverage 80%` · $612m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000039020&type=10-K)
+`score 74%` · `coverage 80%` · $660m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000039020&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 4.4%, min -18.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8250,7 +8250,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 110% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -1.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,170,000 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 17,185,403 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -8261,7 +8261,7 @@ it wanted to.
 
 ### SSRM — SSR MINING INC.  _(borderline)_
 
-`score 74%` · `coverage 80%` · $4,309m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921638&type=10-K)
+`score 74%` · `coverage 80%` · $5,005m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921638&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 4.3%, min -4.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8282,7 +8282,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 117% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -19.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 74,410,714 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 74,314,174 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -8293,7 +8293,7 @@ it wanted to.
 
 ### NL — NLI HOLDINGS, INC.  _(borderline)_
 
-`score 74%` · `coverage 80%` · $361m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000072162&type=10-K)
+`score 74%` · `coverage 80%` · $338m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000072162&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 3.0%, min -0.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8314,7 +8314,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 93% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 157,044 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 146,945 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -8325,7 +8325,7 @@ it wanted to.
 
 ### TILE — INTERFACE INC  _(borderline)_
 
-`score 74%` · `coverage 80%` · $1,722m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000715787&type=10-K)
+`score 74%` · `coverage 80%` · $1,893m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000715787&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 7.4%, min -4.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8346,7 +8346,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 255% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,180,965 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,323,246 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -8357,7 +8357,7 @@ it wanted to.
 
 ### TZOO — TRAVELZOO  _(borderline)_
 
-`score 74%` · `coverage 80%` · $49m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001133311&type=10-K)
+`score 74%` · `coverage 80%` · $52m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001133311&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 10.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -8369,7 +8369,7 @@ it wanted to.
 - `2.11` gross margin = 88% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 23% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 146.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.02 (P/E 3.6 ÷ EPS growth 147%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.03 (P/E 3.8 ÷ EPS growth 147%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 146.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count +1.3%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -8378,7 +8378,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 231% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -15.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 23% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 335,920 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 333,396 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -8389,7 +8389,7 @@ it wanted to.
 
 ### MNR — MACH NATURAL RESOURCES LP  _(borderline)_
 
-`score 74%` · `coverage 72%` · $1,355m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001980088&type=10-K)
+`score 74%` · `coverage 72%` · $1,338m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001980088&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 39.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -8408,7 +8408,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 172% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,858,899 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,136,704 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -8421,7 +8421,7 @@ it wanted to.
 
 ### USLM — UNITED STATES LIME & MINERALS INC  _(borderline)_
 
-`score 74%` · `coverage 92%` · $2,871m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000082020&type=10-K)
+`score 74%` · `coverage 92%` · $3,036m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000082020&type=10-K)
 
 **Failed (4)**
 - `2.10` FCF ÷ net income (3y) = 77% (need ≥ 80%) — SOURCED: Smith
@@ -8453,12 +8453,12 @@ it wanted to.
 
 ### CRUS — CIRRUS LOGIC, INC.  _(borderline)_
 
-`score 74%` · `coverage 92%` · $5,515m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000772406&type=10-K)
+`score 74%` · `coverage 92%` · $6,052m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000772406&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 9.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 10.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.89 (P/E 20.1 ÷ EPS growth 11%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.07 (P/E 22.0 ÷ EPS growth 11%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 10.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (16)**
@@ -8500,7 +8500,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -92.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 72,861,185 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 73,994,250 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -8517,7 +8517,7 @@ it wanted to.
 
 ### HURN — Huron Consulting Group Inc.  _(borderline)_
 
-`score 74%` · `coverage 84%` · $2,718m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001289848&type=10-K)
+`score 74%` · `coverage 84%` · $2,808m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001289848&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 5.6%, min -2.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8539,7 +8539,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 207% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +0.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 34,890,913 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 34,889,747 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -8549,7 +8549,7 @@ it wanted to.
 
 ### GTEC — Greenland Technologies Holding Corp.  _(borderline)_
 
-`score 74%` · `coverage 84%` · $9m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001735041&type=10-K)
+`score 74%` · `coverage 84%` · $7m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001735041&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 20.1%, min 9.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8562,7 +8562,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 3% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 15% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 21.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.03 (P/E 0.6 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.02 (P/E 0.5 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 21.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 21,954,285 — JUDGMENT: net cash passes the leverage test outright
 - `5.5` interest coverage after a 30% revenue decline = 69.3x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -8581,7 +8581,7 @@ it wanted to.
 
 ### HPK — HighPeak Energy, Inc.  _(borderline)_
 
-`score 74%` · `coverage 84%` · $895m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001792849&type=10-K)
+`score 74%` · `coverage 84%` · $931m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001792849&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 181.4%, min 6.8% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8595,7 +8595,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 44.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.09 (P/E 4.1 ÷ EPS growth 44%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.10 (P/E 4.3 ÷ EPS growth 44%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 44.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.13x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -8603,7 +8603,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 275% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,397,680 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,499,972 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -8613,13 +8613,13 @@ it wanted to.
 
 ### DXLG — DESTINATION XL GROUP, INC.  _(borderline)_
 
-`score 74%` · `coverage 76%` · $21m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000813298&type=10-K)
+`score 74%` · `coverage 76%` · $23m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000813298&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -27.8%, min -111.4% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.16` worst peak-to-trough revenue decline 33% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `5.11` diluted share count +5.5%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
-- `8.8` median daily dollar volume 27,876 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 30,318 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (12)**
 - `2.3` return on incremental invested capital 98.8% (need ≥ 15%) — JUDGMENT
@@ -8645,7 +8645,7 @@ it wanted to.
 
 ### WEX — WEX Inc.  _(borderline)_
 
-`score 74%` · `coverage 76%` · $5,750m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001309108&type=10-K)
+`score 74%` · `coverage 76%` · $6,090m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001309108&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 33.7%, min -2.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8665,7 +8665,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 548% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 32% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 99,470,588 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 97,755,733 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -8677,7 +8677,7 @@ it wanted to.
 
 ### WRLD — WORLD ACCEPTANCE CORP  _(borderline)_
 
-`score 74%` · `coverage 68%` · $597m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000108385&type=10-K)
+`score 74%` · `coverage 68%` · $581m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000108385&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 2.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -8695,7 +8695,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 483% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,043,440 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,637,725 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -8709,7 +8709,7 @@ it wanted to.
 
 ### FBP — FIRST BANCORP /PR/  _(borderline)_
 
-`score 74%` · `coverage 68%` · $3,557m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001057706&type=10-K)
+`score 74%` · `coverage 68%` · $3,633m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001057706&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 9.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -8721,13 +8721,13 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 13% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 53.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.22 (P/E 11.7 ÷ EPS growth 54%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.22 (P/E 12.0 ÷ EPS growth 54%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 53.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 147% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 35,155,351 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 34,099,212 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -8741,7 +8741,7 @@ it wanted to.
 
 ### RM — Regional Management Corp.  _(borderline)_
 
-`score 74%` · `coverage 68%` · $292m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001519401&type=10-K)
+`score 74%` · `coverage 68%` · $297m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001519401&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 13.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -8759,7 +8759,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 423% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,644,742 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,608,859 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -8773,11 +8773,11 @@ it wanted to.
 
 ### NTST — NETSTREIT Corp.  _(borderline)_
 
-`score 74%` · `coverage 68%` · $2,329m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001798100&type=10-K)
+`score 74%` · `coverage 68%` · $2,460m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001798100&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 57.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `3.2` PEG 2.82 (P/E 338.1 ÷ EPS growth 120%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.98 (P/E 357.0 ÷ EPS growth 120%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.11` diluted share count +25.0%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 
 **Passed (11)**
@@ -8791,7 +8791,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 1923% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 26,101,693 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 25,735,479 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -8837,7 +8837,7 @@ it wanted to.
 
 ### SHBI — SHORE BANCSHARES INC  _(borderline)_
 
-`score 74%` · `coverage 68%` · $711m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035092&type=10-K)
+`score 74%` · `coverage 68%` · $728m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035092&type=10-K)
 
 **Failed (3)**
 - `2.17` diluted EPS CAGR -48.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
@@ -8869,7 +8869,7 @@ it wanted to.
 
 ### GRNT — Granite Ridge Resources, Inc.  _(borderline)_
 
-`score 74%` · `coverage 68%` · $724m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001928446&type=10-K)
+`score 74%` · `coverage 68%` · $761m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001928446&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 22.7%, min -7.5% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8887,7 +8887,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 210% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,692,110 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,002,393 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.11` gross margin: not derivable from filings
@@ -8901,7 +8901,7 @@ it wanted to.
 
 ### ALGM — ALLEGRO MICROSYSTEMS, INC.  _(borderline)_
 
-`score 73%` · `coverage 96%` · $4,767m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866291&type=10-K)
+`score 73%` · `coverage 96%` · $5,305m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866291&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 11.3%, min 1.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8917,7 +8917,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 9% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 97.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 7.25x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.32 (P/E 31.2 ÷ EPS growth 98%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.36 (P/E 34.7 ÷ EPS growth 98%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 97.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 5,450,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -8926,14 +8926,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 72% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -22.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 31% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 87,524,258 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 87,282,634 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### ESP — ESPEY MFG & ELECTRONICS CORP  _(borderline)_
 
-`score 73%` · `coverage 88%` · $113m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033533&type=10-K)
+`score 73%` · `coverage 88%` · $119m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033533&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 10.2%, min -0.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8948,7 +8948,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 144% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 79.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.17 (P/E 13.8 ÷ EPS growth 80%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.18 (P/E 14.6 ÷ EPS growth 80%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 79.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -8956,7 +8956,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 9.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 149% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,721,752 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,644,168 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -8965,7 +8965,7 @@ it wanted to.
 
 ### ACAD — ACADIA PHARMACEUTICALS INC  _(borderline)_
 
-`score 73%` · `coverage 68%` · $2,957m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001070494&type=10-K)
+`score 73%` · `coverage 68%` · $3,171m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001070494&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -45.0%, min -67.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -8997,7 +8997,7 @@ it wanted to.
 
 ### KN — Knowles Corp  _(borderline)_
 
-`score 73%` · `coverage 80%` · $2,621m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001587523&type=10-K)
+`score 73%` · `coverage 80%` · $2,735m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001587523&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 4.2%, min 1.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9010,7 +9010,7 @@ it wanted to.
 - `2.11` gross margin = 45% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 26% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 123.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.29 (P/E 36.2 ÷ EPS growth 123%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.31 (P/E 37.8 ÷ EPS growth 123%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 123.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.81x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 72,700,000 due within 3 years vs 130,100,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -9029,7 +9029,7 @@ it wanted to.
 
 ### TSEM — TOWER SEMICONDUCTOR LTD  _(borderline)_
 
-`score 73%` · `coverage 100%` · $13,004m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000928876&type=10-K)
+`score 73%` · `coverage 100%` · $14,617m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000928876&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 14.7%, min 6.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9045,7 +9045,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 15% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 83.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 20.59x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.30 (P/E 25.1 ÷ EPS growth 83%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.34 (P/E 28.2 ÷ EPS growth 83%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 83.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 1,037,432,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 220,247,000 due within 3 years vs 1,914,422,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -9055,11 +9055,11 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 2.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 384,194,494 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 402,356,612 (need ≥ 50,000) — JUDGMENT threshold
 
 ### SIGA — SIGA TECHNOLOGIES INC  _(borderline)_
 
-`score 73%` · `coverage 100%` · $172m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001010086&type=10-K)
+`score 73%` · `coverage 100%` · $193m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001010086&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 184.9%, min -73.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9074,7 +9074,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 86% (need ≥ 80%) — SOURCED: Smith
 - `2.11` gross margin = 87% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 0.25 (P/E 2.5 ÷ EPS growth 10%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.28 (P/E 2.8 ÷ EPS growth 10%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net cash position of 73,365,448 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 6,000,000 due within 3 years vs 439,497,883 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` interest coverage after a 30% revenue decline = 15.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -9085,11 +9085,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 91% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -40.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,827,042 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,891,680 (need ≥ 50,000) — JUDGMENT threshold
 
 ### KOS — Kosmos Energy Ltd.  _(borderline)_
 
-`score 73%` · `coverage 60%` · $983m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001509991&type=10-K)
+`score 73%` · `coverage 60%` · $989m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001509991&type=10-K)
 
 **Failed (3)**
 - `2.16` worst peak-to-trough revenue decline 65% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -9105,7 +9105,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -21.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 34,532,701 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 34,486,178 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -9121,7 +9121,7 @@ it wanted to.
 
 ### FBRT — Franklin BSP Realty Trust, Inc.  _(borderline)_
 
-`score 73%` · `coverage 72%` · $458m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001562528&type=10-K)
+`score 73%` · `coverage 72%` · $470m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001562528&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 58.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -9133,7 +9133,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 268% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 4% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 12.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.25 (P/E 3.2 ÷ EPS growth 13%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.26 (P/E 3.2 ÷ EPS growth 13%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 12.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 172,009,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -9153,7 +9153,7 @@ it wanted to.
 
 ### REXR — Rexford Industrial Realty, Inc.  _(borderline)_
 
-`score 73%` · `coverage 72%` · $7,558m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001571283&type=10-K)
+`score 73%` · `coverage 72%` · $7,773m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001571283&type=10-K)
 
 **Failed (4)**
 - `2.16` worst peak-to-trough revenue decline 100% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -9166,13 +9166,13 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 185% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 2% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 23.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.38 (P/E 31.8 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.42 (P/E 32.7 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 23.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 195% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 90,851,739 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 89,107,070 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -9204,7 +9204,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 234% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 13% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,324,135 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,219,206 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -9217,7 +9217,7 @@ it wanted to.
 
 ### SBLK — Star Bulk Carriers Corp.  _(borderline)_
 
-`score 73%` · `coverage 92%` · $2,920m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001386716&type=10-K)
+`score 73%` · `coverage 92%` · $3,170m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001386716&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 19.8%, min 4.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9232,7 +9232,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 159.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 3.77x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.11 (P/E 16.8 ÷ EPS growth 160%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.11 (P/E 18.3 ÷ EPS growth 160%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 159.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 385,585,000 due within 3 years vs 1,180,539,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -9241,15 +9241,47 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 109% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -11.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 42,310,642 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 43,572,750 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.11` gross margin: not derivable from filings
 - `5.5` interest coverage after a 30% revenue decline: not derivable from filings
 
+### ROAD — Construction Partners, Inc.  _(borderline)_
+
+`score 73%` · `coverage 92%` · market cap unknown · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001718227&type=10-K)
+
+**Failed (5)**
+- `2.1` ROIC avg 5.5%, min 3.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
+- `2.3` return on incremental invested capital 3.0% (need ≥ 15%) — JUDGMENT
+- `2.11` gross margin = 14% (need ≥ 35%) — JUDGMENT threshold
+- `5.1` net debt ÷ EBITDA = 7.61x (need ≤ 1.50x) — JUDGMENT threshold
+- `5.5` interest coverage after a 30% revenue decline = 1.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
+
+**Passed (15)**
+- `2.5` revenue CAGR 26.0% — near Mayer's band (SOURCED: Mayer)
+- `2.10` FCF ÷ net income (3y) = 92% (need ≥ 80%) — SOURCED: Smith
+- `2.13` goodwill + intangibles = 10% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
+- `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
+- `2.17` diluted EPS CAGR 49.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
+- `2.18` operating income growth ÷ revenue growth = 2.10x (need ≥ 1.00x) — JUDGMENT threshold
+- `3.7` EPS growth alone delivers 49.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
+- `5.4` 124,182,000 due within 3 years vs 519,509,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
+- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
+- `5.11` diluted share count +0.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
+- `5.12` no preferred stock outstanding — JUDGMENT
+- `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
+- `7.1` FCF ÷ net income (5y) = 87% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
+- `7.8` goodwill + intangibles ÷ assets = 10% (need ≤ 40%) — JUDGMENT threshold
+- `8.8` median daily dollar volume 62,915,030 (need ≥ 50,000) — JUDGMENT threshold
+
+**Unanswered (2)**
+- `3.2` PEG needs price, positive earnings and positive EPS growth
+- `7.2` receivables or revenue history incomplete
+
 ### NNN — NNN REIT, INC.  _(borderline)_
 
-`score 73%` · `coverage 84%` · $7,816m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000751364&type=10-K)
+`score 73%` · `coverage 84%` · $8,154m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000751364&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 8.7%, min 7.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9264,14 +9296,14 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 1% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 17.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.79x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.13 (P/E 19.9 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.18 (P/E 20.8 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 17.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.24x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `6.15` stock-based comp ÷ revenue = 1.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 175% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 80,568,671 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 81,686,792 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.11` gross margin: not derivable from filings
@@ -9281,7 +9313,7 @@ it wanted to.
 
 ### NTWK — NETSOL TECHNOLOGIES INC  _(borderline)_
 
-`score 73%` · `coverage 72%` · $49m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001039280&type=10-K)
+`score 73%` · `coverage 72%` · $51m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001039280&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg -1.0%, min -37.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9300,7 +9332,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -9.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 198,024 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 315,468 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -9313,7 +9345,7 @@ it wanted to.
 
 ### PRPO — Precipio, Inc.  _(borderline)_
 
-`score 73%` · `coverage 72%` · $31m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043961&type=10-K)
+`score 73%` · `coverage 72%` · $34m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043961&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -66.3%, min -96.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9332,7 +9364,7 @@ it wanted to.
 - `5.11` diluted share count -45.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `6.15` stock-based comp ÷ revenue = 8.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -24.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,424,154 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,074,943 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -9345,7 +9377,7 @@ it wanted to.
 
 ### NAGE — Niagen Bioscience, Inc.  _(borderline)_
 
-`score 73%` · `coverage 72%` · $146m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001386570&type=10-K)
+`score 73%` · `coverage 72%` · $157m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001386570&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg -28.0%, min -418.5% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9364,7 +9396,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +0.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,322,937 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,299,176 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -9377,7 +9409,7 @@ it wanted to.
 
 ### HESM — Hess Midstream LP  _(borderline)_
 
-`score 73%` · `coverage 72%` · $3,729m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001789832&type=10-K)
+`score 73%` · `coverage 72%` · $3,852m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001789832&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 7.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -9396,7 +9428,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 701% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -0.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 56,720,201 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 57,055,724 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -9409,7 +9441,7 @@ it wanted to.
 
 ### SGC — SUPERIOR GROUP OF COMPANIES, INC.  _(borderline)_
 
-`score 73%` · `coverage 72%` · $221m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000095574&type=10-K)
+`score 73%` · `coverage 72%` · $222m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000095574&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 1.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -9428,7 +9460,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 327% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 443,982 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 447,851 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -9460,7 +9492,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -3.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 332,046 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 327,825 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -9505,7 +9537,7 @@ it wanted to.
 
 ### AHR — American Healthcare REIT, Inc.  _(borderline)_
 
-`score 73%` · `coverage 72%` · $13,353m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001632970&type=10-K)
+`score 73%` · `coverage 72%` · $13,994m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001632970&type=10-K)
 
 **Failed (5)**
 - `2.3` return on incremental invested capital 4.9% (need ≥ 15%) — JUDGMENT
@@ -9524,7 +9556,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 141,248,135 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 142,298,505 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -9537,11 +9569,11 @@ it wanted to.
 
 ### PRK — PARK NATIONAL CORP /OH/  _(borderline)_
 
-`score 73%` · `coverage 64%` · $3,051m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000805676&type=10-K)
+`score 73%` · `coverage 64%` · $3,108m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000805676&type=10-K)
 
 **Failed (3)**
 - `2.17` diluted EPS CAGR 0.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 2356.44 (P/E 24.1 ÷ EPS growth 0%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2400.82 (P/E 24.5 ÷ EPS growth 0%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 0.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (10)**
@@ -9554,7 +9586,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 90% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,531,702 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,092,428 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -9569,7 +9601,7 @@ it wanted to.
 
 ### KINS — KINGSTONE COMPANIES, INC.  _(borderline)_
 
-`score 73%` · `coverage 52%` · $307m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033992&type=10-K)
+`score 73%` · `coverage 52%` · $306m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033992&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR -1.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -9583,7 +9615,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,572,166 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,551,009 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -9605,7 +9637,7 @@ it wanted to.
 
 **Failed (2)**
 - `2.5` revenue CAGR 6.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `8.8` median daily dollar volume 29,110 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 29,123 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (8)**
 - `2.10` FCF ÷ net income (3y) = 622% (need ≥ 80%) — SOURCED: Smith
@@ -9633,7 +9665,7 @@ it wanted to.
 
 ### JBGS — JBG SMITH Properties  _(borderline)_
 
-`score 73%` · `coverage 52%` · $719m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001689796&type=10-K)
+`score 73%` · `coverage 52%` · $743m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001689796&type=10-K)
 
 **Failed (2)**
 - `2.5` revenue CAGR 0.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -9665,7 +9697,7 @@ it wanted to.
 
 ### ICR-PA — InPoint Commercial Real Estate Income, Inc.  _(borderline)_
 
-`score 73%` · `coverage 52%` · $128m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001690012&type=10-K)
+`score 73%` · `coverage 52%` · $135m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001690012&type=10-K)
 
 **Failed (2)**
 - `5.11` diluted share count +22.7%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -9679,7 +9711,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `7.1` FCF ÷ net income (5y) = 12791% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 51,580 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 51,709 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -9711,7 +9743,7 @@ it wanted to.
 - `5.11` diluted share count -1.6%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 19,256,194 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 19,144,888 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -9746,7 +9778,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 442,890 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 506,545 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -9761,7 +9793,7 @@ it wanted to.
 
 ### LMNR — Limoneira CO  _(borderline)_
 
-`score 72%` · `coverage 76%` · $185m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001342423&type=10-K)
+`score 72%` · `coverage 76%` · $194m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001342423&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -0.6%, min -3.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9781,7 +9813,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -8.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,345,086 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,365,840 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -9793,7 +9825,7 @@ it wanted to.
 
 ### INSW — International Seaways, Inc.  _(borderline)_
 
-`score 72%` · `coverage 76%` · $4,967m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001679049&type=10-K)
+`score 72%` · `coverage 76%` · $5,246m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001679049&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 9.1%, min -5.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9813,7 +9845,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 150% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -16.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 65,679,383 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 64,806,438 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.11` gross margin: not derivable from filings
@@ -9825,7 +9857,7 @@ it wanted to.
 
 ### EXTR — EXTREME NETWORKS INC  _(borderline)_
 
-`score 72%` · `coverage 76%` · $3,175m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001078271&type=10-K)
+`score 72%` · `coverage 76%` · $3,381m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001078271&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 26.0%, min -81.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -9845,7 +9877,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -15.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 35% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 36,658,136 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 35,092,084 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -9877,7 +9909,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 1400% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -25.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,392,720 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,868,554 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -9889,12 +9921,12 @@ it wanted to.
 
 ### VRSN — VERISIGN INC/CA  _(borderline)_
 
-`score 72%` · `coverage 88%` · $27,526m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001014473&type=10-K)
+`score 72%` · `coverage 88%` · $28,722m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001014473&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 5.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 3.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 8.91 (P/E 33.7 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 9.30 (P/E 35.1 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 3.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (15)**
@@ -9912,7 +9944,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 102% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -3.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 218,382,457 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 225,113,112 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -9921,7 +9953,7 @@ it wanted to.
 
 ### AWI — ARMSTRONG WORLD INDUSTRIES INC  _(borderline)_
 
-`score 72%` · `coverage 88%` · $6,958m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000007431&type=10-K)
+`score 72%` · `coverage 88%` · $7,768m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000007431&type=10-K)
 
 **Failed (6)**
 - `2.3` return on incremental invested capital -8.0% (need ≥ 15%) — JUDGMENT
@@ -9944,48 +9976,16 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 88% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 36% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 65,594,320 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 63,979,700 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.17` EPS CAGR not derivable
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 - `3.7` EPS growth not derivable
 
-### SPH — SUBURBAN PROPANE PARTNERS LP  _(borderline)_
-
-`score 72%` · `coverage 88%` · $1,102m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005210&type=10-K)
-
-**Failed (6)**
-- `2.5` revenue CAGR 8.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `2.13` goodwill + intangibles = 54% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `2.16` worst peak-to-trough revenue decline 46% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `5.1` net debt ÷ EBITDA = 4.48x (need ≤ 1.50x) — JUDGMENT threshold
-- `5.5` interest coverage after a 30% revenue decline = -0.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
-- `7.8` goodwill + intangibles ÷ assets = 54% (need ≤ 40%) — JUDGMENT threshold
-
-**Passed (13)**
-- `2.10` FCF ÷ net income (3y) = 143% (need ≥ 80%) — SOURCED: Smith
-- `2.11` gross margin = 59% (need ≥ 35%) — JUDGMENT threshold
-- `2.17` diluted EPS CAGR 25.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `2.18` operating income growth ÷ revenue growth = 1.56x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.35 (P/E 8.9 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
-- `3.7` EPS growth alone delivers 25.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
-- `5.4` 499,200,000 due within 3 years vs 544,384,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
-- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
-- `5.11` diluted share count +0.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
-- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
-- `7.1` FCF ÷ net income (5y) = 179% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `7.2` receivables growing -11.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,105,158 (need ≥ 50,000) — JUDGMENT threshold
-
-**Unanswered (3)**
-- `2.1` fewer than 3 years of derivable ROIC
-- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
-- `6.15` stock-based comp ÷ revenue: not derivable from filings
-
 ### GHI — Greystone Housing Impact Investors LP  _(borderline)_
 
-`score 72%` · `coverage 56%` · $89m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001059142&type=10-K)
+`score 72%` · `coverage 56%` · $91m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001059142&type=10-K)
 
 **Failed (3)**
 - `2.10` FCF ÷ net income (3y) = 36% (need ≥ 80%) — SOURCED: Smith
@@ -10000,7 +10000,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 306,772 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 318,807 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -10017,7 +10017,7 @@ it wanted to.
 
 ### TRDA — Entrada Therapeutics, Inc.  _(borderline)_
 
-`score 72%` · `coverage 56%` · $170m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001689375&type=10-K)
+`score 72%` · `coverage 56%` · $227m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001689375&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg -1.9%, min -30.3% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10032,7 +10032,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 8.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,303,840 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,237,450 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -10049,7 +10049,7 @@ it wanted to.
 
 ### SMA — SmartStop Self Storage REIT, Inc.  _(borderline)_
 
-`score 72%` · `coverage 68%` · $2,145m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001585389&type=10-K)
+`score 72%` · `coverage 68%` · $2,247m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001585389&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg 7.9%, min -5.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10067,7 +10067,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 2.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 24,690,057 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 24,682,698 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -10081,7 +10081,7 @@ it wanted to.
 
 ### MHH — Mastech Digital, Inc.  _(borderline)_
 
-`score 72%` · `coverage 80%` · $71m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001437226&type=10-K)
+`score 72%` · `coverage 80%` · $70m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001437226&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 14.4%, min -12.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10102,7 +10102,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 192% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -12.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 36% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 53,172 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 52,220 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -10113,7 +10113,7 @@ it wanted to.
 
 ### VRRM — VERRA MOBILITY Corp  _(borderline)_
 
-`score 72%` · `coverage 80%` · $243m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001682745&type=10-K)
+`score 72%` · `coverage 80%` · $261m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001682745&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 6.6%, min 2.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10134,7 +10134,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 302% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -18.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,340,600 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,326,032 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.11` gross margin: not derivable from filings
@@ -10145,7 +10145,7 @@ it wanted to.
 
 ### OXM — OXFORD INDUSTRIES INC  _(borderline)_
 
-`score 72%` · `coverage 80%` · $380m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000075288&type=10-K)
+`score 72%` · `coverage 80%` · $401m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000075288&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 12.8%, min -21.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10166,7 +10166,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 168% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 13% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,661,000 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,993,311 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -10177,7 +10177,7 @@ it wanted to.
 
 ### HXL — HEXCEL CORP /DE/  _(borderline)_
 
-`score 71%` · `coverage 96%` · $5,520m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000717605&type=10-K)
+`score 71%` · `coverage 96%` · $5,686m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000717605&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 6.6%, min 0.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10192,7 +10192,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 8% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 48.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 24.71x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.08 (P/E 52.2 ÷ EPS growth 49%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.11 (P/E 53.8 ÷ EPS growth 49%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 48.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 254,800,000 due within 3 years vs 572,100,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -10202,7 +10202,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 148% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +3.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 80,418,453 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 79,386,962 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -10234,14 +10234,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 112% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +2.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 19,713,210 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 20,376,648 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### WFCF — Where Food Comes From, Inc.  _(borderline)_
 
-`score 71%` · `coverage 96%` · $73m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001360565&type=10-K)
+`score 71%` · `coverage 96%` · $71m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001360565&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 5.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -10266,14 +10266,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 119% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -11.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 31% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 67,167 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 83,013 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### VIRC — VIRCO MFG CORPORATION  _(borderline)_
 
-`score 71%` · `coverage 84%` · $93m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000751365&type=10-K)
+`score 71%` · `coverage 84%` · $94m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000751365&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 14.7%, min -0.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10295,7 +10295,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 102% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -22.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 112,028 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 108,405 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -10305,7 +10305,7 @@ it wanted to.
 
 ### OFLX — Omega Flex, Inc.  _(borderline)_
 
-`score 71%` · `coverage 84%` · $213m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001317945&type=10-K)
+`score 71%` · `coverage 84%` · $222m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001317945&type=10-K)
 
 **Failed (4)**
 - `2.3` return on incremental invested capital -4.0% (need ≥ 15%) — JUDGMENT
@@ -10327,7 +10327,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 96% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -10.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 920,025 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 881,475 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -10359,7 +10359,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 185% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -17.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,793,184 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,705,060 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -10369,7 +10369,7 @@ it wanted to.
 
 ### DXPE — DXP ENTERPRISES INC  _(borderline)_
 
-`score 71%` · `coverage 84%` · $2,302m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001020710&type=10-K)
+`score 71%` · `coverage 84%` · $2,381m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001020710&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 6.7%, min -2.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10391,7 +10391,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 176% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 30% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 24,205,876 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 24,286,295 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -10401,7 +10401,7 @@ it wanted to.
 
 ### EPR — EPR PROPERTIES  _(borderline)_
 
-`score 71%` · `coverage 72%` · $4,518m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045450&type=10-K)
+`score 71%` · `coverage 72%` · $4,639m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045450&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 4.7%, min 0.8% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10420,7 +10420,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 83% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 46,128,107 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 47,043,209 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -10433,7 +10433,7 @@ it wanted to.
 
 ### TPL — Texas Pacific Land Corp  _(borderline)_
 
-`score 71%` · `coverage 72%` · $18,447m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001811074&type=10-K)
+`score 71%` · `coverage 72%` · $18,176m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001811074&type=10-K)
 
 **Failed (4)**
 - `2.16` worst peak-to-trough revenue decline 38% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -10452,7 +10452,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 102% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 116,033,411 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 116,121,677 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -10483,7 +10483,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -13.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 33% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,266,491 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,425,591 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -10497,7 +10497,7 @@ it wanted to.
 
 ### TBLA — Taboola.com Ltd.  _(borderline)_
 
-`score 71%` · `coverage 56%` · $625m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001840502&type=10-K)
+`score 71%` · `coverage 56%` · $676m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001840502&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 6.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -10512,7 +10512,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 4.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 36% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,058,652 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,611,794 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -10529,7 +10529,7 @@ it wanted to.
 
 ### VPG — Vishay Precision Group, Inc.  _(borderline)_
 
-`score 71%` · `coverage 100%` · $528m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001487952&type=10-K)
+`score 71%` · `coverage 100%` · $569m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001487952&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 9.7%, min 5.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10544,7 +10544,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 10% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 33.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.38x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.61 (P/E 20.5 ÷ EPS growth 33%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.66 (P/E 22.1 ÷ EPS growth 33%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 33.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 47,813,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 0 due within 3 years vs 171,489,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -10555,11 +10555,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 80% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -13.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 18% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 23,121,370 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,970,188 (need ≥ 50,000) — JUDGMENT threshold
 
 ### UFPT — UFP TECHNOLOGIES INC  _(borderline)_
 
-`score 71%` · `coverage 100%` · $2,253m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000914156&type=10-K)
+`score 71%` · `coverage 100%` · $2,421m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000914156&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 12.5%, min 6.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10575,7 +10575,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 10% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 48.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.67x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.03 (P/E 50.2 ÷ EPS growth 49%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.10 (P/E 53.9 ÷ EPS growth 49%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 48.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 37,500,000 due within 3 years vs 96,112,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` interest coverage after a 30% revenue decline = 6.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -10585,11 +10585,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 74% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -1.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 31,911,628 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 31,447,435 (need ≥ 50,000) — JUDGMENT threshold
 
 ### CMCO — COLUMBUS MCKINNON CORP  _(borderline)_
 
-`score 71%` · `coverage 100%` · $505m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005229&type=10-K)
+`score 71%` · `coverage 100%` · $584m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005229&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 7.5%, min 4.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10606,7 +10606,7 @@ it wanted to.
 - `2.11` gross margin = 37% (need ≥ 35%) — JUDGMENT threshold
 - `2.17` diluted EPS CAGR 62.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.28x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.17 (P/E 10.8 ÷ EPS growth 62%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.20 (P/E 12.5 ÷ EPS growth 62%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 62.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 15,780,000 due within 3 years vs 180,838,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
@@ -10615,11 +10615,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 172% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -12.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,999,064 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,950,840 (need ≥ 50,000) — JUDGMENT threshold
 
 ### LINC — LINCOLN EDUCATIONAL SERVICES CORP  _(borderline)_
 
-`score 71%` · `coverage 100%` · $619m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001286613&type=10-K)
+`score 71%` · `coverage 100%` · $677m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001286613&type=10-K)
 
 **Failed (7)**
 - `2.5` revenue CAGR 4.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -10637,7 +10637,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 2% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 14% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 750.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.03 (P/E 23.8 ÷ EPS growth 750%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.03 (P/E 26.0 ÷ EPS growth 750%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 750.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 56,819,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 6,000,000 due within 3 years vs 74,031,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -10645,11 +10645,11 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 17,827,500 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 17,282,701 (need ≥ 50,000) — JUDGMENT threshold
 
 ### FA — FIRST ADVANTAGE CORP  _(borderline)_
 
-`score 71%` · `coverage 76%` · $3,623m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001210677&type=10-K)
+`score 71%` · `coverage 76%` · $3,787m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001210677&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 3.2%, min -0.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10701,7 +10701,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 4.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 228% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 144,748,592 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 147,015,072 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.11` gross margin: not derivable from filings
@@ -10713,7 +10713,7 @@ it wanted to.
 
 ### BZUN — Baozun Inc.  _(borderline)_
 
-`score 71%` · `coverage 72%` · $490m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001625414&type=10-K)
+`score 71%` · `coverage 72%` · $475m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001625414&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg -1.4%, min -7.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -10732,7 +10732,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -7.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 608,923 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 612,312 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -10745,7 +10745,7 @@ it wanted to.
 
 ### RLI — RLI CORP  _(borderline)_
 
-`score 71%` · `coverage 64%` · $6,563m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000084246&type=10-K)
+`score 71%` · `coverage 64%` · $6,569m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000084246&type=10-K)
 
 **Failed (3)**
 - `2.17` diluted EPS CAGR -1.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
@@ -10777,7 +10777,7 @@ it wanted to.
 
 ### HMN — HORACE MANN EDUCATORS CORP /DE/  _(borderline)_
 
-`score 71%` · `coverage 64%` · $2,118m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000850141&type=10-K)
+`score 71%` · `coverage 64%` · $2,147m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000850141&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 4.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -10826,7 +10826,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 115% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,970,686 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,794,879 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -10841,7 +10841,7 @@ it wanted to.
 
 ### PDM — Piedmont Realty Trust, Inc.  _(borderline)_
 
-`score 71%` · `coverage 64%` · $1,207m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001042776&type=10-K)
+`score 71%` · `coverage 64%` · $1,227m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001042776&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 2.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -10858,7 +10858,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 191% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,824,528 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,928,231 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -10873,7 +10873,7 @@ it wanted to.
 
 ### SAFT — SAFETY INSURANCE GROUP INC  _(borderline)_
 
-`score 71%` · `coverage 64%` · $1,533m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001172052&type=10-K)
+`score 71%` · `coverage 64%` · $1,535m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001172052&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 3.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -10905,7 +10905,7 @@ it wanted to.
 
 ### ACRE — Ares Commercial Real Estate Corp  _(borderline)_
 
-`score 71%` · `coverage 64%` · $189m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001529377&type=10-K)
+`score 71%` · `coverage 64%` · $206m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001529377&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 4.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -10922,7 +10922,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 196% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,792,978 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,819,732 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -10937,7 +10937,7 @@ it wanted to.
 
 ### CAC — CAMDEN NATIONAL CORP  _(borderline)_
 
-`score 71%` · `coverage 64%` · $961m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000750686&type=10-K)
+`score 71%` · `coverage 64%` · $978m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000750686&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 6.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -10954,7 +10954,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 8.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 121% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,965,251 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,905,386 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -10969,7 +10969,7 @@ it wanted to.
 
 ### TMP — TOMPKINS FINANCIAL CORP  _(borderline)_
 
-`score 71%` · `coverage 64%` · $1,362m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005817&type=10-K)
+`score 71%` · `coverage 64%` · $1,393m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005817&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 4.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -10986,7 +10986,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 142% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,746,230 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,730,131 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11001,7 +11001,7 @@ it wanted to.
 
 ### CHCI — Comstock Holding Companies, Inc.  _(borderline)_
 
-`score 71%` · `coverage 92%` · $114m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001299969&type=10-K)
+`score 71%` · `coverage 92%` · $134m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001299969&type=10-K)
 
 **Failed (6)**
 - `2.11` gross margin = 25% (need ≥ 35%) — JUDGMENT threshold
@@ -11025,7 +11025,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 89% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 530,529 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 535,128 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
@@ -11033,7 +11033,7 @@ it wanted to.
 
 ### PBI — PITNEY BOWES INC /DE/  _(borderline)_
 
-`score 71%` · `coverage 60%` · $1,982m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078814&type=10-K)
+`score 71%` · `coverage 60%` · $2,109m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078814&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR -16.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -11049,7 +11049,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -5.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 18% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 24,807,805 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 25,000,740 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11065,7 +11065,7 @@ it wanted to.
 
 ### GLBE — Global-E Online Ltd.  _(borderline)_
 
-`score 71%` · `coverage 60%` · $5,721m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001835963&type=10-K)
+`score 71%` · `coverage 60%` · $6,454m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001835963&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 61.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -11081,7 +11081,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 7.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +3.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 34% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 52,167,864 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 52,711,053 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11097,7 +11097,7 @@ it wanted to.
 
 ### BH-A — Biglari Holdings Inc.  _(borderline)_
 
-`score 71%` · `coverage 60%` · $373m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001726173&type=10-K)
+`score 71%` · `coverage 60%` · $380m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001726173&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR -5.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -11113,7 +11113,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 737% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +1.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 53,157,217 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 52,405,413 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11129,7 +11129,7 @@ it wanted to.
 
 ### AXIL — Axil Brands, Inc.  _(borderline)_
 
-`score 71%` · `coverage 80%` · $29m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001718500&type=10-K)
+`score 71%` · `coverage 80%` · $27m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001718500&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -841.5%, min -3308.5% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -11150,7 +11150,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 102% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 20% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 89,888 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 89,019 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -11161,7 +11161,7 @@ it wanted to.
 
 ### UCB — UNITED COMMUNITY BANKS INC  _(borderline)_
 
-`score 71%` · `coverage 68%` · $4,213m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000857855&type=10-K)
+`score 71%` · `coverage 68%` · $4,317m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000857855&type=10-K)
 
 **Failed (4)**
 - `2.16` worst peak-to-trough revenue decline 87% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -11179,7 +11179,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 128% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 31,020,608 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 29,784,256 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11193,7 +11193,7 @@ it wanted to.
 
 ### NHI — NATIONAL HEALTH INVESTORS INC  _(borderline)_
 
-`score 71%` · `coverage 68%` · $3,007m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000877860&type=10-K)
+`score 71%` · `coverage 68%` · $3,098m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000877860&type=10-K)
 
 **Failed (4)**
 - `2.16` worst peak-to-trough revenue decline 100% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -11211,7 +11211,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 9.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 89% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 24,210,253 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 23,504,313 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11225,7 +11225,7 @@ it wanted to.
 
 ### FNF — Fidelity National Financial, Inc.  _(borderline)_
 
-`score 71%` · `coverage 68%` · $11,669m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001331875&type=10-K)
+`score 71%` · `coverage 68%` · $12,224m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001331875&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -8.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -11243,7 +11243,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 248% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 92,568,653 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 93,250,072 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11257,7 +11257,7 @@ it wanted to.
 
 ### IIPR — INNOVATIVE INDUSTRIAL PROPERTIES INC  _(borderline)_
 
-`score 70%` · `coverage 84%` · $1,317m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001677576&type=10-K)
+`score 70%` · `coverage 84%` · $1,316m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001677576&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 15.7%, min 6.3% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -11271,7 +11271,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 20.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.39 (P/E 8.0 ÷ EPS growth 20%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.39 (P/E 7.9 ÷ EPS growth 20%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 20.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.00x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 393,715,000 due within 3 years vs 900,141,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -11289,7 +11289,7 @@ it wanted to.
 
 ### MKTX — MARKETAXESS HOLDINGS INC  _(borderline)_
 
-`score 70%` · `coverage 84%` · $5,822m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001278021&type=10-K)
+`score 70%` · `coverage 84%` · $5,826m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001278021&type=10-K)
 
 **Failed (5)**
 - `2.3` return on incremental invested capital 11.5% (need ≥ 15%) — JUDGMENT
@@ -11311,7 +11311,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 119% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 132,718,449 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 134,354,716 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.11` gross margin: not derivable from filings
@@ -11343,7 +11343,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 196% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -23.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,546,937 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,632,351 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.11` gross margin: not derivable from filings
@@ -11351,41 +11351,9 @@ it wanted to.
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 - `5.5` interest coverage after a 30% revenue decline: not derivable from filings
 
-### EDUC — EDUCATIONAL DEVELOPMENT CORP  _(borderline)_
-
-`score 70%` · `coverage 64%` · $7m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000031667&type=10-K)
-
-**Failed (4)**
-- `2.5` revenue CAGR -37.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `2.16` worst peak-to-trough revenue decline 83% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `7.1` FCF ÷ net income (5y) = -88% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `7.2` receivables growing +21.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-
-**Passed (9)**
-- `2.11` gross margin = 62% (need ≥ 35%) — JUDGMENT threshold
-- `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `5.4` 5,400,000 due within 3 years vs 8,745,300 of cash plus 3 years of current FCF — JUDGMENT coverage test
-- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
-- `5.11` diluted share count +0.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
-- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
-- `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
-- `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 51,330 (need ≥ 50,000) — JUDGMENT threshold
-
-**Unanswered (9)**
-- `2.1` fewer than 3 years of derivable ROIC
-- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
-- `2.10` FCF ÷ net income (3y): not derivable from filings
-- `2.17` EPS CAGR not derivable
-- `2.18` operating income growth ÷ revenue growth: not derivable from filings
-- `3.2` PEG needs price, positive earnings and positive EPS growth
-- `3.7` EPS growth not derivable
-- `5.1` net debt ÷ EBITDA: not derivable from filings
-- `5.5` interest coverage after a 30% revenue decline: not derivable from filings
-
 ### PRSU — Pursuit Attractions & Hospitality, Inc.  _(borderline)_
 
-`score 70%` · `coverage 64%` · $1,353m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000884219&type=10-K)
+`score 70%` · `coverage 64%` · $1,403m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000884219&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -5.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -11417,7 +11385,7 @@ it wanted to.
 
 ### OSPN — OneSpan Inc.  _(borderline)_
 
-`score 70%` · `coverage 64%` · $809m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001044777&type=10-K)
+`score 70%` · `coverage 64%` · $892m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001044777&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -8.3%, min -19.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -11434,7 +11402,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -3.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 30% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,021,450 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,165,631 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -11449,7 +11417,7 @@ it wanted to.
 
 ### NTGR — NETGEAR, INC.  _(borderline)_
 
-`score 70%` · `coverage 64%` · $456m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001122904&type=10-K)
+`score 70%` · `coverage 64%` · $500m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001122904&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 1.7%, min -16.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -11466,7 +11434,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -1.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,609,975 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,528,790 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -11481,7 +11449,7 @@ it wanted to.
 
 ### AOUT — American Outdoor Brands, Inc.  _(borderline)_
 
-`score 70%` · `coverage 64%` · $225m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001808997&type=10-K)
+`score 70%` · `coverage 64%` · $231m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001808997&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -12.3%, min -38.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -11498,7 +11466,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 2.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 13% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,458,567 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,507,012 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -11534,7 +11502,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 8.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 153% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 45,595,017 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 48,088,475 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11545,7 +11513,7 @@ it wanted to.
 
 ### GLRE — GREENLIGHT CAPITAL RE, LTD.  _(borderline)_
 
-`score 70%` · `coverage 72%` · $526m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001385613&type=10-K)
+`score 70%` · `coverage 72%` · $536m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001385613&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 11.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -11557,14 +11525,14 @@ it wanted to.
 **Passed (10)**
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 186.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.03 (P/E 6.1 ÷ EPS growth 186%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.03 (P/E 6.2 ÷ EPS growth 186%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 186.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 3,936,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.11` diluted share count -0.7%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,913,247 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,889,280 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11577,13 +11545,13 @@ it wanted to.
 
 ### RGLD — ROYAL GOLD INC  _(borderline)_
 
-`score 70%` · `coverage 92%` · $18,771m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000085535&type=10-K)
+`score 70%` · `coverage 92%` · $21,408m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000085535&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 7.4%, min 5.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.5` revenue CAGR 6.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 6.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 12.55 (P/E 78.4 ÷ EPS growth 6%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 14.31 (P/E 89.4 ÷ EPS growth 6%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 6.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (15)**
@@ -11601,7 +11569,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 171% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 153,620,661 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 154,005,518 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.11` gross margin: not derivable from filings
@@ -11609,7 +11577,7 @@ it wanted to.
 
 ### TWIN — TWIN DISC INC  _(borderline)_
 
-`score 70%` · `coverage 84%` · $308m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100378&type=10-K)
+`score 70%` · `coverage 84%` · $325m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100378&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 3.1%, min -6.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -11631,7 +11599,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 2666% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -7.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,848,139 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,757,890 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -11641,7 +11609,7 @@ it wanted to.
 
 ### BELFA — BEL FUSE INC /NJ  _(borderline)_
 
-`score 70%` · `coverage 84%` · $336m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000729580&type=10-K)
+`score 70%` · `coverage 84%` · $371m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000729580&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 15.3%, min 7.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -11673,7 +11641,7 @@ it wanted to.
 
 ### BNL — Broadstone Net Lease, Inc.  _(borderline)_
 
-`score 70%` · `coverage 76%` · $3,387m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001424182&type=10-K)
+`score 70%` · `coverage 76%` · $3,519m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001424182&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 11.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -11686,7 +11654,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 12% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 25.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.84 (P/E 21.8 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.88 (P/E 22.6 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 25.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
@@ -11705,7 +11673,7 @@ it wanted to.
 
 ### INVA — Innoviva, Inc.  _(borderline)_
 
-`score 70%` · `coverage 76%` · $1,309m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001080014&type=10-K)
+`score 70%` · `coverage 76%` · $1,339m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001080014&type=10-K)
 
 **Failed (4)**
 - `2.3` return on incremental invested capital -62.1% (need ≥ 15%) — JUDGMENT
@@ -11725,7 +11693,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 102% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,123,295 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,156,068 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11737,7 +11705,7 @@ it wanted to.
 
 ### GCMG — GCM Grosvenor Inc.  _(borderline)_
 
-`score 70%` · `coverage 76%` · $533m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819796&type=10-K)
+`score 70%` · `coverage 76%` · $563m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819796&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 23.8%, min -12.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -11750,14 +11718,14 @@ it wanted to.
 - `2.13` goodwill + intangibles = 5% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 16% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 45.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.91 (P/E 41.7 ÷ EPS growth 46%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.96 (P/E 44.1 ÷ EPS growth 46%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 45.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 13,140,000 due within 3 years vs 354,360,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 1103% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,053,780 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,911,307 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.11` gross margin: not derivable from filings
@@ -11776,7 +11744,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 87% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 54% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 19,197 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 19,520 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (9)**
 - `2.5` revenue CAGR 24.3% — in Mayer's band (SOURCED: Mayer)
@@ -11801,7 +11769,7 @@ it wanted to.
 
 ### CVLT — COMMVAULT SYSTEMS INC  _(borderline)_
 
-`score 70%` · `coverage 68%` · $5,969m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001169561&type=10-K)
+`score 70%` · `coverage 68%` · $6,742m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001169561&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 5.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -11833,7 +11801,7 @@ it wanted to.
 
 ### FMNB — FARMERS NATIONAL BANC CORP /OH/  _(borderline)_
 
-`score 70%` · `coverage 60%` · $871m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000709337&type=10-K)
+`score 70%` · `coverage 60%` · $884m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000709337&type=10-K)
 
 **Failed (3)**
 - `2.17` diluted EPS CAGR -3.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
@@ -11849,7 +11817,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 114% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,466,180 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,316,305 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11865,7 +11833,7 @@ it wanted to.
 
 ### BKV — BKV Corp  _(borderline)_
 
-`score 70%` · `coverage 60%` · $1,879m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001838406&type=10-K)
+`score 70%` · `coverage 60%` · $1,894m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001838406&type=10-K)
 
 **Failed (3)**
 - `2.3` return on incremental invested capital -6.5% (need ≥ 15%) — JUDGMENT
@@ -11881,7 +11849,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 76% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 27,803,924 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 28,951,389 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11897,7 +11865,7 @@ it wanted to.
 
 ### KNDI — Kandi Technologies Group, Inc.  _(borderline)_
 
-`score 70%` · `coverage 52%` · $240m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001720250&type=10-K)
+`score 70%` · `coverage 52%` · $251m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001720250&type=10-K)
 
 **Failed (4)**
 - `2.11` gross margin = 33% (need ≥ 35%) — JUDGMENT threshold
@@ -11911,7 +11879,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 8.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 58,856 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 60,096 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -11929,7 +11897,7 @@ it wanted to.
 
 ### CSTE — Caesarstone Ltd.  _(borderline)_
 
-`score 70%` · `coverage 72%` · $30m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001504379&type=10-K)
+`score 70%` · `coverage 72%` · $38m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001504379&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -5.8%, min -32.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -11948,7 +11916,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -22.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 140,239 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 145,280 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -11980,7 +11948,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 211% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -8.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,459,832 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,342,048 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -11993,7 +11961,7 @@ it wanted to.
 
 ### PENG — Penguin Solutions, Inc.  _(borderline)_
 
-`score 70%` · `coverage 72%` · $2,172m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001616533&type=10-K)
+`score 70%` · `coverage 72%` · $2,370m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001616533&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 3.7%, min -1.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12012,7 +11980,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -8.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 15% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 103,396,023 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 99,655,081 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -12025,7 +11993,7 @@ it wanted to.
 
 ### VERX — Vertex, Inc.  _(borderline)_
 
-`score 70%` · `coverage 72%` · $454m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001806837&type=10-K)
+`score 70%` · `coverage 72%` · $499m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001806837&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 2.7%, min -3.1% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12044,7 +12012,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 5.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 22% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 20,248,786 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 20,255,710 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -12057,7 +12025,7 @@ it wanted to.
 
 ### UI — Ubiquiti Inc.  _(borderline)_
 
-`score 70%` · `coverage 92%` · $35,723m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001511737&type=10-K)
+`score 70%` · `coverage 92%` · $39,817m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001511737&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 0.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -12081,7 +12049,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 82% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 62,051,753 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 60,839,807 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -12089,7 +12057,7 @@ it wanted to.
 
 ### GDOT — GREEN DOT CORP  _(borderline)_
 
-`score 69%` · `coverage 76%` · $627m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001386278&type=10-K)
+`score 69%` · `coverage 76%` · $631m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001386278&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 5.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -12109,7 +12077,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 243% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,284,896 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,291,860 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -12121,7 +12089,7 @@ it wanted to.
 
 ### CVSA — Covista Inc.  _(borderline)_
 
-`score 69%` · `coverage 96%` · $3,629m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000730464&type=10-K)
+`score 69%` · `coverage 96%` · $3,812m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000730464&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 6.2%, min 3.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12137,7 +12105,7 @@ it wanted to.
 - `2.11` gross margin = 56% (need ≥ 35%) — JUDGMENT threshold
 - `2.17` diluted EPS CAGR 35.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.22x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.74 (P/E 26.5 ÷ EPS growth 36%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.78 (P/E 27.9 ÷ EPS growth 36%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 35.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 15,300,000 due within 3 years vs 948,927,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -12153,7 +12121,7 @@ it wanted to.
 
 ### LYTS — LSI INDUSTRIES INC  _(borderline)_
 
-`score 69%` · `coverage 96%` · $508m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000763532&type=10-K)
+`score 69%` · `coverage 96%` · $561m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000763532&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 10.1%, min 3.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12170,7 +12138,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 11% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 15.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 17.84x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.30 (P/E 20.4 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.44 (P/E 22.5 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 15.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.99x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -12185,7 +12153,7 @@ it wanted to.
 
 ### CWCO — Consolidated Water Co. Ltd.  _(borderline)_
 
-`score 69%` · `coverage 96%` · $388m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000928340&type=10-K)
+`score 69%` · `coverage 96%` · $401m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000928340&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 10.1%, min 1.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12199,7 +12167,7 @@ it wanted to.
 **Passed (14)**
 - `2.13` goodwill + intangibles = 6% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 219.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.06 (P/E 13.1 ÷ EPS growth 219%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.06 (P/E 13.5 ÷ EPS growth 219%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 219.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 107,740,958 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 5,327,581 due within 3 years vs 116,706,230 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -12210,21 +12178,21 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 112% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -152.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,590,347 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,492,365 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### CLMB — Climb Global Solutions, Inc.  _(borderline)_
 
-`score 69%` · `coverage 96%` · $749m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000945983&type=10-K)
+`score 69%` · `coverage 96%` · $821m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000945983&type=10-K)
 
 **Failed (7)**
 - `2.5` revenue CAGR 7.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.11` gross margin = 29% (need ≥ 35%) — JUDGMENT threshold
 - `2.16` worst peak-to-trough revenue decline 57% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 9.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 6.64 (P/E 60.8 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 7.28 (P/E 66.6 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 9.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `7.2` receivables growing +33.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 
@@ -12242,14 +12210,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 259% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 14% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,364,370 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,617,304 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### EXLS — ExlService Holdings, Inc.  _(borderline)_
 
-`score 69%` · `coverage 96%` · $6,291m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001297989&type=10-K)
+`score 69%` · `coverage 96%` · $6,900m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001297989&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 16.3%, min 9.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12274,14 +12242,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 119% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -3.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 28% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 71,602,958 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 73,461,920 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### ELF — e.l.f. Beauty, Inc.  _(borderline)_
 
-`score 69%` · `coverage 100%` · $6,120m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001600033&type=10-K)
+`score 69%` · `coverage 100%` · $6,683m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001600033&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 15.8%, min 3.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12297,7 +12265,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 1% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 164.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 3.18x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.29 (P/E 47.9 ÷ EPS growth 164%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.32 (P/E 52.3 ÷ EPS growth 164%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 164.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 97,500,000 due within 3 years vs 336,177,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
@@ -12307,17 +12275,17 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 100% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -7.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 39% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 153,370,223 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 150,584,000 (need ≥ 50,000) — JUDGMENT threshold
 
 ### YETI — YETI Holdings, Inc.  _(borderline)_
 
-`score 69%` · `coverage 100%` · $2,629m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001670592&type=10-K)
+`score 69%` · `coverage 100%` · $2,791m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001670592&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 15.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 3.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.11x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 4.99 (P/E 15.5 ÷ EPS growth 3%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 5.30 (P/E 16.4 ÷ EPS growth 3%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 3.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -17.2x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 
@@ -12337,11 +12305,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 116% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -11.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 67,381,356 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 67,249,311 (need ≥ 50,000) — JUDGMENT threshold
 
 ### SMPL — Simply Good Foods Co  _(borderline)_
 
-`score 69%` · `coverage 100%` · $1,035m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001702744&type=10-K)
+`score 69%` · `coverage 100%` · $1,093m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001702744&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 8.1%, min 6.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12357,7 +12325,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 29% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 48.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.15 (P/E 7.4 ÷ EPS growth 49%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.16 (P/E 7.8 ÷ EPS growth 49%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 48.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.66x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 0 due within 3 years vs 728,351,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -12367,11 +12335,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 135% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 29% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 22,294,200 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,048,161 (need ≥ 50,000) — JUDGMENT threshold
 
 ### OSUR — ORASURE TECHNOLOGIES INC  _(borderline)_
 
-`score 69%` · `coverage 80%` · $239m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001116463&type=10-K)
+`score 69%` · `coverage 80%` · $242m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001116463&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 5.4%, min -19.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12392,7 +12360,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -37.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,811,485 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,742,520 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -12403,7 +12371,7 @@ it wanted to.
 
 ### SD — SANDRIDGE ENERGY INC  _(borderline)_
 
-`score 69%` · `coverage 80%` · $435m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001349436&type=10-K)
+`score 69%` · `coverage 80%` · $448m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001349436&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -93.6%, min -354.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12424,7 +12392,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -5.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,313,202 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,322,886 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -12435,13 +12403,13 @@ it wanted to.
 
 ### EXPO — EXPONENT INC  _(borderline)_
 
-`score 69%` · `coverage 84%` · $4,240m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000851520&type=10-K)
+`score 69%` · `coverage 84%` · $4,383m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000851520&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 10.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 7.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.99x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 5.37 (P/E 42.3 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 5.55 (P/E 43.7 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 7.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (13)**
@@ -12457,7 +12425,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 105% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -5.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 30,658,897 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 30,537,729 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -12499,7 +12467,7 @@ it wanted to.
 
 ### ATHM — Autohome Inc.  _(borderline)_
 
-`score 69%` · `coverage 84%` · $9,423m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001527636&type=10-K)
+`score 69%` · `coverage 84%` · $9,928m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001527636&type=10-K)
 
 **Failed (5)**
 - `2.3` return on incremental invested capital -77.4% (need ≥ 15%) — JUDGMENT
@@ -12521,7 +12489,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 112% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -5.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 14% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,794,784 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,648,210 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -12531,7 +12499,7 @@ it wanted to.
 
 ### SCHL — SCHOLASTIC CORP  _(borderline)_
 
-`score 69%` · `coverage 84%` · $1,156m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866729&type=10-K)
+`score 69%` · `coverage 84%` · $1,197m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866729&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 2.2%, min -5.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12553,7 +12521,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 484% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -9.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 13% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 13,037,701 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,782,948 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -12563,7 +12531,7 @@ it wanted to.
 
 ### WTI — W&T OFFSHORE INC  _(borderline)_
 
-`score 69%` · `coverage 84%` · $455m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001288403&type=10-K)
+`score 69%` · `coverage 84%` · $451m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001288403&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 25.6%, min 0.1% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12585,7 +12553,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 293% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -10.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 13,436,657 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,060,215 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -12595,7 +12563,7 @@ it wanted to.
 
 ### WH — WYNDHAM HOTELS & RESORTS, INC.  _(borderline)_
 
-`score 69%` · `coverage 64%` · $5,621m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001722684&type=10-K)
+`score 69%` · `coverage 64%` · $5,957m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001722684&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 29.0%, min -3.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12612,7 +12580,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 128% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -10.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 88,767,278 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 88,763,048 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -12627,7 +12595,7 @@ it wanted to.
 
 ### FVRR — Fiverr International Ltd.  _(borderline)_
 
-`score 69%` · `coverage 64%` · $261m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001762301&type=10-K)
+`score 69%` · `coverage 64%` · $274m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001762301&type=10-K)
 
 **Failed (3)**
 - `5.5` interest coverage after a 30% revenue decline = -41.3x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -12644,7 +12612,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 14% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,920,551 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,908,576 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -12676,7 +12644,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -168.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 28,140,817 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 27,335,069 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -12691,7 +12659,7 @@ it wanted to.
 
 ### SND — Smart Sand, Inc.  _(borderline)_
 
-`score 69%` · `coverage 88%` · $202m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001529628&type=10-K)
+`score 69%` · `coverage 88%` · $197m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001529628&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -1.7%, min -18.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12714,7 +12682,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 253% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -1.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,113,839 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,200,586 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -12723,7 +12691,7 @@ it wanted to.
 
 ### MED — MEDIFAST INC  _(borderline)_
 
-`score 69%` · `coverage 88%` · $131m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000910329&type=10-K)
+`score 69%` · `coverage 88%` · $130m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000910329&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 4.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -12737,7 +12705,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 93% (need ≥ 80%) — SOURCED: Smith
 - `2.11` gross margin = 72% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 0.83 (P/E 1.3 ÷ EPS growth 2%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.82 (P/E 1.3 ÷ EPS growth 2%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net cash position of 159,006,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 675,000 due within 3 years vs 585,866,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -12746,7 +12714,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 101% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,363,098 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,361,105 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -12755,14 +12723,14 @@ it wanted to.
 
 ### LOPE — Grand Canyon Education, Inc.  _(borderline)_
 
-`score 69%` · `coverage 88%` · $2,758m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001434588&type=10-K)
+`score 69%` · `coverage 88%` · $2,941m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001434588&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 4.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.13` goodwill + intangibles = 31% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 7.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = -0.79x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.76 (P/E 13.5 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.88 (P/E 14.3 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 7.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (13)**
@@ -12778,7 +12746,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 106% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +1.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 31% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 46,842,368 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 45,566,330 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -12787,7 +12755,7 @@ it wanted to.
 
 ### FWRG — First Watch Restaurant Group, Inc.  _(borderline)_
 
-`score 69%` · `coverage 68%` · $714m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001789940&type=10-K)
+`score 69%` · `coverage 68%` · $784m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001789940&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -1.3%, min -12.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12805,7 +12773,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -20.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 35% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,639,508 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 16,559,556 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.11` gross margin: not derivable from filings
@@ -12819,7 +12787,7 @@ it wanted to.
 
 ### WLFC — WILLIS LEASE FINANCE CORP  _(borderline)_
 
-`score 69%` · `coverage 96%` · $888m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018164&type=10-K)
+`score 69%` · `coverage 96%` · $859m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018164&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 1.3%, min 0.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12836,7 +12804,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 211.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 5.76x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.04 (P/E 8.2 ÷ EPS growth 211%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.04 (P/E 7.9 ÷ EPS growth 211%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 211.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 584,805,000 due within 3 years vs 815,435,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -12844,14 +12812,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 474% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,601,884 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,649,093 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `7.2` receivables or revenue history incomplete
 
 ### DQ — DAQO NEW ENERGY CORP.  _(borderline)_
 
-`score 69%` · `coverage 96%` · $3,008m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001477641&type=10-K)
+`score 69%` · `coverage 96%` · $3,475m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001477641&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 55.4%, min 4.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12867,7 +12835,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 49.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.20x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.14 (P/E 7.0 ÷ EPS growth 49%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.16 (P/E 8.1 ÷ EPS growth 49%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 49.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 2,874,418,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 172,975 due within 3 years vs 4,568,666,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -12883,7 +12851,7 @@ it wanted to.
 
 ### NGS — NATURAL GAS SERVICES GROUP INC  _(borderline)_
 
-`score 69%` · `coverage 72%` · $353m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001084991&type=10-K)
+`score 69%` · `coverage 72%` · $371m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001084991&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -0.4%, min -4.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12902,7 +12870,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -125.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,845,802 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,777,446 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.11` gross margin: not derivable from filings
@@ -12915,7 +12883,7 @@ it wanted to.
 
 ### PXS — Pyxis Tankers Inc.  _(borderline)_
 
-`score 68%` · `coverage 76%` · $50m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001640043&type=10-K)
+`score 68%` · `coverage 76%` · $51m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001640043&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 4.0%, min -6.7% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12947,7 +12915,7 @@ it wanted to.
 
 ### VRTS — VIRTUS INVESTMENT PARTNERS, INC.  _(borderline)_
 
-`score 68%` · `coverage 84%` · $663m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000883237&type=10-K)
+`score 68%` · `coverage 84%` · $730m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000883237&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 11.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -12961,7 +12929,7 @@ it wanted to.
 - `2.1` ROIC avg 21.3%, min 13.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.10` FCF ÷ net income (3y) = 199% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 20% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 0.55 (P/E 4.7 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.61 (P/E 5.2 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net cash position of 357,049,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 12,000,000 due within 3 years vs 1,274,187,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -12969,7 +12937,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 102% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 20% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 17,364,541 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 16,865,044 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -12979,7 +12947,7 @@ it wanted to.
 
 ### CCLD — CareCloud, Inc.  _(borderline)_
 
-`score 68%` · `coverage 84%` · $86m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001582982&type=10-K)
+`score 68%` · `coverage 84%` · $99m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001582982&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -8.8%, min -46.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -12993,7 +12961,7 @@ it wanted to.
 - `2.3` return on incremental invested capital 78.1% (need ≥ 15%) — JUDGMENT
 - `2.16` worst peak-to-trough revenue decline 21% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 16.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.67 (P/E 10.9 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.77 (P/E 12.6 ÷ EPS growth 16%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 16.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 2,639,665 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 1,169,000 due within 3 years vs 66,175,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -13001,7 +12969,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `6.15` stock-based comp ÷ revenue = 0.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -3.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 583,746 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 607,714 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -13011,7 +12979,7 @@ it wanted to.
 
 ### GSG — iShares S&P GSCI Commodity-Indexed Trust  _(borderline)_
 
-`score 68%` · `coverage 52%` · $928m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001332174&type=10-K)
+`score 68%` · `coverage 52%` · $927m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001332174&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 141.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -13025,7 +12993,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 134% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 43,821,037 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 45,402,681 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13043,7 +13011,7 @@ it wanted to.
 
 ### EPRT — ESSENTIAL PROPERTIES REALTY TRUST, INC.  _(borderline)_
 
-`score 68%` · `coverage 88%` · $6,168m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001728951&type=10-K)
+`score 68%` · `coverage 88%` · $6,558m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001728951&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 3.1%, min 2.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13059,14 +13027,14 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 41.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.65x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.78 (P/E 32.3 ÷ EPS growth 41%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.83 (P/E 34.4 ÷ EPS growth 41%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 41.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 2.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 163% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 54,160,678 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 53,766,738 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.11` gross margin: not derivable from filings
@@ -13075,7 +13043,7 @@ it wanted to.
 
 ### PEBO — PEOPLES BANCORP INC  _(borderline)_
 
-`score 68%` · `coverage 88%` · $1,328m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000318300&type=10-K)
+`score 68%` · `coverage 88%` · $1,352m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000318300&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 7.8%, min 5.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13090,7 +13058,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 4% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 25.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 5.60x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.46 (P/E 11.7 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.47 (P/E 11.9 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 25.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 148,407,000 due within 3 years vs 608,219,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -13098,11 +13066,43 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 7.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 154% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,627,287 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,214,014 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.11` gross margin: not derivable from filings
 - `5.5` interest coverage after a 30% revenue decline: not derivable from filings
+- `7.2` receivables or revenue history incomplete
+
+### MNRO — MONRO, INC.  _(borderline)_
+
+`score 68%` · `coverage 88%` · $249m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000876427&type=10-K)
+
+**Failed (7)**
+- `2.1` ROIC avg 7.6%, min 6.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
+- `2.5` revenue CAGR 4.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
+- `2.13` goodwill + intangibles = 45% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
+- `2.17` diluted EPS CAGR 5.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
+- `2.18` operating income growth ÷ revenue growth = -0.09x (need ≥ 1.00x) — JUDGMENT threshold
+- `3.7` EPS growth alone delivers 5.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
+- `7.8` goodwill + intangibles ÷ assets = 45% (need ≤ 40%) — JUDGMENT threshold
+
+**Passed (12)**
+- `2.10` FCF ÷ net income (3y) = 305% (need ≥ 80%) — SOURCED: Smith
+- `2.16` worst peak-to-trough revenue decline 10% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
+- `3.2` PEG 1.28 (P/E 6.6 ÷ EPS growth 5%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `5.1` net debt ÷ EBITDA = 0.28x (need ≤ 1.50x) — JUDGMENT threshold
+- `5.4` 72,930,000 due within 3 years vs 319,910,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
+- `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
+- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
+- `5.11` diluted share count -1.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
+- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
+- `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
+- `7.1` FCF ÷ net income (5y) = 269% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
+- `8.8` median daily dollar volume 11,824,194 (need ≥ 50,000) — JUDGMENT threshold
+
+**Unanswered (3)**
+- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
+- `2.11` gross margin: not derivable from filings
 - `7.2` receivables or revenue history incomplete
 
 ### FHI — FEDERATED HERMES, INC.  _(borderline)_
@@ -13130,7 +13130,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 2.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 104% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 37,717,426 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 38,441,980 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.11` gross margin: not derivable from filings
@@ -13139,7 +13139,7 @@ it wanted to.
 
 ### STHO — Star Holdings  _(borderline)_
 
-`score 68%` · `coverage 56%` · $86m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001953366&type=10-K)
+`score 68%` · `coverage 56%` · $90m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001953366&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -32.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -13154,7 +13154,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 160,383 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 165,338 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13171,7 +13171,7 @@ it wanted to.
 
 ### TLN — Talen Energy Corp  _(borderline)_
 
-`score 68%` · `coverage 56%` · $14,484m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622536&type=10-K)
+`score 68%` · `coverage 56%` · $15,646m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001622536&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 1.6%, min -4.1% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13186,7 +13186,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 2.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 282,978,189 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 287,913,139 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -13203,7 +13203,7 @@ it wanted to.
 
 ### WASH — WASHINGTON TRUST BANCORP INC  _(borderline)_
 
-`score 68%` · `coverage 64%` · $698m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000737468&type=10-K)
+`score 68%` · `coverage 64%` · $716m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000737468&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -0.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -13220,7 +13220,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 100% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,038,260 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,905,015 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13235,7 +13235,7 @@ it wanted to.
 
 ### XRN — Chiron Real Estate Inc.  _(borderline)_
 
-`score 68%` · `coverage 64%` · $337m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533615&type=10-K)
+`score 68%` · `coverage 64%` · $363m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533615&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -18.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -13252,7 +13252,7 @@ it wanted to.
 - `5.11` diluted share count -21.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.1` FCF ÷ net income (5y) = 424% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,553,198 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,585,977 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13267,7 +13267,7 @@ it wanted to.
 
 ### TDW — TIDEWATER INC  _(borderline)_
 
-`score 68%` · `coverage 64%` · $3,427m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000098222&type=10-K)
+`score 68%` · `coverage 64%` · $3,883m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000098222&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -6.4%, min -25.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13284,7 +13284,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 14% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 46,492,040 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 46,066,836 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -13299,7 +13299,7 @@ it wanted to.
 
 ### GBCI — GLACIER BANCORP, INC.  _(borderline)_
 
-`score 68%` · `coverage 64%` · $5,924m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000868671&type=10-K)
+`score 68%` · `coverage 64%` · $6,023m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000868671&type=10-K)
 
 **Failed (4)**
 - `2.16` worst peak-to-trough revenue decline 29% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -13316,7 +13316,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 146% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 46,656,178 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 46,361,093 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13331,7 +13331,7 @@ it wanted to.
 
 ### WHG — WESTWOOD HOLDINGS GROUP INC  _(borderline)_
 
-`score 68%` · `coverage 68%` · $172m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001165002&type=10-K)
+`score 68%` · `coverage 68%` · $160m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001165002&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 1.0%, min -8.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13349,7 +13349,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 7.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 716% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 39% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 233,031 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 229,641 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.11` gross margin: not derivable from filings
@@ -13384,7 +13384,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 120% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -15.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 72,144,068 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 70,161,717 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13395,7 +13395,7 @@ it wanted to.
 
 ### NRIM — NORTHRIM BANCORP INC  _(borderline)_
 
-`score 68%` · `coverage 72%` · $504m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001163370&type=10-K)
+`score 68%` · `coverage 72%` · $519m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001163370&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 58.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -13414,7 +13414,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 118% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,256,673 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,149,643 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13427,7 +13427,7 @@ it wanted to.
 
 ### MYFW — First Western Financial Inc  _(borderline)_
 
-`score 68%` · `coverage 72%` · $295m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327607&type=10-K)
+`score 68%` · `coverage 72%` · $298m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327607&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -1.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -13446,7 +13446,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 162% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,237,184 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,233,064 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13459,7 +13459,7 @@ it wanted to.
 
 ### ALRM — Alarm.com Holdings, Inc.  _(borderline)_
 
-`score 68%` · `coverage 84%` · $3,188m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001459200&type=10-K)
+`score 68%` · `coverage 84%` · $3,314m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001459200&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 12.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -13481,7 +13481,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 114% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -6.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 24,623,800 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 24,796,159 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13491,7 +13491,7 @@ it wanted to.
 
 ### ARHS — Arhaus, Inc.  _(borderline)_
 
-`score 68%` · `coverage 84%` · $1,780m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001875444&type=10-K)
+`score 68%` · `coverage 84%` · $1,812m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001875444&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 36.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -13506,14 +13506,14 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 154.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.05x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.09 (P/E 14.2 ÷ EPS growth 154%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.09 (P/E 14.5 ÷ EPS growth 154%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 154.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 114% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,381,160 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,156,152 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13523,7 +13523,7 @@ it wanted to.
 
 ### SITC — SITE Centers Corp.  _(borderline)_
 
-`score 68%` · `coverage 76%` · $34m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000894315&type=10-K)
+`score 68%` · `coverage 76%` · $33m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000894315&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -46.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -13543,7 +13543,7 @@ it wanted to.
 - `5.11` diluted share count -22.3%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.1` FCF ÷ net income (5y) = 178% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 551,761 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 632,131 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -13553,47 +13553,15 @@ it wanted to.
 - `5.5` interest coverage after a 30% revenue decline: not derivable from filings
 - `7.2` receivables or revenue history incomplete
 
-### VICR — VICOR CORP  _(borderline)_
-
-`score 67%` · `coverage 92%` · $3,375m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000751978&type=10-K)
-
-**Failed (5)**
-- `2.1` ROIC avg 11.6%, min 5.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
-- `2.5` revenue CAGR 11.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `2.10` FCF ÷ net income (3y) = 5% (need ≥ 80%) — SOURCED: Smith
-- `5.11` diluted share count +2.0%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
-- `7.1` FCF ÷ net income (5y) = 13% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-
-**Passed (15)**
-- `2.3` return on incremental invested capital 52.0% (need ≥ 15%) — JUDGMENT
-- `2.11` gross margin = 51% (need ≥ 35%) — JUDGMENT threshold
-- `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `2.16` worst peak-to-trough revenue decline 11% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `2.17` diluted EPS CAGR 42.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `2.18` operating income growth ÷ revenue growth = 3.98x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.47 (P/E 63.0 ÷ EPS growth 43%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
-- `3.7` EPS growth alone delivers 42.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
-- `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
-- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
-- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
-- `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
-- `7.2` receivables growing -12.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 187,909,400 (need ≥ 50,000) — JUDGMENT threshold
-
-**Unanswered (2)**
-- `5.1` net debt ÷ EBITDA: not derivable from filings
-- `5.4` maturity schedule not tagged in XBRL
-
 ### SPSC — SPS COMMERCE INC  _(borderline)_
 
-`score 67%` · `coverage 92%` · $2,725m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001092699&type=10-K)
+`score 67%` · `coverage 92%` · $2,898m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001092699&type=10-K)
 
 **Failed (7)**
 - `2.13` goodwill + intangibles = 56% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 11.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.78x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 3.50 (P/E 41.4 ÷ EPS growth 12%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.72 (P/E 44.0 ÷ EPS growth 12%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 11.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -1081.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `7.8` goodwill + intangibles ÷ assets = 56% (need ≤ 40%) — JUDGMENT threshold
@@ -13611,7 +13579,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 8.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 170% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -5.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 37,876,848 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 37,724,903 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `5.1` net debt ÷ EBITDA: not derivable from filings
@@ -13619,7 +13587,7 @@ it wanted to.
 
 ### EVI — EVI INDUSTRIES, INC.  _(borderline)_
 
-`score 67%` · `coverage 96%` · $257m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000065312&type=10-K)
+`score 67%` · `coverage 96%` · $248m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000065312&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 4.9%, min 2.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13635,7 +13603,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 1107.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.18x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.03 (P/E 34.2 ÷ EPS growth 1107%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.03 (P/E 33.1 ÷ EPS growth 1107%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 1107.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count -74.5%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -13644,14 +13612,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 156% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 29% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,247,016 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,259,760 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### LOVE — Lovesac Co  _(borderline)_
 
-`score 67%` · `coverage 96%` · $191m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001701758&type=10-K)
+`score 67%` · `coverage 96%` · $205m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001701758&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 17.7%, min -42.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13668,7 +13636,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 14.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.55 (P/E 8.0 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.58 (P/E 8.6 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 14.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.20x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -13676,14 +13644,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -4.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,980,834 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,914,380 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### HDSN — HUDSON TECHNOLOGIES INC /NY  _(borderline)_
 
-`score 67%` · `coverage 96%` · $165m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000925528&type=10-K)
+`score 67%` · `coverage 96%` · $181m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000925528&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 69.4%, min 4.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13699,7 +13667,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 11% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 16.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.57x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.19 (P/E 3.1 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.21 (P/E 3.5 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 16.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 26,899,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 4,546,000 due within 3 years vs 235,035,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -13708,20 +13676,20 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 20% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,174,734 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,149,350 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### WDFC — WD 40 CO  _(borderline)_
 
-`score 67%` · `coverage 96%` · $2,929m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000105132&type=10-K)
+`score 67%` · `coverage 96%` · $3,068m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000105132&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 6.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 0.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.42x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 444.19 (P/E 42.1 ÷ EPS growth 0%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 465.31 (P/E 44.1 ÷ EPS growth 0%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 0.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = 0.4x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 
@@ -13740,14 +13708,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 89% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +3.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 22% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 23,441,976 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 23,122,914 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### NATR — NATURES SUNSHINE PRODUCTS INC  _(borderline)_
 
-`score 67%` · `coverage 96%` · $176m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000275053&type=10-K)
+`score 67%` · `coverage 96%` · $187m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000275053&type=10-K)
 
 **Failed (6)**
 - `2.3` return on incremental invested capital -24.8% (need ≥ 15%) — JUDGMENT
@@ -13772,14 +13740,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 131% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +1.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,844,160 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,820,972 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### CNMD — CONMED Corp  _(borderline)_
 
-`score 67%` · `coverage 100%` · $1,388m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000816956&type=10-K)
+`score 67%` · `coverage 100%` · $1,459m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000816956&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 10.2%, min 5.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13797,7 +13765,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 10% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 84.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.91x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.25 (P/E 21.5 ÷ EPS growth 85%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.27 (P/E 22.6 ÷ EPS growth 85%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 84.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count +1.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -13805,11 +13773,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 404% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,561,532 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 17,897,589 (need ≥ 50,000) — JUDGMENT threshold
 
 ### MWA — Mueller Water Products, Inc.  _(borderline)_
 
-`score 67%` · `coverage 100%` · $3,674m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001350593&type=10-K)
+`score 67%` · `coverage 100%` · $3,778m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001350593&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 11.3%, min 9.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13817,7 +13785,7 @@ it wanted to.
 - `2.5` revenue CAGR 4.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.11` gross margin = 35% (need ≥ 35%) — JUDGMENT threshold
 - `2.16` worst peak-to-trough revenue decline 33% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `3.2` PEG 2.32 (P/E 31.7 ÷ EPS growth 14%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.38 (P/E 32.6 ÷ EPS growth 14%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` interest coverage after a 30% revenue decline = 2.0x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 
 **Passed (15)**
@@ -13839,7 +13807,7 @@ it wanted to.
 
 ### MZTI — MARZETTI CO  _(borderline)_
 
-`score 67%` · `coverage 100%` · $2,858m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000057515&type=10-K)
+`score 67%` · `coverage 100%` · $3,120m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000057515&type=10-K)
 
 **Failed (7)**
 - `2.3` return on incremental invested capital 11.9% (need ≥ 15%) — JUDGMENT
@@ -13847,7 +13815,7 @@ it wanted to.
 - `2.11` gross margin = 23% (need ≥ 35%) — JUDGMENT threshold
 - `2.17` diluted EPS CAGR 3.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.28x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 4.81 (P/E 18.0 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 5.25 (P/E 19.7 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 3.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (15)**
@@ -13865,18 +13833,18 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 73% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -19.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 18% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 37,147,851 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 37,081,325 (need ≥ 50,000) — JUDGMENT threshold
 
 ### PMTS — CPI Card Group Inc.  _(borderline)_
 
-`score 67%` · `coverage 100%` · $283m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001641614&type=10-K)
+`score 67%` · `coverage 100%` · $298m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001641614&type=10-K)
 
 **Failed (7)**
 - `2.5` revenue CAGR 8.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.16` worst peak-to-trough revenue decline 32% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 6.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.21x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 2.19 (P/E 14.5 ÷ EPS growth 7%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.30 (P/E 15.2 ÷ EPS growth 7%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 6.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 3.22x (need ≤ 1.50x) — JUDGMENT threshold
 
@@ -13895,11 +13863,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 89% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +3.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 16% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,024,009 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,142,212 (need ≥ 50,000) — JUDGMENT threshold
 
 ### CDRE — Cadre Holdings, Inc.  _(borderline)_
 
-`score 67%` · `coverage 100%` · $1,264m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001860543&type=10-K)
+`score 67%` · `coverage 100%` · $1,361m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001860543&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 17.1%, min 5.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13916,7 +13884,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 26% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 32.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.02 (P/E 32.7 ÷ EPS growth 32%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.10 (P/E 35.2 ÷ EPS growth 32%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 32.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.36x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 48,657,000 due within 3 years vs 324,379,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -13925,18 +13893,18 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 207% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 26% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,194,286 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,264,176 (need ≥ 50,000) — JUDGMENT threshold
 
 ### JOE — ST JOE Co  _(borderline)_
 
-`score 67%` · `coverage 96%` · $3,580m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000745308&type=10-K)
+`score 67%` · `coverage 96%` · $3,745m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000745308&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 5.7%, min 4.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.3` return on incremental invested capital 6.7% (need ≥ 15%) — JUDGMENT
 - `2.16` worst peak-to-trough revenue decline 86% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.18` operating income growth ÷ revenue growth = 0.72x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 3.10 (P/E 46.1 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.25 (P/E 48.2 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net debt ÷ EBITDA = 2.72x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -0.2x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 
@@ -13954,14 +13922,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 105% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 13,734,479 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,517,712 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `7.2` receivables or revenue history incomplete
 
 ### ESCA — ESCALADE INC  _(borderline)_
 
-`score 67%` · `coverage 92%` · $288m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033488&type=10-K)
+`score 67%` · `coverage 92%` · $295m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033488&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 9.0%, min 4.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -13985,7 +13953,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 103% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -6.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 27% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 635,145 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 657,421 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -13993,7 +13961,7 @@ it wanted to.
 
 ### GFF — GRIFFON CORP  _(borderline)_
 
-`score 67%` · `coverage 92%` · $4,607m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000050725&type=10-K)
+`score 67%` · `coverage 92%` · $4,858m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000050725&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 6.4%, min -6.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14009,7 +13977,7 @@ it wanted to.
 - `2.11` gross margin = 47% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 27% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 41.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.53 (P/E 21.9 ÷ EPS growth 42%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.55 (P/E 23.1 ÷ EPS growth 42%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 41.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
@@ -14017,7 +13985,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 324% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -11.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 27% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 31,263,287 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 31,322,691 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -14032,7 +14000,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 56% (need ≥ 80%) — SOURCED: Smith
 - `5.12` preferred stock of 7,474 ranks ahead of common
 - `7.1` FCF ÷ net income (5y) = 56% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 11,062 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,332 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (14)**
 - `2.1` ROIC avg 33.2%, min 14.9% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14057,7 +14025,7 @@ it wanted to.
 
 ### MITK — MITEK SYSTEMS INC  _(borderline)_
 
-`score 67%` · `coverage 88%` · $691m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000807863&type=10-K)
+`score 67%` · `coverage 88%` · $820m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000807863&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 15.2%, min -10.3% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14080,7 +14048,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 6.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 459% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 10,261,165 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,956,868 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.11` gross margin: not derivable from filings
@@ -14089,7 +14057,7 @@ it wanted to.
 
 ### SWBI — SMITH & WESSON BRANDS, INC.  _(borderline)_
 
-`score 67%` · `coverage 88%` · $686m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001092796&type=10-K)
+`score 67%` · `coverage 88%` · $676m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001092796&type=10-K)
 
 **Failed (7)**
 - `2.3` return on incremental invested capital 7.7% (need ≥ 15%) — JUDGMENT
@@ -14104,7 +14072,7 @@ it wanted to.
 - `2.1` ROIC avg 43.3%, min 10.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 4% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 481.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.03 (P/E 16.6 ÷ EPS growth 481%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.03 (P/E 16.3 ÷ EPS growth 481%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 481.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count -75.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -14112,7 +14080,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 93% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,680,181 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,693,097 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -14121,7 +14089,7 @@ it wanted to.
 
 ### MRNA — Moderna, Inc.  _(borderline)_
 
-`score 67%` · `coverage 84%` · $78,901m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001682852&type=10-K)
+`score 67%` · `coverage 84%` · $92,513m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001682852&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 4.1%, min -42.1% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14174,7 +14142,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 11390% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 178,807 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 179,267 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -14185,7 +14153,7 @@ it wanted to.
 
 ### BBW — BUILD-A-BEAR WORKSHOP INC  _(borderline)_
 
-`score 67%` · `coverage 80%` · $335m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001113809&type=10-K)
+`score 67%` · `coverage 80%` · $350m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001113809&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 4.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -14197,7 +14165,7 @@ it wanted to.
 **Passed (12)**
 - `2.11` gross margin = 54% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 1.13 (P/E 6.4 ÷ EPS growth 6%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.18 (P/E 6.6 ÷ EPS growth 6%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count -0.3%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -14206,7 +14174,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 82% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +4.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,991,913 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,123,711 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -14217,7 +14185,7 @@ it wanted to.
 
 ### REI — RING ENERGY, INC.  _(borderline)_
 
-`score 67%` · `coverage 80%` · $271m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001384195&type=10-K)
+`score 67%` · `coverage 80%` · $258m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001384195&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 14.6%, min -50.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14238,7 +14206,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 2823% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -32.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,988,744 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,917,382 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -14249,7 +14217,7 @@ it wanted to.
 
 ### VYGR — Voyager Therapeutics, Inc.  _(borderline)_
 
-`score 67%` · `coverage 80%` · $95m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001640266&type=10-K)
+`score 67%` · `coverage 80%` · $112m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001640266&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 13.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -14262,7 +14230,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 44.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 4.79x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.02 (P/E 0.7 ÷ EPS growth 45%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.02 (P/E 0.8 ÷ EPS growth 45%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 44.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -14270,7 +14238,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -244.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,626,625 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,582,259 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -14281,7 +14249,7 @@ it wanted to.
 
 ### TCMD — TACTILE SYSTEMS TECHNOLOGY INC  _(borderline)_
 
-`score 67%` · `coverage 76%` · $573m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001027838&type=10-K)
+`score 67%` · `coverage 76%` · $630m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001027838&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 11.6%, min -15.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14301,7 +14269,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 384% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -16.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 22% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,336,214 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,413,560 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -14313,7 +14281,7 @@ it wanted to.
 
 ### APEI — AMERICAN PUBLIC EDUCATION INC  _(borderline)_
 
-`score 67%` · `coverage 76%` · $724m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001201792&type=10-K)
+`score 67%` · `coverage 76%` · $781m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001201792&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -3.0%, min -27.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14333,7 +14301,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -3.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 15% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,930,651 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,633,332 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -14345,7 +14313,7 @@ it wanted to.
 
 ### SONO — Sonos Inc  _(borderline)_
 
-`score 67%` · `coverage 76%` · $2,009m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001314727&type=10-K)
+`score 67%` · `coverage 76%` · $2,105m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001314727&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 135.7%, min -11.0% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14396,7 +14364,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 2822% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -31.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 132,840 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 133,641 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -14409,7 +14377,7 @@ it wanted to.
 
 ### NPK — NATIONAL PRESTO INDUSTRIES INC  _(borderline)_
 
-`score 67%` · `coverage 72%` · $1,005m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080172&type=10-K)
+`score 67%` · `coverage 72%` · $1,183m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080172&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 12.2%, min 7.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14428,7 +14396,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 75% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 13,854,728 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,024,052 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.17` EPS CAGR not derivable
@@ -14441,7 +14409,7 @@ it wanted to.
 
 ### ATNI — ATN International, Inc.  _(borderline)_
 
-`score 67%` · `coverage 72%` · $406m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879585&type=10-K)
+`score 67%` · `coverage 72%` · $416m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879585&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 0.6%, min -1.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14473,7 +14441,7 @@ it wanted to.
 
 ### CXDO — Crexendo, Inc.  _(borderline)_
 
-`score 67%` · `coverage 72%` · $144m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001075736&type=10-K)
+`score 67%` · `coverage 72%` · $154m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001075736&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -17.9%, min -61.5% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14492,7 +14460,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 4.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -3.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,444,370 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,417,647 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -14505,7 +14473,7 @@ it wanted to.
 
 ### TUSK — MAMMOTH ENERGY SERVICES, INC.  _(borderline)_
 
-`score 67%` · `coverage 72%` · $141m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001679268&type=10-K)
+`score 67%` · `coverage 72%` · $145m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001679268&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -15.7%, min -28.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14524,7 +14492,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -6.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 356,942 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 357,759 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -14556,7 +14524,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -61.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,569,913 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,259,794 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -14569,7 +14537,7 @@ it wanted to.
 
 ### UEIC — UNIVERSAL ELECTRONICS INC  _(borderline)_
 
-`score 67%` · `coverage 72%` · $70m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000101984&type=10-K)
+`score 67%` · `coverage 72%` · $64m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000101984&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 2.2%, min -27.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14588,7 +14556,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +3.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 23% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 272,387 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 290,975 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -14601,7 +14569,7 @@ it wanted to.
 
 ### SLNG — Stabilis Solutions, Inc.  _(borderline)_
 
-`score 67%` · `coverage 72%` · $68m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043186&type=10-K)
+`score 67%` · `coverage 72%` · $65m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043186&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 1.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -14620,7 +14588,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -14.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 99,904 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 99,146 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -14633,7 +14601,7 @@ it wanted to.
 
 ### OIS — OIL STATES INTERNATIONAL, INC  _(borderline)_
 
-`score 67%` · `coverage 72%` · $442m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001121484&type=10-K)
+`score 67%` · `coverage 72%` · $474m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001121484&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -10.5%, min -34.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14665,7 +14633,7 @@ it wanted to.
 
 ### TRIP — TripAdvisor, Inc.  _(borderline)_
 
-`score 67%` · `coverage 72%` · $826m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001526520&type=10-K)
+`score 67%` · `coverage 72%` · $864m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001526520&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 0.5%, min -20.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14684,7 +14652,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -18.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 33% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 33,351,845 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 32,714,401 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -14704,7 +14672,7 @@ it wanted to.
 - `2.5` revenue CAGR 8.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.16` worst peak-to-trough revenue decline 87% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `7.2` receivables growing +8.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,548 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,960 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (10)**
 - `2.11` gross margin = 72% (need ≥ 35%) — JUDGMENT threshold
@@ -14729,7 +14697,7 @@ it wanted to.
 
 ### RDWR — RADWARE LTD  _(borderline)_
 
-`score 67%` · `coverage 68%` · $1,390m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001094366&type=10-K)
+`score 67%` · `coverage 68%` · $1,607m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001094366&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -0.3%, min -11.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14747,7 +14715,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 988% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,094,690 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,290,288 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -14761,7 +14729,7 @@ it wanted to.
 
 ### TSQ — Townsquare Media, Inc.  _(borderline)_
 
-`score 67%` · `coverage 68%` · $21m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001499832&type=10-K)
+`score 67%` · `coverage 68%` · $18m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001499832&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 1.6%, min -9.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14779,7 +14747,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -0.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 29% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 368,080 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 368,316 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -14793,7 +14761,7 @@ it wanted to.
 
 ### INSP — Inspire Medical Systems, Inc.  _(borderline)_
 
-`score 67%` · `coverage 68%` · $1,596m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001609550&type=10-K)
+`score 67%` · `coverage 68%` · $1,595m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001609550&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 75.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -14811,7 +14779,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -36.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 39,394,101 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 39,951,085 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -14825,7 +14793,7 @@ it wanted to.
 
 ### YEXT — Yext, Inc.  _(borderline)_
 
-`score 67%` · `coverage 68%` · $706m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001614178&type=10-K)
+`score 67%` · `coverage 68%` · $761m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001614178&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 4.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -14843,7 +14811,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -0.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 31% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,339,404 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,206,201 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -14857,7 +14825,7 @@ it wanted to.
 
 ### JILL — J.Jill, Inc.  _(borderline)_
 
-`score 67%` · `coverage 68%` · $311m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001687932&type=10-K)
+`score 67%` · `coverage 68%` · $295m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001687932&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 148.1%, min -57.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -14875,7 +14843,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -7.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 29% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,072,135 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,458,232 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -14921,14 +14889,14 @@ it wanted to.
 
 ### HTLM — HomesToLife Ltd  _(borderline)_
 
-`score 67%` · `coverage 64%` · $85m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002023153&type=10-K)
+`score 67%` · `coverage 64%` · $86m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002023153&type=10-K)
 
 **Failed (5)**
 - `2.11` gross margin = 26% (need ≥ 35%) — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.41x (need ≥ 1.00x) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -9.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `7.2` receivables growing +53565.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,375 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,680 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (8)**
 - `2.10` FCF ÷ net income (3y) = 182% (need ≥ 80%) — SOURCED: Smith
@@ -14985,7 +14953,7 @@ it wanted to.
 
 ### ESTC — Elastic N.V.  _(borderline)_
 
-`score 67%` · `coverage 64%` · $7,905m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001707753&type=10-K)
+`score 67%` · `coverage 64%` · $8,908m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001707753&type=10-K)
 
 **Failed (3)**
 - `5.5` interest coverage after a 30% revenue decline = -15.7x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -15002,7 +14970,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -7.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 13% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 165,159,711 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 168,291,374 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -15017,7 +14985,7 @@ it wanted to.
 
 ### FROG — JFrog Ltd  _(borderline)_
 
-`score 67%` · `coverage 64%` · $12,583m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001800667&type=10-K)
+`score 67%` · `coverage 64%` · $13,898m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001800667&type=10-K)
 
 **Failed (3)**
 - `2.1` ROIC avg -71.7%, min -87.9% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15065,7 +15033,7 @@ it wanted to.
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 32,774,545 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 32,939,442 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -15081,13 +15049,13 @@ it wanted to.
 
 ### CGTL — Creative Global Technology Holdings Ltd  _(borderline)_
 
-`score 67%` · `coverage 60%` · $47m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001967822&type=10-K)
+`score 67%` · `coverage 60%` · $32m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001967822&type=10-K)
 
 **Failed (4)**
 - `2.11` gross margin = 10% (need ≥ 35%) — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = -0.08x (need ≥ 1.00x) — JUDGMENT threshold
 - `6.15` stock-based comp ÷ revenue = 28.3% (need ≤ 10.0%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 46,416 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 37,056 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (8)**
 - `2.10` FCF ÷ net income (3y) = 84% (need ≥ 80%) — SOURCED: Smith
@@ -15113,7 +15081,7 @@ it wanted to.
 
 ### WRBY — Warby Parker Inc.  _(borderline)_
 
-`score 67%` · `coverage 60%` · $2,617m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001504776&type=10-K)
+`score 67%` · `coverage 60%` · $2,619m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001504776&type=10-K)
 
 **Failed (4)**
 - `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
@@ -15129,7 +15097,39 @@ it wanted to.
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 72,102,380 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 72,413,268 (need ≥ 50,000) — JUDGMENT threshold
+
+**Unanswered (10)**
+- `2.1` fewer than 3 years of derivable ROIC
+- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
+- `2.10` FCF ÷ net income (3y): not derivable from filings
+- `2.17` EPS CAGR not derivable
+- `2.18` operating income growth ÷ revenue growth: not derivable from filings
+- `3.2` PEG needs price, positive earnings and positive EPS growth
+- `3.7` EPS growth not derivable
+- `5.1` net debt ÷ EBITDA: not derivable from filings
+- `5.4` maturity schedule not tagged in XBRL
+- `7.1` FCF ÷ net income (5y): not derivable from filings
+
+### SYM — Symbotic Inc.  _(borderline)_
+
+`score 67%` · `coverage 60%` · market cap unknown · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001837240&type=10-K)
+
+**Failed (4)**
+- `2.5` revenue CAGR 92.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
+- `2.11` gross margin = 14% (need ≥ 35%) — JUDGMENT threshold
+- `5.11` diluted share count +15.3%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
+- `7.2` receivables growing +187.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
+
+**Passed (8)**
+- `2.13` goodwill + intangibles = 3% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
+- `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
+- `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
+- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
+- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
+- `6.15` stock-based comp ÷ revenue = 6.0% (need ≤ 10.0%) — JUDGMENT threshold
+- `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
+- `8.8` median daily dollar volume 62,180,077 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -15166,7 +15166,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 2.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 55,278 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 53,448 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -15177,7 +15177,7 @@ it wanted to.
 
 ### BRT — BRT Apartments Corp.  _(borderline)_
 
-`score 66%` · `coverage 76%` · $232m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014846&type=10-K)
+`score 66%` · `coverage 76%` · $247m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014846&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -5.5%, min -6.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15197,7 +15197,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 107% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 631,136 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 681,243 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.17` EPS CAGR not derivable
@@ -15209,7 +15209,7 @@ it wanted to.
 
 ### KLIC — KULICKE & SOFFA INDUSTRIES INC  _(borderline)_
 
-`score 66%` · `coverage 76%` · $2,893m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000056978&type=10-K)
+`score 66%` · `coverage 76%` · $3,151m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000056978&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 71.0%, min -11.0% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15229,7 +15229,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 104% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 58,587,380 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 56,322,962 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.17` EPS CAGR not derivable
@@ -15241,7 +15241,7 @@ it wanted to.
 
 ### TRUP — TRUPANION, INC.  _(borderline)_
 
-`score 66%` · `coverage 68%` · $1,539m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001371285&type=10-K)
+`score 66%` · `coverage 68%` · $1,677m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001371285&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -21.7%, min -31.8% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15259,7 +15259,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 3.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,266,908 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,534,075 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -15273,7 +15273,7 @@ it wanted to.
 
 ### MCS — MARCUS CORP  _(borderline)_
 
-`score 66%` · `coverage 64%` · $488m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000062234&type=10-K)
+`score 66%` · `coverage 64%` · $502m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000062234&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -2.0%, min -17.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15290,7 +15290,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -53.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,862,240 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,793,265 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -15305,7 +15305,7 @@ it wanted to.
 
 ### REG — REGENCY CENTERS CORP  _(borderline)_
 
-`score 66%` · `coverage 64%` · $13,483m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000910606&type=10-K)
+`score 66%` · `coverage 64%` · $13,875m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000910606&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 9.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -15322,7 +15322,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 211% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 101,950,787 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 102,762,280 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -15337,7 +15337,7 @@ it wanted to.
 
 ### ADCT — ADC Therapeutics SA  _(borderline)_
 
-`score 66%` · `coverage 64%` · $163m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001771910&type=10-K)
+`score 66%` · `coverage 64%` · $186m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001771910&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -2.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -15354,7 +15354,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 9.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,504,800 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,492,278 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -15386,7 +15386,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -14.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 87,572,162 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 86,721,621 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -15401,7 +15401,7 @@ it wanted to.
 
 ### ELTK — ELTEK LTD  _(borderline)_
 
-`score 65%` · `coverage 100%` · $34m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001024672&type=10-K)
+`score 65%` · `coverage 100%` · $32m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001024672&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 13.4%, min 8.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15411,14 +15411,14 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 30% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `5.11` diluted share count +24.0%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.2` receivables growing +10.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 20,425 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 21,240 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (14)**
 - `2.3` return on incremental invested capital 26.8% (need ≥ 15%) — JUDGMENT
 - `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 22.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 4.07x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.24 (P/E 5.4 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.22 (P/E 5.0 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 22.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 4,105,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 1,770,000 due within 3 years vs 26,865,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -15431,7 +15431,7 @@ it wanted to.
 
 ### BCPC — BALCHEM CORP  _(borderline)_
 
-`score 65%` · `coverage 100%` · $5,197m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000009326&type=10-K)
+`score 65%` · `coverage 100%` · $5,334m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000009326&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 13.7%, min 13.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15439,7 +15439,7 @@ it wanted to.
 - `2.11` gross margin = 33% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 58% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 8.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 5.49 (P/E 47.9 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 5.64 (P/E 49.1 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 8.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 58% (need ≤ 40%) — JUDGMENT threshold
 
@@ -15457,11 +15457,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 148% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -7.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 33,685,028 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 33,702,456 (need ≥ 50,000) — JUDGMENT threshold
 
 ### CASK — SEMPREON, INC  _(borderline)_
 
-`score 65%` · `coverage 100%` · $361m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000835011&type=10-K)
+`score 65%` · `coverage 100%` · $362m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000835011&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 10.1%, min 6.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15487,11 +15487,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -11.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 27% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,364,735 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,316,500 (need ≥ 50,000) — JUDGMENT threshold
 
 ### HLIO — HELIOS TECHNOLOGIES, INC.  _(borderline)_
 
-`score 65%` · `coverage 100%` · $1,375m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001024795&type=10-K)
+`score 65%` · `coverage 100%` · $1,470m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001024795&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 9.2%, min 2.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15508,7 +15508,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 14% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 26.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.82x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.37 (P/E 36.7 ÷ EPS growth 27%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.47 (P/E 39.2 ÷ EPS growth 27%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 26.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.47x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 56,200,000 due within 3 years vs 236,253,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -15517,11 +15517,11 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 119% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -16.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 22,995,306 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,905,447 (need ≥ 50,000) — JUDGMENT threshold
 
 ### SBAC — SBA COMMUNICATIONS CORP  _(borderline)_
 
-`score 65%` · `coverage 100%` · $18,101m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001034054&type=10-K)
+`score 65%` · `coverage 100%` · $18,550m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001034054&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 8.8%, min 6.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15538,7 +15538,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 286% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 21% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 178.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.20 (P/E 36.1 ÷ EPS growth 179%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.21 (P/E 37.0 ÷ EPS growth 179%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 178.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = 6.1x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -15551,7 +15551,7 @@ it wanted to.
 
 ### KMT — KENNAMETAL INC  _(borderline)_
 
-`score 65%` · `coverage 96%` · $1,640m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000055242&type=10-K)
+`score 65%` · `coverage 96%` · $1,770m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000055242&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 10.9%, min 1.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15566,7 +15566,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 14% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 28.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 5.17x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.53 (P/E 15.0 ÷ EPS growth 28%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.57 (P/E 16.2 ÷ EPS growth 28%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 28.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.85x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 42,900,000 due within 3 years vs 649,181,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -15583,14 +15583,14 @@ it wanted to.
 
 ### VMD — VIEMED HEALTHCARE, INC.  _(borderline)_
 
-`score 65%` · `coverage 96%` · $323m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001729149&type=10-K)
+`score 65%` · `coverage 96%` · $347m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001729149&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 27.9%, min 5.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.3` return on incremental invested capital -11.2% (need ≥ 15%) — JUDGMENT
 - `2.17` diluted EPS CAGR 4.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.46x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 7.54 (P/E 31.5 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 8.09 (P/E 33.8 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 4.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `7.2` receivables growing +8.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 
@@ -15608,14 +15608,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 85% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,471,952 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,364,928 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### KWR — QUAKER CHEMICAL CORP  _(borderline)_
 
-`score 65%` · `coverage 96%` · $2,535m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000081362&type=10-K)
+`score 65%` · `coverage 96%` · $2,730m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000081362&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 4.2%, min 1.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15632,7 +15632,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 4% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 41.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 4.74x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.55 (P/E 22.5 ÷ EPS growth 41%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.59 (P/E 24.2 ÷ EPS growth 41%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 41.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 869,796,000 due within 3 years vs 909,540,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -15647,7 +15647,7 @@ it wanted to.
 
 ### THRM — Gentherm Inc  _(borderline)_
 
-`score 65%` · `coverage 96%` · $1,477m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000903129&type=10-K)
+`score 65%` · `coverage 96%` · $1,629m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000903129&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 12.6%, min 4.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15672,14 +15672,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 131% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -5.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 13% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 20,347,685 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,143,239 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### PBH — Prestige Consumer Healthcare Inc.  _(borderline)_
 
-`score 65%` · `coverage 96%` · $2,352m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001295947&type=10-K)
+`score 65%` · `coverage 96%` · $2,466m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001295947&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 7.6%, min -0.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15695,7 +15695,7 @@ it wanted to.
 - `2.11` gross margin = 55% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 20% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 9% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `3.2` PEG 1.30 (P/E 11.2 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.36 (P/E 11.8 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.4` 400,000,000 due within 3 years vs 816,012,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` interest coverage after a 30% revenue decline = 29.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -15711,7 +15711,7 @@ it wanted to.
 
 ### ICFI — ICF International, Inc.  _(borderline)_
 
-`score 65%` · `coverage 96%` · $1,392m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001362004&type=10-K)
+`score 65%` · `coverage 96%` · $1,487m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001362004&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 7.2%, min 5.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15728,7 +15728,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 14.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.53x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.14 (P/E 16.8 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.21 (P/E 18.0 ÷ EPS growth 15%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 14.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count -0.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -15768,14 +15768,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 187% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -49.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 36,287,750 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 34,725,279 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### DV — DoubleVerify Holdings, Inc.  _(borderline)_
 
-`score 65%` · `coverage 96%` · $2,118m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819928&type=10-K)
+`score 65%` · `coverage 96%` · $2,128m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819928&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 9.0%, min 5.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15794,20 +15794,20 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 43.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.79x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.69 (P/E 29.6 ÷ EPS growth 43%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.69 (P/E 29.8 ÷ EPS growth 43%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 43.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 305,936,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `7.1` FCF ÷ net income (5y) = 142% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -10.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 27,568,240 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 29,669,640 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### BON — Bon Natural Life Ltd  _(borderline)_
 
-`score 65%` · `coverage 96%` · $4m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001816815&type=10-K)
+`score 65%` · `coverage 96%` · $5m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001816815&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 14.6%, min 10.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15816,7 +15816,7 @@ it wanted to.
 - `2.11` gross margin = 30% (need ≥ 35%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 60% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +6.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,320 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,605 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (14)**
 - `2.5` revenue CAGR 17.5% — near Mayer's band (SOURCED: Mayer)
@@ -15824,7 +15824,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 1% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 499.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.12x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.00 (P/E 0.9 ÷ EPS growth 499%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.00 (P/E 1.0 ÷ EPS growth 499%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 499.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.09x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = 13.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -15871,7 +15871,7 @@ it wanted to.
 
 ### VITL — Vital Farms, Inc.  _(borderline)_
 
-`score 65%` · `coverage 92%` · $373m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001579733&type=10-K)
+`score 65%` · `coverage 92%` · $378m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001579733&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 70.6%, min 0.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -15887,7 +15887,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 30.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.32x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.48 (P/E 14.6 ÷ EPS growth 30%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.49 (P/E 14.8 ÷ EPS growth 30%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 30.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 145,545,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -15895,7 +15895,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -3.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,456,750 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,265,140 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -15903,7 +15903,7 @@ it wanted to.
 
 ### GPGI — GPGI, Inc.  _(borderline)_
 
-`score 65%` · `coverage 92%` · $3,760m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001823144&type=10-K)
+`score 65%` · `coverage 92%` · $4,473m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001823144&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 14.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -15935,7 +15935,7 @@ it wanted to.
 
 ### CTMX — CytomX Therapeutics, Inc.  _(borderline)_
 
-`score 65%` · `coverage 56%` · $443m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001501989&type=10-K)
+`score 65%` · `coverage 56%` · $486m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001501989&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 54.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -15950,7 +15950,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +3.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,327,535 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,264,894 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -15967,7 +15967,7 @@ it wanted to.
 
 ### NVEC — NVE CORP /NEW/  _(borderline)_
 
-`score 65%` · `coverage 88%` · $339m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000724910&type=10-K)
+`score 65%` · `coverage 88%` · $376m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000724910&type=10-K)
 
 **Failed (7)**
 - `2.5` revenue CAGR 3.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -15975,7 +15975,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 98% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 1.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = -0.19x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 18.17 (P/E 22.5 ÷ EPS growth 1%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 20.16 (P/E 25.0 ÷ EPS growth 1%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 1.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (12)**
@@ -15990,7 +15990,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 92% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -12.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,192,962 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,128,237 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -15999,7 +15999,7 @@ it wanted to.
 
 ### RDNT — RadNet, Inc.  _(borderline)_
 
-`score 65%` · `coverage 88%` · $5,491m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000790526&type=10-K)
+`score 65%` · `coverage 88%` · $5,749m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000790526&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 5.3%, min 3.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -16031,7 +16031,7 @@ it wanted to.
 
 ### STAA — STAAR SURGICAL CO  _(borderline)_
 
-`score 65%` · `coverage 84%` · $1,216m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000718937&type=10-K)
+`score 65%` · `coverage 84%` · $1,239m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000718937&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 13.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16046,14 +16046,14 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 51.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 4.47x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.10 (P/E 57.0 ÷ EPS growth 52%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.12 (P/E 58.0 ÷ EPS growth 52%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 51.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count +1.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 9.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 17,373,593 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 16,748,819 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -16063,7 +16063,7 @@ it wanted to.
 
 ### JRSH — Jerash Holdings (US), Inc.  _(borderline)_
 
-`score 65%` · `coverage 84%` · $89m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001696558&type=10-K)
+`score 65%` · `coverage 84%` · $94m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001696558&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 8.7%, min -1.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -16085,7 +16085,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 132% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -35.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 553,983 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 569,450 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -16095,7 +16095,7 @@ it wanted to.
 
 ### EYE — National Vision Holdings, Inc.  _(borderline)_
 
-`score 65%` · `coverage 84%` · $1,305m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001710155&type=10-K)
+`score 65%` · `coverage 84%` · $1,344m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001710155&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 6.2%, min 1.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -16117,7 +16117,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 259% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 35% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 35,641,134 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 35,285,200 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -16127,7 +16127,7 @@ it wanted to.
 
 ### CSBR — CHAMPIONS ONCOLOGY, INC.  _(borderline)_
 
-`score 65%` · `coverage 80%` · $60m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000771856&type=10-K)
+`score 65%` · `coverage 80%` · $63m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000771856&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -1444.3%, min -4665.4% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -16142,7 +16142,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 7% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 104.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 18.93x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.12 (P/E 12.8 ÷ EPS growth 104%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.13 (P/E 13.3 ÷ EPS growth 104%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 104.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -16159,13 +16159,13 @@ it wanted to.
 
 ### CASS — CASS INFORMATION SYSTEMS INC  _(borderline)_
 
-`score 65%` · `coverage 72%` · $669m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000708781&type=10-K)
+`score 65%` · `coverage 72%` · $688m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000708781&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 2.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.16` worst peak-to-trough revenue decline 33% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 8.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 2.79 (P/E 22.3 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.87 (P/E 22.9 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 8.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (10)**
@@ -16178,7 +16178,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 125% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,746,291 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,739,035 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -16191,7 +16191,7 @@ it wanted to.
 
 ### IVT — InvenTrust Properties Corp.  _(borderline)_
 
-`score 65%` · `coverage 72%` · $2,417m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001307748&type=10-K)
+`score 65%` · `coverage 72%` · $2,493m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001307748&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -0.0%, min -1.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -16210,7 +16210,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 679% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 19,175,570 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 18,736,832 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.11` gross margin: not derivable from filings
@@ -16223,7 +16223,7 @@ it wanted to.
 
 ### KEY — KEYCORP /NEW/  _(borderline)_
 
-`score 65%` · `coverage 72%` · $20,539m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000091576&type=10-K)
+`score 65%` · `coverage 72%` · $21,648m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000091576&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -7.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16255,7 +16255,7 @@ it wanted to.
 
 ### CFG — CITIZENS FINANCIAL GROUP INC/RI  _(borderline)_
 
-`score 65%` · `coverage 72%` · $24,611m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000759944&type=10-K)
+`score 65%` · `coverage 72%` · $26,216m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000759944&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 5.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16267,14 +16267,14 @@ it wanted to.
 **Passed (10)**
 - `2.10` FCF ÷ net income (3y) = 156% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 4% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 1.40 (P/E 15.3 ÷ EPS growth 11%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.49 (P/E 16.3 ÷ EPS growth 11%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.4` 4,512,000,000 due within 3 years vs 18,671,000,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count -0.2%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `6.15` stock-based comp ÷ revenue = 6.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 126% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 250,451,527 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 237,004,931 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -16287,14 +16287,14 @@ it wanted to.
 
 ### FORM — FORMFACTOR INC  _(borderline)_
 
-`score 65%` · `coverage 96%` · $5,725m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001039399&type=10-K)
+`score 65%` · `coverage 96%` · $5,832m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001039399&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 11.3%, min 6.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.5` revenue CAGR -1.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.10` FCF ÷ net income (3y) = 68% (need ≥ 80%) — SOURCED: Smith
 - `2.17` diluted EPS CAGR 2.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 35.14 (P/E 69.5 ÷ EPS growth 2%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 35.80 (P/E 70.8 ÷ EPS growth 2%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 2.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (15)**
@@ -16312,14 +16312,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 108% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -1.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 18% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 135,597,932 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 135,804,436 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
 
 ### SEAL-PA — Seapeak LLC  _(borderline)_
 
-`score 65%` · `coverage 76%` · $1,979m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001308106&type=10-K)
+`score 65%` · `coverage 76%` · $1,988m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001308106&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 7.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16339,7 +16339,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 125% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -21.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 91,461 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 96,952 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -16351,7 +16351,7 @@ it wanted to.
 
 ### CFFI — C & F FINANCIAL CORP  _(borderline)_
 
-`score 65%` · `coverage 68%` · $331m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000913341&type=10-K)
+`score 65%` · `coverage 68%` · $348m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000913341&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -2.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16383,7 +16383,7 @@ it wanted to.
 
 ### SKWD — Skyward Specialty Insurance Group, Inc.  _(borderline)_
 
-`score 65%` · `coverage 68%` · $2,862m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001519449&type=10-K)
+`score 65%` · `coverage 68%` · $2,855m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001519449&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 35.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16396,12 +16396,12 @@ it wanted to.
 - `2.13` goodwill + intangibles = 2% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 23.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.39 (P/E 33.3 ÷ EPS growth 24%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.39 (P/E 33.2 ÷ EPS growth 24%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 23.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `7.1` FCF ÷ net income (5y) = 454% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 21,590,589 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 21,430,399 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -16415,7 +16415,7 @@ it wanted to.
 
 ### AM — Antero Midstream Corp  _(borderline)_
 
-`score 65%` · `coverage 68%` · $9,319m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001623925&type=10-K)
+`score 65%` · `coverage 68%` · $9,787m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001623925&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 3.4%, min -5.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -16433,7 +16433,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 528% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 30% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 52,725,277 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 53,404,512 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -16447,12 +16447,12 @@ it wanted to.
 
 ### NBTB — NBT BANCORP INC  _(borderline)_
 
-`score 65%` · `coverage 68%` · $2,614m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000790359&type=10-K)
+`score 65%` · `coverage 68%` · $2,670m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000790359&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 0.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 3.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 5.81 (P/E 22.0 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 5.93 (P/E 22.5 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 3.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (10)**
@@ -16465,7 +16465,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 117% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,524,964 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,384,291 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -16479,7 +16479,7 @@ it wanted to.
 
 ### COLB — COLUMBIA BANKING SYSTEM, INC.  _(borderline)_
 
-`score 65%` · `coverage 68%` · $7,930m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000887343&type=10-K)
+`score 65%` · `coverage 68%` · $8,071m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000887343&type=10-K)
 
 **Failed (4)**
 - `2.17` diluted EPS CAGR -6.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
@@ -16497,7 +16497,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 190% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 82,804,235 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 81,736,521 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -16529,7 +16529,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,315,720 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,443,305 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -16567,7 +16567,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 13,937,029 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,408,056 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -16575,7 +16575,7 @@ it wanted to.
 
 ### PRHI — Presurance Holdings, Inc.  _(borderline)_
 
-`score 65%` · `coverage 64%` · $15m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001502292&type=10-K)
+`score 65%` · `coverage 64%` · $17m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001502292&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -13.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16587,7 +16587,7 @@ it wanted to.
 **Passed (8)**
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 218.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.00 (P/E 0.6 ÷ EPS growth 218%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.00 (P/E 0.7 ÷ EPS growth 218%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 218.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 36,873,000 — JUDGMENT: net cash passes the leverage test outright
 - `6.15` stock-based comp ÷ revenue = 0.1% (need ≤ 10.0%) — JUDGMENT threshold
@@ -16607,7 +16607,7 @@ it wanted to.
 
 ### TDC — TERADATA CORP /DE/  _(borderline)_
 
-`score 64%` · `coverage 88%` · $3,240m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000816761&type=10-K)
+`score 64%` · `coverage 88%` · $3,440m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000816761&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 24.5%, min 1.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -16630,7 +16630,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 431% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -11.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 26% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 61,891,674 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 60,206,540 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -16639,7 +16639,7 @@ it wanted to.
 
 ### NOAH — NOAH HOLDINGS LTD  _(borderline)_
 
-`score 64%` · `coverage 88%` · $2,048m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001499543&type=10-K)
+`score 64%` · `coverage 88%` · $1,790m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001499543&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR -6.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16662,7 +16662,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +0.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 931,602 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 951,160 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -16671,13 +16671,13 @@ it wanted to.
 
 ### NGVC — Natural Grocers by Vitamin Cottage, Inc.  _(borderline)_
 
-`score 64%` · `coverage 88%` · $619m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001547459&type=10-K)
+`score 64%` · `coverage 88%` · $632m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001547459&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 14.6%, min 11.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.5` revenue CAGR 3.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 4.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 5.64 (P/E 26.7 ÷ EPS growth 5%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 5.76 (P/E 27.2 ÷ EPS growth 5%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 4.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `7.2` receivables growing +10.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 
@@ -16703,7 +16703,7 @@ it wanted to.
 
 ### TRTN-PA — Triton International Ltd  _(borderline)_
 
-`score 64%` · `coverage 84%` · $2,362m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001660734&type=10-K)
+`score 64%` · `coverage 84%` · $2,387m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001660734&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 6.8%, min 4.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -16725,7 +16725,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 112% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 80,737 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 88,199 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -16735,7 +16735,7 @@ it wanted to.
 
 ### ALEC — Alector, Inc.  _(borderline)_
 
-`score 64%` · `coverage 60%` · $348m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653087&type=10-K)
+`score 64%` · `coverage 60%` · $412m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653087&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 68.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16751,7 +16751,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,455,089 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,707,851 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -16767,7 +16767,7 @@ it wanted to.
 
 ### DRH — DiamondRock Hospitality Co  _(borderline)_
 
-`score 64%` · `coverage 60%` · $2,908m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001298946&type=10-K)
+`score 64%` · `coverage 60%` · $2,957m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001298946&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 53.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16799,7 +16799,7 @@ it wanted to.
 
 ### ASYS — AMTECH SYSTEMS INC  _(borderline)_
 
-`score 64%` · `coverage 80%` · $188m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000720500&type=10-K)
+`score 64%` · `coverage 80%` · $203m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000720500&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 4.4%, min -7.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -16820,7 +16820,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 1.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 21% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,042,416 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,961,425 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -16884,7 +16884,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 118% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 30,653,328 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 31,540,514 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -16895,7 +16895,7 @@ it wanted to.
 
 ### ESE — ESCO TECHNOLOGIES INC  _(borderline)_
 
-`score 64%` · `coverage 80%` · $5,453m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866706&type=10-K)
+`score 64%` · `coverage 80%` · $5,564m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866706&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 5.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -16916,7 +16916,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 93% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +3.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 58,611,931 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 59,785,907 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -16927,7 +16927,7 @@ it wanted to.
 
 ### LQDT — LIQUIDITY SERVICES INC  _(borderline)_
 
-`score 64%` · `coverage 80%` · $1,000m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001235468&type=10-K)
+`score 64%` · `coverage 80%` · $1,106m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001235468&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 65.8%, min -3.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -16948,7 +16948,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 151% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -13.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 27% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,570,150 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,764,415 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -16991,7 +16991,7 @@ it wanted to.
 
 ### HPP — Hudson Pacific Properties, Inc.  _(borderline)_
 
-`score 64%` · `coverage 56%` · $404m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001482512&type=10-K)
+`score 64%` · `coverage 56%` · $474m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001482512&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 5.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -17006,7 +17006,7 @@ it wanted to.
 - `5.11` diluted share count -33.6%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `6.15` stock-based comp ÷ revenue = 2.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,603,070 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,392,700 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -17028,7 +17028,7 @@ it wanted to.
 **Failed (3)**
 - `2.10` FCF ÷ net income (3y) = 31% (need ≥ 80%) — SOURCED: Smith
 - `7.1` FCF ÷ net income (5y) = 31% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 12,214 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,804 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (8)**
 - `2.5` revenue CAGR 22.3% — in Mayer's band (SOURCED: Mayer)
@@ -17055,7 +17055,7 @@ it wanted to.
 
 ### WWW — WOLVERINE WORLD WIDE INC /DE/  _(borderline)_
 
-`score 64%` · `coverage 76%` · $2,032m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000110471&type=10-K)
+`score 64%` · `coverage 76%` · $2,133m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000110471&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 7.8%, min -8.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17075,7 +17075,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 333% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -7.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 27% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 16,243,633 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 16,305,816 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -17087,7 +17087,7 @@ it wanted to.
 
 ### SILC — SILICOM LTD.  _(borderline)_
 
-`score 64%` · `coverage 76%` · $128m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000916793&type=10-K)
+`score 64%` · `coverage 76%` · $149m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000916793&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 2.4%, min -25.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17107,7 +17107,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 281% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -32.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,907,032 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,859,496 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.17` EPS CAGR not derivable
@@ -17117,9 +17117,41 @@ it wanted to.
 - `5.1` net debt ÷ EBITDA: not derivable from filings
 - `5.4` maturity schedule not tagged in XBRL
 
+### VREX — Varex Imaging Corp  _(borderline)_
+
+`score 64%` · `coverage 76%` · $752m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001681622&type=10-K)
+
+**Failed (5)**
+- `2.1` ROIC avg 4.2%, min -3.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
+- `2.5` revenue CAGR -0.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
+- `2.11` gross margin = 32% (need ≥ 35%) — JUDGMENT threshold
+- `5.1` net debt ÷ EBITDA = 5.88x (need ≤ 1.50x) — JUDGMENT threshold
+- `5.5` interest coverage after a 30% revenue decline = -1.5x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
+
+**Passed (11)**
+- `2.10` FCF ÷ net income (3y) = 359% (need ≥ 80%) — SOURCED: Smith
+- `2.13` goodwill + intangibles = 19% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
+- `2.16` worst peak-to-trough revenue decline 9% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
+- `5.4` 68,200,000 due within 3 years vs 240,000,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
+- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
+- `5.11` diluted share count +1.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
+- `5.12` no preferred stock outstanding — JUDGMENT
+- `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
+- `7.2` receivables growing -3.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
+- `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,084,284 (need ≥ 50,000) — JUDGMENT threshold
+
+**Unanswered (6)**
+- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
+- `2.17` EPS CAGR not derivable
+- `2.18` operating income growth ÷ revenue growth: not derivable from filings
+- `3.2` PEG needs price, positive earnings and positive EPS growth
+- `3.7` EPS growth not derivable
+- `7.1` FCF ÷ net income (5y): not derivable from filings
+
 ### ANIK — Anika Therapeutics, Inc.  _(borderline)_
 
-`score 64%` · `coverage 76%` · $177m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000898437&type=10-K)
+`score 64%` · `coverage 76%` · $191m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000898437&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 0.8%, min -14.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17139,7 +17171,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -5.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,849,773 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,859,420 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -17171,7 +17203,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 554% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +1.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 163,624 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 148,590 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -17205,7 +17237,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 137% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 33,067,748 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 32,783,624 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.11` gross margin: not derivable from filings
@@ -17223,7 +17255,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = -42% (need ≥ 80%) — SOURCED: Smith
 - `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = -42% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 30,592 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 30,515 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (12)**
 - `2.1` ROIC avg 41.8%, min 15.8% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17247,14 +17279,14 @@ it wanted to.
 
 ### PRDO — PERDOCEO EDUCATION Corp  _(borderline)_
 
-`score 64%` · `coverage 84%` · $1,703m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001046568&type=10-K)
+`score 64%` · `coverage 84%` · $1,746m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001046568&type=10-K)
 
 **Failed (6)**
 - `2.3` return on incremental invested capital 13.8% (need ≥ 15%) — JUDGMENT
 - `2.5` revenue CAGR 1.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.16` worst peak-to-trough revenue decline 36% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 7.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.50 (P/E 11.5 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.54 (P/E 11.8 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 7.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 
 **Passed (12)**
@@ -17269,7 +17301,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 129% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 26% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 19,953,137 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 19,682,173 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.11` gross margin: not derivable from filings
@@ -17277,9 +17309,41 @@ it wanted to.
 - `5.5` interest coverage after a 30% revenue decline: not derivable from filings
 - `7.2` receivables or revenue history incomplete
 
+### LEDS — SemiLEDs Corp  _(borderline)_
+
+`score 64%` · `coverage 72%` · $16m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001333822&type=10-K)
+
+**Failed (6)**
+- `2.1` ROIC avg -55.3%, min -84.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
+- `2.5` revenue CAGR 82.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
+- `2.11` gross margin = 6% (need ≥ 35%) — JUDGMENT threshold
+- `2.16` worst peak-to-trough revenue decline 53% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
+- `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
+- `8.8` median daily dollar volume 30,240 (need ≥ 50,000) — JUDGMENT threshold
+
+**Passed (9)**
+- `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
+- `5.1` net cash position of 885,000 — JUDGMENT: net cash passes the leverage test outright
+- `5.4` 2,000,000 due within 3 years vs 7,522,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
+- `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
+- `5.11` diluted share count -0.0%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
+- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
+- `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
+- `7.2` receivables growing -23.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
+- `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
+
+**Unanswered (7)**
+- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
+- `2.10` FCF ÷ net income (3y): not derivable from filings
+- `2.17` EPS CAGR not derivable
+- `2.18` operating income growth ÷ revenue growth: not derivable from filings
+- `3.2` PEG needs price, positive earnings and positive EPS growth
+- `3.7` EPS growth not derivable
+- `7.1` FCF ÷ net income (5y): not derivable from filings
+
 ### AIFU — AIFU Inc.  _(borderline)_
 
-`score 64%` · `coverage 72%` · $8,110m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001413855&type=10-K)
+`score 64%` · `coverage 72%` · $10,208m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001413855&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 11.2%, min -18.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17298,7 +17362,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 3.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 28% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 177,344 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 176,250 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -17311,7 +17375,7 @@ it wanted to.
 
 ### NPKI — NPK International Inc.  _(borderline)_
 
-`score 64%` · `coverage 72%` · $683m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000071829&type=10-K)
+`score 64%` · `coverage 72%` · $718m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000071829&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -1.2%, min -10.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17330,7 +17394,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -11.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 15% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,411,075 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,218,886 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -17343,7 +17407,7 @@ it wanted to.
 
 ### PBYI — PUMA BIOTECHNOLOGY, INC.  _(borderline)_
 
-`score 64%` · `coverage 72%` · $364m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001401667&type=10-K)
+`score 64%` · `coverage 72%` · $412m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001401667&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 332.7%, min -78.6% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17362,7 +17426,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -2.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,311,690 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,224,749 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -17375,7 +17439,7 @@ it wanted to.
 
 ### GWRE — Guidewire Software, Inc.  _(borderline)_
 
-`score 64%` · `coverage 72%` · $10,956m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001528396&type=10-K)
+`score 64%` · `coverage 72%` · $12,357m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001528396&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -26.7%, min -83.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17394,7 +17458,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -10.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 15% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 180,649,919 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 179,999,495 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -17407,7 +17471,7 @@ it wanted to.
 
 ### DKL — Delek Logistics Partners, LP  _(borderline)_
 
-`score 64%` · `coverage 72%` · $2,953m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001552797&type=10-K)
+`score 64%` · `coverage 72%` · $2,913m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001552797&type=10-K)
 
 **Failed (6)**
 - `2.11` gross margin = 28% (need ≥ 35%) — JUDGMENT threshold
@@ -17426,7 +17490,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 104% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 14% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,322,293 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,576,602 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -17439,7 +17503,7 @@ it wanted to.
 
 ### PD — PagerDuty, Inc.  _(borderline)_
 
-`score 64%` · `coverage 72%` · $1,151m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001568100&type=10-K)
+`score 64%` · `coverage 72%` · $1,197m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001568100&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -76.6%, min -129.7% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17458,7 +17522,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -13.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 20,223,274 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 20,304,065 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -17471,7 +17535,7 @@ it wanted to.
 
 ### EOLS — Evolus, Inc.  _(borderline)_
 
-`score 64%` · `coverage 72%` · $432m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001570562&type=10-K)
+`score 64%` · `coverage 72%` · $475m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001570562&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -99.0%, min -251.3% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17503,7 +17567,7 @@ it wanted to.
 
 ### GRND — Grindr Inc.  _(borderline)_
 
-`score 64%` · `coverage 72%` · $2,373m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001820144&type=10-K)
+`score 64%` · `coverage 72%` · $2,626m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001820144&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 9.2%, min 1.7% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17522,7 +17586,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 6.1% (need ≤ 10.0%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 24,565,173 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 23,484,945 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -17535,11 +17599,11 @@ it wanted to.
 
 ### BUSE — FIRST BUSEY CORP /NV/  _(borderline)_
 
-`score 64%` · `coverage 64%` · $2,194m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000314489&type=10-K)
+`score 64%` · `coverage 64%` · $2,254m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000314489&type=10-K)
 
 **Failed (4)**
 - `2.17` diluted EPS CAGR 6.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 2.99 (P/E 17.9 ÷ EPS growth 6%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.07 (P/E 18.4 ÷ EPS growth 6%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 6.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.11` diluted share count +2.7%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 
@@ -17552,7 +17616,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 124% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 21,701,016 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 21,408,690 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -17567,11 +17631,11 @@ it wanted to.
 
 ### GABC — GERMAN AMERICAN BANCORP, INC.  _(borderline)_
 
-`score 64%` · `coverage 64%` · $1,798m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000714395&type=10-K)
+`score 64%` · `coverage 64%` · $1,817m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000714395&type=10-K)
 
 **Failed (4)**
 - `2.17` diluted EPS CAGR 7.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 2.82 (P/E 20.9 ÷ EPS growth 7%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.85 (P/E 21.2 ÷ EPS growth 7%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 7.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.11` diluted share count +4.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 
@@ -17584,7 +17648,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 118% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,569,398 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,409,369 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -17631,7 +17695,7 @@ it wanted to.
 
 ### EXOD — Exodus Movement, Inc.  _(borderline)_
 
-`score 64%` · `coverage 52%` · $28m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001821534&type=10-K)
+`score 64%` · `coverage 52%` · $33m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001821534&type=10-K)
 
 **Failed (4)**
 - `2.10` FCF ÷ net income (3y) = -9% (need ≥ 80%) — SOURCED: Smith
@@ -17645,7 +17709,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 5.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 338,125 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 322,848 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -17663,7 +17727,7 @@ it wanted to.
 
 ### MTRN — MATERION Corp  _(borderline)_
 
-`score 63%` · `coverage 100%` · $3,806m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001104657&type=10-K)
+`score 63%` · `coverage 100%` · $4,052m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001104657&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 7.3%, min 0.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17679,7 +17743,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 14% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 82.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 12.63x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.48 (P/E 39.8 ÷ EPS growth 83%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.51 (P/E 42.3 ÷ EPS growth 83%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 82.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 42,585,000 due within 3 years vs 217,131,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -17693,7 +17757,7 @@ it wanted to.
 
 ### USNA — USANA HEALTH SCIENCES INC  _(borderline)_
 
-`score 63%` · `coverage 80%` · $239m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896264&type=10-K)
+`score 63%` · `coverage 80%` · $240m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896264&type=10-K)
 
 **Failed (5)**
 - `2.3` return on incremental invested capital -180.5% (need ≥ 15%) — JUDGMENT
@@ -17743,7 +17807,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 2.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 181,170 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 199,500 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -17757,7 +17821,7 @@ it wanted to.
 
 ### XOS — Xos, Inc.  _(borderline)_
 
-`score 63%` · `coverage 68%` · $24m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819493&type=10-K)
+`score 63%` · `coverage 68%` · $21m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819493&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -71.7%, min -102.1% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17789,7 +17853,7 @@ it wanted to.
 
 ### MLAB — MESA LABORATORIES INC /CO/  _(borderline)_
 
-`score 63%` · `coverage 68%` · $719m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000724004&type=10-K)
+`score 63%` · `coverage 68%` · $770m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000724004&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -12.7%, min -57.9% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17807,7 +17871,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 5.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -16.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,083,458 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,196,592 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -17821,7 +17885,7 @@ it wanted to.
 
 ### INSG — INSEEGO CORP.  _(borderline)_
 
-`score 63%` · `coverage 68%` · $55m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001022652&type=10-K)
+`score 63%` · `coverage 68%` · $65m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001022652&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -15.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -17839,7 +17903,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +3.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 22% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,160,120 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,109,080 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -17853,7 +17917,7 @@ it wanted to.
 
 ### CPIX — CUMBERLAND PHARMACEUTICALS INC  _(borderline)_
 
-`score 63%` · `coverage 68%` · $88m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001087294&type=10-K)
+`score 63%` · `coverage 68%` · $125m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001087294&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -45.0%, min -66.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17903,7 +17967,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -16.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,851,156 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,850,085 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -17917,7 +17981,7 @@ it wanted to.
 
 ### RBBN — Ribbon Communications Inc.  _(borderline)_
 
-`score 63%` · `coverage 68%` · $220m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001708055&type=10-K)
+`score 63%` · `coverage 68%` · $211m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001708055&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -7.3%, min -17.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17967,7 +18031,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -15.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 754,600 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 801,131 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -17981,7 +18045,7 @@ it wanted to.
 
 ### EPC — EDGEWELL PERSONAL CARE Co  _(borderline)_
 
-`score 63%` · `coverage 96%` · $1,312m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001096752&type=10-K)
+`score 63%` · `coverage 96%` · $1,321m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001096752&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 6.4%, min 4.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -17997,7 +18061,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 124% (need ≥ 80%) — SOURCED: Smith
 - `2.11` gross margin = 43% (need ≥ 35%) — JUDGMENT threshold
 - `2.17` diluted EPS CAGR 16.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.80 (P/E 13.3 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.80 (P/E 13.4 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 16.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count -1.7%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -18006,20 +18070,20 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 6281% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -3.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 37% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,988,780 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,919,940 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### ACIW — ACI WORLDWIDE, INC.  _(borderline)_
 
-`score 63%` · `coverage 96%` · $5,051m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000935036&type=10-K)
+`score 63%` · `coverage 96%` · $5,234m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000935036&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 6.7%, min 5.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.5` revenue CAGR 3.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.13` goodwill + intangibles = 46% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 1.89 (P/E 41.6 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.96 (P/E 43.1 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net debt ÷ EBITDA = 2.22x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = 0.0x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `7.2` receivables growing +5.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
@@ -18038,14 +18102,14 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 1.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 169% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 43,942,571 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 42,177,659 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
 
 ### EAF — GRAFTECH INTERNATIONAL LTD  _(borderline)_
 
-`score 63%` · `coverage 76%` · $193m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000931148&type=10-K)
+`score 63%` · `coverage 76%` · $226m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000931148&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 147.4%, min -15.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18065,7 +18129,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 114% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,185,060 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,286,240 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.17` EPS CAGR not derivable
@@ -18077,7 +18141,7 @@ it wanted to.
 
 ### QGEN — QIAGEN N.V.  _(borderline)_
 
-`score 63%` · `coverage 92%` · $10,694m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001015820&type=10-K)
+`score 63%` · `coverage 92%` · $10,696m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001015820&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 9.2%, min -0.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18101,7 +18165,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 118% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 112,976,122 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 115,495,496 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -18109,13 +18173,13 @@ it wanted to.
 
 ### DT — Dynatrace, Inc.  _(borderline)_
 
-`score 63%` · `coverage 92%` · $12,468m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001773383&type=10-K)
+`score 63%` · `coverage 92%` · $13,615m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001773383&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 14.9%, min 10.7% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 33% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.18` operating income growth ÷ revenue growth = 0.44x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 3.22 (P/E 80.6 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.52 (P/E 88.1 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` interest coverage after a 30% revenue decline = -157.7x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.11` diluted share count +3.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `6.15` stock-based comp ÷ revenue = 14.6% (need ≤ 10.0%) — JUDGMENT threshold
@@ -18141,7 +18205,7 @@ it wanted to.
 
 ### KNOP — KNOT Offshore Partners LP  _(borderline)_
 
-`score 63%` · `coverage 64%` · $249m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001564180&type=10-K)
+`score 63%` · `coverage 64%` · $307m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001564180&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 1.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -18158,7 +18222,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 363% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -7.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 458,341 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 484,032 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -18190,7 +18254,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +2.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 440,230 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 420,376 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -18205,7 +18269,7 @@ it wanted to.
 
 ### TGEN — TECOGEN INC.  _(borderline)_
 
-`score 63%` · `coverage 64%` · $46m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001537435&type=10-K)
+`score 63%` · `coverage 64%` · $58m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001537435&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -29.5%, min -74.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18222,7 +18286,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -8.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 463,905 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 424,424 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -18254,7 +18318,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing +0.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 47,558,004 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 45,564,958 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -18269,7 +18333,7 @@ it wanted to.
 
 ### TENB — Tenable Holdings, Inc.  _(borderline)_
 
-`score 63%` · `coverage 64%` · $4,388m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001660280&type=10-K)
+`score 63%` · `coverage 64%` · $4,934m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001660280&type=10-K)
 
 **Failed (4)**
 - `2.13` goodwill + intangibles = 36% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -18286,7 +18350,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing +1.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 36% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 125,035,410 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 125,001,270 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -18301,7 +18365,7 @@ it wanted to.
 
 ### LVLU — Lulu's Fashion Lounge Holdings, Inc.  _(borderline)_
 
-`score 63%` · `coverage 64%` · $13m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001780201&type=10-K)
+`score 63%` · `coverage 64%` · $14m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001780201&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 12.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -18318,7 +18382,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -40.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 247,689 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 219,646 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -18333,7 +18397,7 @@ it wanted to.
 
 ### SNFCA — SECURITY NATIONAL FINANCIAL CORP  _(borderline)_
 
-`score 63%` · `coverage 72%` · $159m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000318673&type=10-K)
+`score 63%` · `coverage 72%` · $161m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000318673&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -10.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -18365,7 +18429,7 @@ it wanted to.
 
 ### EGY — VAALCO ENERGY INC /DE/  _(borderline)_
 
-`score 63%` · `coverage 72%` · $500m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000894627&type=10-K)
+`score 63%` · `coverage 72%` · $499m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000894627&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 115.1%, min -35.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18384,7 +18448,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 307% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -27.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,062,598 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,138,586 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.11` gross margin: not derivable from filings
@@ -18416,7 +18480,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 234% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -8.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 163,806,737 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 163,576,383 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.11` gross margin: not derivable from filings
@@ -18429,7 +18493,7 @@ it wanted to.
 
 ### LITE — Lumentum Holdings Inc.  _(borderline)_
 
-`score 63%` · `coverage 72%` · $41,771m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001633978&type=10-K)
+`score 63%` · `coverage 72%` · $46,677m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001633978&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -1.9%, min -11.2% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18484,7 +18548,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 91% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -1.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 10% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 35,973,825 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 35,952,224 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
@@ -18493,7 +18557,7 @@ it wanted to.
 
 ### AUDC — AUDIOCODES LTD  _(borderline)_
 
-`score 63%` · `coverage 88%` · $231m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001086434&type=10-K)
+`score 63%` · `coverage 88%` · $245m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001086434&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 52.8%, min -14.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18525,7 +18589,7 @@ it wanted to.
 
 ### CGNX — COGNEX CORP  _(borderline)_
 
-`score 63%` · `coverage 88%` · $7,469m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000851205&type=10-K)
+`score 63%` · `coverage 88%` · $8,151m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000851205&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 15.7%, min 8.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18548,7 +18612,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 109% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +2.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 24% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 102,536,097 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 102,092,486 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
@@ -18557,13 +18621,13 @@ it wanted to.
 
 ### AVAV — AeroVironment Inc  _(borderline)_
 
-`score 63%` · `coverage 88%` · $4,411m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001368622&type=10-K)
+`score 63%` · `coverage 88%` · $4,868m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001368622&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 1.3%, min -29.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 88% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.18` operating income growth ÷ revenue growth = 0.84x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 2.34 (P/E 73.9 ÷ EPS growth 32%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.58 (P/E 81.6 ÷ EPS growth 32%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` interest coverage after a 30% revenue decline = -0.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
 - `5.11` diluted share count +2.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -18580,7 +18644,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 2.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -2.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 180,471,562 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 179,503,263 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -18589,7 +18653,7 @@ it wanted to.
 
 ### CLW — Clearwater Paper Corp  _(borderline)_
 
-`score 62%` · `coverage 92%` · $255m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001441236&type=10-K)
+`score 62%` · `coverage 92%` · $286m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001441236&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 6.5%, min 0.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18604,7 +18668,7 @@ it wanted to.
 **Passed (12)**
 - `2.10` FCF ÷ net income (3y) = 232% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 2% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 0.22 (P/E 2.4 ÷ EPS growth 11%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.24 (P/E 2.7 ÷ EPS growth 11%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net debt ÷ EBITDA = 1.15x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 4,600,000 due within 3 years vs 430,850,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
@@ -18621,7 +18685,7 @@ it wanted to.
 
 ### AESI — Atlas Energy Solutions Inc.  _(borderline)_
 
-`score 62%` · `coverage 92%` · $624m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001984060&type=10-K)
+`score 62%` · `coverage 92%` · $613m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001984060&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 14.4%, min 6.0% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18637,7 +18701,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 397.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.55x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.01 (P/E 5.9 ÷ EPS growth 398%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.01 (P/E 5.8 ÷ EPS growth 398%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 397.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count +0.0%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -18645,7 +18709,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -38.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 37,504,379 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 36,446,739 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.11` gross margin: not derivable from filings
@@ -18653,7 +18717,7 @@ it wanted to.
 
 ### NVGS — Navigator Holdings Ltd.  _(borderline)_
 
-`score 62%` · `coverage 84%` · $1,272m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001581804&type=10-K)
+`score 62%` · `coverage 84%` · $1,294m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001581804&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 2.7%, min -0.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18675,7 +18739,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 297% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -18.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,356,721 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,391,428 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -18685,7 +18749,7 @@ it wanted to.
 
 ### SGU — STAR GROUP, L.P.  _(borderline)_
 
-`score 62%` · `coverage 84%` · $437m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001002590&type=10-K)
+`score 62%` · `coverage 84%` · $432m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001002590&type=10-K)
 
 **Failed (7)**
 - `2.5` revenue CAGR 10.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -18707,7 +18771,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 189% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -11.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 38% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 246,035 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 227,976 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -18717,7 +18781,7 @@ it wanted to.
 
 ### CTRN — Citi Trends Inc  _(borderline)_
 
-`score 62%` · `coverage 68%` · $336m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318484&type=10-K)
+`score 62%` · `coverage 68%` · $372m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318484&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg 48.8%, min -23.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18735,7 +18799,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 77% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,172,050 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,032,049 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -18749,7 +18813,7 @@ it wanted to.
 
 ### OSW — ONESPAWORLD HOLDINGS Ltd  _(borderline)_
 
-`score 62%` · `coverage 68%` · $3,018m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001758488&type=10-K)
+`score 62%` · `coverage 68%` · $3,138m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001758488&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -16.5%, min -42.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18767,7 +18831,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -53.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 20,025,402 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 20,297,694 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -18781,7 +18845,7 @@ it wanted to.
 
 ### MLGO — MicroAlgo Inc.  _(borderline)_
 
-`score 62%` · `coverage 60%` · $82m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001800392&type=10-K)
+`score 62%` · `coverage 60%` · $85m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001800392&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -9.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -18797,7 +18861,7 @@ it wanted to.
 - `5.11` diluted share count -92.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 8% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 110,271 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 107,424 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -18813,7 +18877,7 @@ it wanted to.
 
 ### MNDY — monday.com Ltd.  _(borderline)_
 
-`score 62%` · `coverage 60%` · $3,692m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001845338&type=10-K)
+`score 62%` · `coverage 60%` · $3,925m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001845338&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 65.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -18829,7 +18893,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -20.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 99,006,642 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 95,550,947 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -18845,7 +18909,7 @@ it wanted to.
 
 ### AVPT — AvePoint, Inc.  _(borderline)_
 
-`score 62%` · `coverage 60%` · $3,464m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001777921&type=10-K)
+`score 62%` · `coverage 60%` · $3,725m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001777921&type=10-K)
 
 **Failed (3)**
 - `2.5` revenue CAGR 12.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -18861,7 +18925,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing +4.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 27,986,101 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 28,261,012 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -18909,7 +18973,7 @@ it wanted to.
 
 ### PNTG — Pennant Group, Inc.  _(borderline)_
 
-`score 62%` · `coverage 88%` · $1,217m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001766400&type=10-K)
+`score 62%` · `coverage 88%` · $1,235m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001766400&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 8.2%, min 2.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18932,7 +18996,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 100% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +3.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 13% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,765,818 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,635,612 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.11` gross margin: not derivable from filings
@@ -18941,7 +19005,7 @@ it wanted to.
 
 ### IRDM — Iridium Communications Inc.  _(borderline)_
 
-`score 62%` · `coverage 80%` · $4,467m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001418819&type=10-K)
+`score 62%` · `coverage 80%` · $4,684m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001418819&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 1.5%, min 0.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18962,7 +19026,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 7.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 42,831,767 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 40,312,745 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -18973,7 +19037,7 @@ it wanted to.
 
 ### ECVT — Ecovyst Inc.  _(borderline)_
 
-`score 62%` · `coverage 80%` · $978m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001708035&type=10-K)
+`score 62%` · `coverage 80%` · $1,093m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001708035&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 3.6%, min 1.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -18994,7 +19058,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -18.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 21% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,861,300 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,835,557 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -19026,7 +19090,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 80% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,037,189 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 18,334,381 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -19058,7 +19122,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -43.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 185,728,463 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 182,855,395 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -19069,7 +19133,7 @@ it wanted to.
 
 ### AGO — ASSURED GUARANTY LTD  _(borderline)_
 
-`score 62%` · `coverage 72%` · $3,255m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001273813&type=10-K)
+`score 62%` · `coverage 72%` · $3,272m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001273813&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR -15.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -19101,7 +19165,7 @@ it wanted to.
 
 ### CTEV — Claritev Corp  _(borderline)_
 
-`score 62%` · `coverage 64%` · $312m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001793229&type=10-K)
+`score 62%` · `coverage 64%` · $395m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001793229&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 2.5%, min -1.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -19118,7 +19182,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -4.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,513,332 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,464,566 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -19133,7 +19197,7 @@ it wanted to.
 
 ### PLOW — DOUGLAS DYNAMICS, INC  _(borderline)_
 
-`score 62%` · `coverage 84%` · $816m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001287213&type=10-K)
+`score 62%` · `coverage 84%` · $877m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001287213&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 9.7%, min -13.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -19155,7 +19219,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 1819% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +1.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 25% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,754,448 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,643,415 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -19165,7 +19229,7 @@ it wanted to.
 
 ### CVGI — Commercial Vehicle Group, Inc.  _(borderline)_
 
-`score 62%` · `coverage 84%` · $124m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001290900&type=10-K)
+`score 62%` · `coverage 84%` · $129m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001290900&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 9.5%, min -6.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -19187,7 +19251,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 202% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -17.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 923,516 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 875,237 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -19197,7 +19261,7 @@ it wanted to.
 
 ### CURV — Torrid Holdings Inc.  _(borderline)_
 
-`score 62%` · `coverage 84%` · $213m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001792781&type=10-K)
+`score 62%` · `coverage 84%` · $226m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001792781&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 5.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -19219,7 +19283,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 370% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 427,808 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 408,090 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -19251,7 +19315,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 123% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -12.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,079,063 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,220,790 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -19261,7 +19325,7 @@ it wanted to.
 
 ### FFTT — Masonglory Ltd  _(borderline)_
 
-`score 62%` · `coverage 56%` · $47m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002020228&type=10-K)
+`score 62%` · `coverage 56%` · $54m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002020228&type=10-K)
 
 **Failed (4)**
 - `2.10` FCF ÷ net income (3y) = -313% (need ≥ 80%) — SOURCED: Smith
@@ -19276,7 +19340,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -233.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 133,813 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 129,117 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -19293,7 +19357,7 @@ it wanted to.
 
 ### ITIC — INVESTORS TITLE CO  _(borderline)_
 
-`score 62%` · `coverage 68%` · $475m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000720858&type=10-K)
+`score 62%` · `coverage 68%` · $521m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000720858&type=10-K)
 
 **Failed (5)**
 - `2.10` FCF ÷ net income (3y) = 40% (need ≥ 80%) — SOURCED: Smith
@@ -19311,7 +19375,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 13,728,230 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,797,504 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -19325,7 +19389,7 @@ it wanted to.
 
 ### ECPG — ENCORE CAPITAL GROUP INC  _(borderline)_
 
-`score 62%` · `coverage 68%` · $2,100m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001084961&type=10-K)
+`score 62%` · `coverage 68%` · $2,164m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001084961&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 32.2%, min 1.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -19375,7 +19439,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 235% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 63,462,595 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 63,342,400 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -19389,7 +19453,7 @@ it wanted to.
 
 ### IBKR — Interactive Brokers Group, Inc.  _(borderline)_
 
-`score 62%` · `coverage 68%` · $3,006m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001381197&type=10-K)
+`score 62%` · `coverage 68%` · $3,304m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001381197&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 6.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -19421,12 +19485,12 @@ it wanted to.
 
 ### PSTL — Postal Realty Trust, Inc.  _(borderline)_
 
-`score 62%` · `coverage 88%` · $755m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001759774&type=10-K)
+`score 62%` · `coverage 88%` · $789m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001759774&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 2.3%, min 0.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.3` return on incremental invested capital 5.8% (need ≥ 15%) — JUDGMENT
-- `3.2` PEG 4.60 (P/E 114.4 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 4.81 (P/E 119.6 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net debt ÷ EBITDA = 6.80x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 177,219,000 due within 3 years vs 102,308,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.11` diluted share count +33.9%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -19444,55 +19508,23 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 8.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 712% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,596,094 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,751,200 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.11` gross margin: not derivable from filings
 - `5.5` interest coverage after a 30% revenue decline: not derivable from filings
 - `7.2` receivables or revenue history incomplete
 
-### MNRO — MONRO, INC.  _(borderline)_
-
-`score 62%` · `coverage 88%` · $298m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000876427&type=10-K)
-
-**Failed (8)**
-- `2.1` ROIC avg 7.6%, min 6.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
-- `2.5` revenue CAGR 4.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `2.13` goodwill + intangibles = 45% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `2.17` diluted EPS CAGR 5.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `2.18` operating income growth ÷ revenue growth = -0.09x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.54 (P/E 7.9 ÷ EPS growth 5%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
-- `3.7` EPS growth alone delivers 5.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
-- `7.8` goodwill + intangibles ÷ assets = 45% (need ≤ 40%) — JUDGMENT threshold
-
-**Passed (11)**
-- `2.10` FCF ÷ net income (3y) = 305% (need ≥ 80%) — SOURCED: Smith
-- `2.16` worst peak-to-trough revenue decline 10% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `5.1` net debt ÷ EBITDA = 0.28x (need ≤ 1.50x) — JUDGMENT threshold
-- `5.4` 72,930,000 due within 3 years vs 319,910,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
-- `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
-- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
-- `5.11` diluted share count -1.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
-- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
-- `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
-- `7.1` FCF ÷ net income (5y) = 269% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 11,677,552 (need ≥ 50,000) — JUDGMENT threshold
-
-**Unanswered (3)**
-- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
-- `2.11` gross margin: not derivable from filings
-- `7.2` receivables or revenue history incomplete
-
 ### RBC — RBC Bearings INC  _(borderline)_
 
-`score 62%` · `coverage 100%` · $14,524m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001324948&type=10-K)
+`score 62%` · `coverage 100%` · $15,487m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001324948&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 7.6%, min 3.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.3` return on incremental invested capital 5.7% (need ≥ 15%) — JUDGMENT
 - `2.5` revenue CAGR 36.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.13` goodwill + intangibles = 47% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 2.65 (P/E 69.2 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.82 (P/E 73.8 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net debt ÷ EBITDA = 1.72x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.11` diluted share count +3.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.8` goodwill + intangibles ÷ assets = 47% (need ≤ 40%) — JUDGMENT threshold
@@ -19515,14 +19547,14 @@ it wanted to.
 
 ### HAE — HAEMONETICS CORP  _(borderline)_
 
-`score 62%` · `coverage 100%` · $5,472m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000313143&type=10-K)
+`score 62%` · `coverage 100%` · $5,505m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000313143&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 7.0%, min 4.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.3` return on incremental invested capital 6.7% (need ≥ 15%) — JUDGMENT
 - `2.5` revenue CAGR 14.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.13` goodwill + intangibles = 41% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 3.36 (P/E 46.5 ÷ EPS growth 14%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.38 (P/E 46.8 ÷ EPS growth 14%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net debt ÷ EBITDA = 3.50x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -2.2x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `7.8` goodwill + intangibles ÷ assets = 41% (need ≤ 40%) — JUDGMENT threshold
@@ -19541,18 +19573,18 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 112% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -6.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 63,629,775 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 64,257,481 (need ≥ 50,000) — JUDGMENT threshold
 
 ### NOVT — NOVANTA INC  _(borderline)_
 
-`score 62%` · `coverage 100%` · $3,857m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001076930&type=10-K)
+`score 62%` · `coverage 100%` · $4,415m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001076930&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 8.0%, min 6.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.3` return on incremental invested capital 9.5% (need ≥ 15%) — JUDGMENT
 - `2.5` revenue CAGR 14.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.13` goodwill + intangibles = 55% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 3.03 (P/E 52.9 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.47 (P/E 60.6 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net debt ÷ EBITDA = 1.93x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -0.3x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `7.8` goodwill + intangibles ÷ assets = 55% (need ≤ 40%) — JUDGMENT threshold
@@ -19571,48 +19603,18 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 152% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -5.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 54,793,125 (need ≥ 50,000) — JUDGMENT threshold
-
-### JBI — Janus International Group, Inc.  _(borderline)_
-
-`score 62%` · `coverage 100%` · $430m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001839839&type=10-K)
-
-**Failed (8)**
-- `2.1` ROIC avg 14.1%, min 10.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
-- `2.13` goodwill + intangibles = 47% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `2.17` diluted EPS CAGR 2.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.7` EPS growth alone delivers 2.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
-- `5.1` net debt ÷ EBITDA = 1.80x (need ≤ 1.50x) — JUDGMENT threshold
-- `5.5` interest coverage after a 30% revenue decline = 1.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
-- `5.11` diluted share count +22.2%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
-- `7.8` goodwill + intangibles ÷ assets = 47% (need ≤ 40%) — JUDGMENT threshold
-
-**Passed (14)**
-- `2.3` return on incremental invested capital 50.9% (need ≥ 15%) — JUDGMENT
-- `2.5` revenue CAGR 24.8% — in Mayer's band (SOURCED: Mayer)
-- `2.10` FCF ÷ net income (3y) = 115% (need ≥ 80%) — SOURCED: Smith
-- `2.11` gross margin = 42% (need ≥ 35%) — JUDGMENT threshold
-- `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `2.18` operating income growth ÷ revenue growth = 1.51x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.38 (P/E 3.2 ÷ EPS growth 2%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
-- `5.4` 20,100,000 due within 3 years vs 666,400,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
-- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
-- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
-- `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
-- `7.1` FCF ÷ net income (5y) = 130% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `7.2` receivables growing -16.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,296,515 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 54,871,654 (need ≥ 50,000) — JUDGMENT threshold
 
 ### ATMU — Atmus Filtration Technologies Inc.  _(borderline)_
 
-`score 62%` · `coverage 100%` · $4,202m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001921963&type=10-K)
+`score 62%` · `coverage 100%` · $4,477m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001921963&type=10-K)
 
 **Failed (8)**
 - `2.3` return on incremental invested capital 4.8% (need ≥ 15%) — JUDGMENT
 - `2.5` revenue CAGR 6.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.11` gross margin = 27% (need ≥ 35%) — JUDGMENT threshold
 - `2.17` diluted EPS CAGR 0.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 84.03 (P/E 24.5 ÷ EPS growth 0%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 89.52 (P/E 26.1 ÷ EPS growth 0%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 0.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 1.51x (need ≤ 1.50x) — JUDGMENT threshold
 - `7.2` receivables growing +14.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
@@ -19635,7 +19637,7 @@ it wanted to.
 
 ### MEI — METHODE ELECTRONICS INC  _(borderline)_
 
-`score 62%` · `coverage 80%` · $364m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000065270&type=10-K)
+`score 62%` · `coverage 80%` · $397m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000065270&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 7.7%, min -9.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -19656,7 +19658,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 132% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,290,501 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,445,720 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -19688,7 +19690,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 184% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +1.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 21% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 898,144 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 812,514 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -19699,7 +19701,7 @@ it wanted to.
 
 ### VIR — Vir Biotechnology, Inc.  _(borderline)_
 
-`score 62%` · `coverage 60%` · $1,437m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001706431&type=10-K)
+`score 62%` · `coverage 60%` · $1,706m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001706431&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 4.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -19715,7 +19717,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,043,402 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 18,684,432 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -19731,7 +19733,7 @@ it wanted to.
 
 ### RPD — Rapid7, Inc.  _(borderline)_
 
-`score 62%` · `coverage 60%` · $980m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001560327&type=10-K)
+`score 62%` · `coverage 60%` · $1,170m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001560327&type=10-K)
 
 **Failed (4)**
 - `2.13` goodwill + intangibles = 38% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -19747,7 +19749,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.8` goodwill + intangibles ÷ assets = 38% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 22,727,796 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,109,100 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -19779,7 +19781,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 5.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,077,380 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,110,310 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -19795,7 +19797,7 @@ it wanted to.
 
 ### EQ — Equillium, Inc.  _(borderline)_
 
-`score 62%` · `coverage 60%` · $87m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001746466&type=10-K)
+`score 62%` · `coverage 60%` · $105m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001746466&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -270.9%, min -839.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -19811,7 +19813,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 9.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -97.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 674,388 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 656,305 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -19827,7 +19829,7 @@ it wanted to.
 
 ### FOR — Forestar Group Inc.  _(borderline)_
 
-`score 61%` · `coverage 84%` · $1,133m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001406587&type=10-K)
+`score 61%` · `coverage 84%` · $1,198m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001406587&type=10-K)
 
 **Failed (7)**
 - `2.5` revenue CAGR 4.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -19841,7 +19843,7 @@ it wanted to.
 **Passed (11)**
 - `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 21.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.26 (P/E 5.6 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.28 (P/E 5.9 ÷ EPS growth 21%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 21.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 108,429,000 due within 3 years vs 379,200,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
@@ -19849,7 +19851,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,996,819 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,989,786 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -19859,7 +19861,7 @@ it wanted to.
 
 ### AAT — American Assets Trust, Inc.  _(borderline)_
 
-`score 61%` · `coverage 84%` · $1,296m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001500217&type=10-K)
+`score 61%` · `coverage 84%` · $1,313m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001500217&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 3.1%, min 2.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -19874,14 +19876,14 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 341% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 21.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.91 (P/E 20.0 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.93 (P/E 20.3 ÷ EPS growth 22%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 21.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 425,000,000 due within 3 years vs 991,912,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 323% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,892,469 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,805,870 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -19891,7 +19893,7 @@ it wanted to.
 
 ### HOUR — Hour Loop, Inc  _(borderline)_
 
-`score 61%` · `coverage 72%` · $46m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001874875&type=10-K)
+`score 61%` · `coverage 72%` · $44m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001874875&type=10-K)
 
 **Failed (6)**
 - `2.18` operating income growth ÷ revenue growth = -1.62x (need ≥ 1.00x) — JUDGMENT threshold
@@ -19899,7 +19901,7 @@ it wanted to.
 - `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = -41% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +105.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,126 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,622 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (9)**
 - `2.5` revenue CAGR 30.1% — near Mayer's band (SOURCED: Mayer)
@@ -19923,7 +19925,7 @@ it wanted to.
 
 ### BVC — BitVentures Ltd  _(borderline)_
 
-`score 61%` · `coverage 64%` · $94m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001785680&type=10-K)
+`score 61%` · `coverage 64%` · $85m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001785680&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 26.0%, min -56.8% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -19940,7 +19942,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 278% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 274,968 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 271,722 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -19955,13 +19957,13 @@ it wanted to.
 
 ### FIZZ — NATIONAL BEVERAGE CORP  _(borderline)_
 
-`score 61%` · `coverage 96%` · $3,507m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000069891&type=10-K)
+`score 61%` · `coverage 96%` · $3,512m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000069891&type=10-K)
 
 **Failed (7)**
 - `2.5` revenue CAGR 3.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 0.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = -0.39x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 40.58 (P/E 19.8 ÷ EPS growth 0%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 40.63 (P/E 19.9 ÷ EPS growth 0%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 0.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.11` diluted share count +297.9%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` preferred stock of 150,000 ranks ahead of common
@@ -19980,21 +19982,21 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 94% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +0.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,902,181 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,293,048 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### TREX — TREX CO INC  _(borderline)_
 
-`score 61%` · `coverage 96%` · $4,980m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001069878&type=10-K)
+`score 61%` · `coverage 96%` · $5,455m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001069878&type=10-K)
 
 **Failed (7)**
 - `2.5` revenue CAGR 7.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.10` FCF ÷ net income (3y) = 61% (need ≥ 80%) — SOURCED: Smith
 - `2.17` diluted EPS CAGR 7.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.74x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 3.26 (P/E 24.4 ÷ EPS growth 7%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.57 (P/E 26.7 ÷ EPS growth 7%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 7.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 51% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 
@@ -20012,14 +20014,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -23.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 76,667,485 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 78,056,952 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### IIIN — INSTEEL INDUSTRIES INC  _(borderline)_
 
-`score 61%` · `coverage 76%` · $496m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000764401&type=10-K)
+`score 61%` · `coverage 76%` · $508m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000764401&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR -3.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -20039,7 +20041,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 92% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -7.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,358,188 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,186,121 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -20051,7 +20053,7 @@ it wanted to.
 
 ### DSX — DIANA SHIPPING INC.  _(borderline)_
 
-`score 61%` · `coverage 76%` · $256m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318885&type=10-K)
+`score 61%` · `coverage 76%` · $272m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318885&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 3.8%, min -9.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20071,7 +20073,7 @@ it wanted to.
 - `5.11` diluted share count -0.5%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.1` FCF ÷ net income (5y) = 441% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,109,998 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,141,568 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20091,7 +20093,7 @@ it wanted to.
 - `2.11` gross margin = 35% (need ≥ 35%) — JUDGMENT threshold
 - `2.16` worst peak-to-trough revenue decline 32% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `5.5` interest coverage after a 30% revenue decline = -7.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
-- `8.8` median daily dollar volume 10,234 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,890 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (10)**
 - `2.10` FCF ÷ net income (3y) = 123% (need ≥ 80%) — SOURCED: Smith
@@ -20147,7 +20149,7 @@ it wanted to.
 
 ### VIAV — VIAVI SOLUTIONS INC.  _(borderline)_
 
-`score 61%` · `coverage 76%` · $6,569m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000912093&type=10-K)
+`score 61%` · `coverage 76%` · $6,923m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000912093&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 20.1%, min 3.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20179,7 +20181,7 @@ it wanted to.
 
 ### USIO — Usio, Inc.  _(borderline)_
 
-`score 61%` · `coverage 76%` · $55m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001088034&type=10-K)
+`score 61%` · `coverage 76%` · $54m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001088034&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -21.8%, min -54.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20211,7 +20213,7 @@ it wanted to.
 
 ### CVEO — Civeo Corp  _(borderline)_
 
-`score 61%` · `coverage 76%` · $333m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590584&type=10-K)
+`score 61%` · `coverage 76%` · $341m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590584&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -3.7%, min -25.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20231,7 +20233,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -17.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 14% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,474,720 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,400,046 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20243,7 +20245,7 @@ it wanted to.
 
 ### ONT — Onterris, Inc.  _(borderline)_
 
-`score 61%` · `coverage 76%` · $762m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001643615&type=10-K)
+`score 61%` · `coverage 76%` · $790m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001643615&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -6.3%, min -12.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20263,7 +20265,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 7.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -6.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 9,565,467 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,467,500 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -20275,7 +20277,7 @@ it wanted to.
 
 ### HIW — HIGHWOODS PROPERTIES, INC.  _(borderline)_
 
-`score 61%` · `coverage 80%` · $3,259m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921082&type=10-K)
+`score 61%` · `coverage 80%` · $3,393m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921082&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 4.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -20296,7 +20298,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 171% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 34,947,285 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 33,207,482 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.11` gross margin: not derivable from filings
@@ -20305,9 +20307,41 @@ it wanted to.
 - `5.5` interest coverage after a 30% revenue decline: not derivable from filings
 - `7.2` receivables or revenue history incomplete
 
+### VICR — VICOR CORP  _(borderline)_
+
+`score 61%` · `coverage 92%` · $3,539m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000751978&type=10-K)
+
+**Failed (6)**
+- `2.1` ROIC avg 11.6%, min 5.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
+- `2.5` revenue CAGR 11.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
+- `2.10` FCF ÷ net income (3y) = 5% (need ≥ 80%) — SOURCED: Smith
+- `3.2` PEG 1.54 (P/E 66.0 ÷ EPS growth 43%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `5.11` diluted share count +2.0%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
+- `7.1` FCF ÷ net income (5y) = 13% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
+
+**Passed (14)**
+- `2.3` return on incremental invested capital 52.0% (need ≥ 15%) — JUDGMENT
+- `2.11` gross margin = 51% (need ≥ 35%) — JUDGMENT threshold
+- `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
+- `2.16` worst peak-to-trough revenue decline 11% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
+- `2.17` diluted EPS CAGR 42.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
+- `2.18` operating income growth ÷ revenue growth = 3.98x (need ≥ 1.00x) — JUDGMENT threshold
+- `3.7` EPS growth alone delivers 42.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
+- `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
+- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
+- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
+- `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
+- `7.2` receivables growing -12.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
+- `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
+- `8.8` median daily dollar volume 160,139,632 (need ≥ 50,000) — JUDGMENT threshold
+
+**Unanswered (2)**
+- `5.1` net debt ÷ EBITDA: not derivable from filings
+- `5.4` maturity schedule not tagged in XBRL
+
 ### DTI — Drilling Tools International Corp  _(borderline)_
 
-`score 61%` · `coverage 92%` · $55m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001884516&type=10-K)
+`score 61%` · `coverage 92%` · $62m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001884516&type=10-K)
 
 **Failed (8)**
 - `2.5` revenue CAGR 9.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -20324,7 +20358,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 22% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 35.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.52 (P/E 18.3 ÷ EPS growth 35%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.58 (P/E 20.5 ÷ EPS growth 35%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 35.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 0.40x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
@@ -20354,7 +20388,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -22.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 21% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 27,034,232 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 27,226,994 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -20371,7 +20405,7 @@ it wanted to.
 
 ### KPLT — Katapult Holdings, Inc.  _(borderline)_
 
-`score 61%` · `coverage 56%` · $643m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001785424&type=10-K)
+`score 61%` · `coverage 56%` · $750m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001785424&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -6.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -20386,7 +20420,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 2.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,249,862 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,328,300 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -20403,7 +20437,7 @@ it wanted to.
 
 ### ACIC — AMERICAN COASTAL INSURANCE Corp  _(borderline)_
 
-`score 61%` · `coverage 60%` · $462m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001401521&type=10-K)
+`score 61%` · `coverage 60%` · $491m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001401521&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -18.5%, min -36.9% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20419,7 +20453,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,405,234 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,373,652 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20435,7 +20469,7 @@ it wanted to.
 
 ### INUV — Inuvo, Inc.  _(borderline)_
 
-`score 61%` · `coverage 72%` · $5m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000829323&type=10-K)
+`score 61%` · `coverage 72%` · $6m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000829323&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg -56.5%, min -96.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20454,7 +20488,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 1.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -12.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 82,698 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 74,760 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -20467,7 +20501,7 @@ it wanted to.
 
 ### IMAX — IMAX CORP  _(borderline)_
 
-`score 61%` · `coverage 72%` · $2,547m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921582&type=10-K)
+`score 61%` · `coverage 72%` · $2,607m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921582&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -4.1%, min -57.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20486,7 +20520,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -40.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 55,463,343 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 52,535,596 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20499,7 +20533,7 @@ it wanted to.
 
 ### HCSG — HEALTHCARE SERVICES GROUP INC  _(borderline)_
 
-`score 61%` · `coverage 72%` · $1,667m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000731012&type=10-K)
+`score 61%` · `coverage 72%` · $1,717m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000731012&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -1.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -20518,7 +20552,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 126% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,091,199 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,276,402 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -20531,7 +20565,7 @@ it wanted to.
 
 ### XGN — EXAGEN INC.  _(borderline)_
 
-`score 61%` · `coverage 72%` · $92m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001274737&type=10-K)
+`score 61%` · `coverage 72%` · $110m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001274737&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -60.3%, min -70.9% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20550,7 +20584,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -16.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,116,128 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,115,104 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20563,7 +20597,7 @@ it wanted to.
 
 ### ANGO — ANGIODYNAMICS INC  _(borderline)_
 
-`score 61%` · `coverage 72%` · $455m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001275187&type=10-K)
+`score 61%` · `coverage 72%` · $466m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001275187&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg -22.7%, min -57.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20582,7 +20616,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 3.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -7.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,863,226 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,576,562 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20595,7 +20629,7 @@ it wanted to.
 
 ### MDXG — MIMEDX GROUP, INC.  _(borderline)_
 
-`score 61%` · `coverage 72%` · $445m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001376339&type=10-K)
+`score 61%` · `coverage 72%` · $461m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001376339&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 9.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -20614,7 +20648,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +2.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,936,547 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,908,852 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -20627,7 +20661,7 @@ it wanted to.
 
 ### IRTC — iRhythm Holdings, Inc.  _(borderline)_
 
-`score 61%` · `coverage 72%` · $3,184m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001388658&type=10-K)
+`score 61%` · `coverage 72%` · $3,328m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001388658&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -82.8%, min -112.8% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20646,7 +20680,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -3.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 58,456,178 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 60,023,388 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20659,7 +20693,7 @@ it wanted to.
 
 ### SGHT — Sight Sciences, Inc.  _(borderline)_
 
-`score 61%` · `coverage 72%` · $566m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001531177&type=10-K)
+`score 61%` · `coverage 72%` · $632m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001531177&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -88.4%, min -101.8% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20678,7 +20712,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -10.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,417,360 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,481,600 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20691,7 +20725,7 @@ it wanted to.
 
 ### AMPY — Amplify Energy Corp.  _(borderline)_
 
-`score 61%` · `coverage 72%` · $148m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533924&type=10-K)
+`score 61%` · `coverage 72%` · $141m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533924&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 15.8%, min -51.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20710,7 +20744,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -19.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,598,388 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,626,172 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20730,7 +20764,7 @@ it wanted to.
 - `2.5` revenue CAGR 45.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.16` worst peak-to-trough revenue decline 98% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `5.5` interest coverage after a 30% revenue decline = -44.2x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
-- `8.8` median daily dollar volume 24,720 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 24,000 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (10)**
 - `2.10` FCF ÷ net income (3y) = 2541% (need ≥ 80%) — SOURCED: Smith
@@ -20755,7 +20789,7 @@ it wanted to.
 
 ### GRWG — GrowGeneration Corp.  _(borderline)_
 
-`score 61%` · `coverage 72%` · $60m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001604868&type=10-K)
+`score 61%` · `coverage 72%` · $63m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001604868&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -24.4%, min -53.9% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20774,7 +20808,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +3.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 362,505 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 375,839 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20787,7 +20821,7 @@ it wanted to.
 
 ### KLXE — KLX Energy Services Holdings, Inc.  _(borderline)_
 
-`score 61%` · `coverage 72%` · $108m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001738827&type=10-K)
+`score 61%` · `coverage 72%` · $100m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001738827&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 1.9%, min -18.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20806,7 +20840,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -19.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 511,212 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 506,331 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20819,12 +20853,12 @@ it wanted to.
 
 ### GATX — GATX CORP  _(borderline)_
 
-`score 61%` · `coverage 76%` · $6,257m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040211&type=10-K)
+`score 61%` · `coverage 76%` · $6,487m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040211&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 3.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.10` FCF ÷ net income (3y) = 77% (need ≥ 80%) — SOURCED: Smith
-- `3.2` PEG 1.70 (P/E 24.1 ÷ EPS growth 14%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.77 (P/E 25.0 ÷ EPS growth 14%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.4` 2,332,600,000 due within 3 years vs 550,100,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `7.1` FCF ÷ net income (5y) = -46% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 
@@ -20839,7 +20873,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -19.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 34,619,372 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 33,714,809 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -20851,7 +20885,7 @@ it wanted to.
 
 ### ATLC — Atlanticus Holdings Corp  _(borderline)_
 
-`score 61%` · `coverage 76%` · $1,181m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001464343&type=10-K)
+`score 61%` · `coverage 76%` · $1,227m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001464343&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 136.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -20865,13 +20899,13 @@ it wanted to.
 - `2.11` gross margin = 42% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `3.2` PEG 1.31 (P/E 10.6 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.36 (P/E 11.0 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 316% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,963,355 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,682,115 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -20906,7 +20940,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 111% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 53,126,702 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 50,562,621 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20915,7 +20949,7 @@ it wanted to.
 
 ### STRT — STRATTEC SECURITY CORP  _(borderline)_
 
-`score 60%` · `coverage 88%` · $235m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000933034&type=10-K)
+`score 60%` · `coverage 88%` · $252m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000933034&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 7.6%, min -2.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20931,14 +20965,14 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 21% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 31.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 4.38x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.46 (P/E 14.4 ÷ EPS growth 31%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.49 (P/E 15.5 ÷ EPS growth 31%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 31.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.11` diluted share count +1.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +4.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,390,950 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,815,862 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -20947,14 +20981,14 @@ it wanted to.
 
 ### NHC — NATIONAL HEALTHCARE CORP  _(borderline)_
 
-`score 60%` · `coverage 92%` · $2,988m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001047335&type=10-K)
+`score 60%` · `coverage 92%` · $3,029m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001047335&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 4.5%, min 2.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.3` return on incremental invested capital 1.3% (need ≥ 15%) — JUDGMENT
 - `2.5` revenue CAGR 5.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.10` FCF ÷ net income (3y) = 37% (need ≥ 80%) — SOURCED: Smith
-- `3.2` PEG 2.66 (P/E 44.7 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.69 (P/E 45.3 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.12` preferred stock of 170,494,000 ranks ahead of common
 - `7.2` receivables growing +6.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 
@@ -20971,7 +21005,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 101% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 23,065,766 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,318,071 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.11` gross margin: not derivable from filings
@@ -20979,7 +21013,7 @@ it wanted to.
 
 ### STRW — Strawberry Fields REIT, Inc.  _(borderline)_
 
-`score 60%` · `coverage 92%` · $174m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782430&type=10-K)
+`score 60%` · `coverage 92%` · $185m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782430&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 6.5%, min 5.6% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -20996,14 +21030,14 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 36.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 1.79x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.16 (P/E 42.4 ÷ EPS growth 37%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.23 (P/E 45.1 ÷ EPS growth 37%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 36.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 2376% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 506,400 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 512,946 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.11` gross margin: not derivable from filings
@@ -21011,12 +21045,12 @@ it wanted to.
 
 ### QXO — QXO, Inc.  _(borderline)_
 
-`score 60%` · `coverage 92%` · $10,753m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001236275&type=10-K)
+`score 60%` · `coverage 92%` · $12,656m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001236275&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg -19.8%, min -57.3% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.5` revenue CAGR 8.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `3.2` PEG 10.39 (P/E 384.0 ÷ EPS growth 37%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 12.23 (P/E 452.0 ÷ EPS growth 37%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` interest coverage after a 30% revenue decline = -779.3x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.11` diluted share count +88.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `6.15` stock-based comp ÷ revenue = 60.5% (need ≤ 10.0%) — JUDGMENT threshold
@@ -21035,7 +21069,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 261% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 224,885,615 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 224,226,238 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -21043,7 +21077,7 @@ it wanted to.
 
 ### NRC — NRC HEALTH  _(borderline)_
 
-`score 60%` · `coverage 88%` · $534m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000070487&type=10-K)
+`score 60%` · `coverage 88%` · $545m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000070487&type=10-K)
 
 **Failed (8)**
 - `2.3` return on incremental invested capital -3.1% (need ≥ 15%) — JUDGMENT
@@ -21066,7 +21100,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 96% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -10.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,287,671 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,338,355 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.11` gross margin: not derivable from filings
@@ -21075,7 +21109,7 @@ it wanted to.
 
 ### SVV — Savers Value Village, Inc.  _(borderline)_
 
-`score 60%` · `coverage 88%` · $1,404m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001883313&type=10-K)
+`score 60%` · `coverage 88%` · $1,507m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001883313&type=10-K)
 
 **Failed (8)**
 - `2.5` revenue CAGR 11.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -21098,7 +21132,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 126% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,240,292 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,183,146 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -21107,12 +21141,12 @@ it wanted to.
 
 ### SOGP — Sound Group Inc.  _(borderline)_
 
-`score 60%` · `coverage 84%` · $6,787m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001783407&type=10-K)
+`score 60%` · `coverage 84%` · $7,513m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001783407&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 11.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.11` gross margin = 29% (need ≥ 35%) — JUDGMENT threshold
-- `3.2` PEG 7.90 (P/E 215.1 ÷ EPS growth 27%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 8.75 (P/E 238.1 ÷ EPS growth 27%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` interest coverage after a 30% revenue decline = -136.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.11` diluted share count +32.9%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` preferred stock of 61,900,000 ranks ahead of common
@@ -21129,7 +21163,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -45.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 81,936 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 86,152 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -21161,7 +21195,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 162% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -7.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,637,188 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,027,952 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -21193,7 +21227,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 155% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +3.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 29% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 91,223,499 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 89,818,036 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -21203,7 +21237,7 @@ it wanted to.
 
 ### AAMI — Acadian Asset Management Inc.  _(borderline)_
 
-`score 60%` · `coverage 76%` · $2,833m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001748824&type=10-K)
+`score 60%` · `coverage 76%` · $2,993m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001748824&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR -5.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -21243,7 +21277,7 @@ it wanted to.
 - `2.11` gross margin = 4% (need ≥ 35%) — JUDGMENT threshold
 - `2.16` worst peak-to-trough revenue decline 27% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
-- `8.8` median daily dollar volume 15,980 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 16,592 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (8)**
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -21267,7 +21301,7 @@ it wanted to.
 
 ### NTCT — NETSCOUT SYSTEMS INC  _(borderline)_
 
-`score 60%` · `coverage 68%` · $2,178m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001078075&type=10-K)
+`score 60%` · `coverage 68%` · $2,367m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001078075&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 0.2%, min -7.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21285,7 +21319,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 8.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +3.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 19,887,312 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 20,094,368 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -21299,7 +21333,7 @@ it wanted to.
 
 ### CHGG — CHEGG, INC  _(borderline)_
 
-`score 60%` · `coverage 68%` · $53m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001364954&type=10-K)
+`score 60%` · `coverage 68%` · $58m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001364954&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 3.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -21317,7 +21351,7 @@ it wanted to.
 - `5.11` diluted share count +1.9%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 270% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 512,190 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 504,531 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -21331,7 +21365,7 @@ it wanted to.
 
 ### BOX — BOX INC  _(borderline)_
 
-`score 60%` · `coverage 68%` · $6,022m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001372612&type=10-K)
+`score 60%` · `coverage 68%` · $6,418m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001372612&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 10.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -21349,7 +21383,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -5.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 9% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 95,467,504 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 99,482,471 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -21363,7 +21397,7 @@ it wanted to.
 
 ### TNDM — TANDEM DIABETES CARE INC  _(borderline)_
 
-`score 60%` · `coverage 68%` · $1,219m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001438133&type=10-K)
+`score 60%` · `coverage 68%` · $1,348m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001438133&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR 14.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -21381,7 +21415,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -13.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 37,030,194 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 38,326,367 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -21413,7 +21447,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -23.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,202,172 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,208,370 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -21427,7 +21461,7 @@ it wanted to.
 
 ### ETON — Eton Pharmaceuticals, Inc.  _(borderline)_
 
-`score 60%` · `coverage 68%` · $1,755m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001710340&type=10-K)
+`score 60%` · `coverage 68%` · $1,929m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001710340&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -282.1%, min -758.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21445,7 +21479,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 9.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -833.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 27,944,552 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 27,746,922 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -21477,7 +21511,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +2.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 146,601 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 145,436 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -21491,11 +21525,11 @@ it wanted to.
 
 ### COFS — CHOICEONE FINANCIAL SERVICES INC  _(borderline)_
 
-`score 60%` · `coverage 60%` · $518m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000803164&type=10-K)
+`score 60%` · `coverage 60%` · $528m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000803164&type=10-K)
 
 **Failed (4)**
 - `2.17` diluted EPS CAGR 10.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 2.29 (P/E 24.4 ÷ EPS growth 11%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.33 (P/E 24.8 ÷ EPS growth 11%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 10.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.11` diluted share count +15.9%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 
@@ -21507,7 +21541,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 7.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 151% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,695,310 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,550,821 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -21523,7 +21557,7 @@ it wanted to.
 
 ### SLG — SL GREEN REALTY CORP  _(borderline)_
 
-`score 60%` · `coverage 56%` · $3,208m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001040971&type=10-K)
+`score 60%` · `coverage 56%` · $3,473m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001040971&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -4.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -21538,7 +21572,7 @@ it wanted to.
 - `5.11` diluted share count -5.3%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.1` FCF ÷ net income (5y) = 377% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 43,517,398 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 42,746,500 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -21555,7 +21589,7 @@ it wanted to.
 
 ### HR — Healthcare Realty Trust Inc  _(borderline)_
 
-`score 60%` · `coverage 56%` · $6,554m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001360604&type=10-K)
+`score 60%` · `coverage 56%` · $6,967m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001360604&type=10-K)
 
 **Failed (4)**
 - `2.16` worst peak-to-trough revenue decline 99% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -21570,7 +21604,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 79,933,470 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 79,669,494 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -21587,7 +21621,7 @@ it wanted to.
 
 ### SLDP — Solid Power, Inc.  _(borderline)_
 
-`score 60%` · `coverage 56%` · $309m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001844862&type=10-K)
+`score 60%` · `coverage 56%` · $328m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001844862&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -21.7%, min -24.5% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21602,7 +21636,7 @@ it wanted to.
 - `5.4` 130,000 due within 3 years vs 118,197,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,712,945 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,637,693 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -21619,7 +21653,7 @@ it wanted to.
 
 ### DHC — DIVERSIFIED HEALTHCARE TRUST  _(borderline)_
 
-`score 60%` · `coverage 56%` · $1,710m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001075415&type=10-K)
+`score 60%` · `coverage 56%` · $1,790m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001075415&type=10-K)
 
 **Failed (4)**
 - `2.5` revenue CAGR -4.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -21634,7 +21668,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,807,436 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,298,588 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -21665,7 +21699,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 297,999 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 283,560 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -21683,7 +21717,7 @@ it wanted to.
 
 ### GIC — GLOBAL INDUSTRIAL Co  _(borderline)_
 
-`score 60%` · `coverage 100%` · $1,632m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000945114&type=10-K)
+`score 60%` · `coverage 100%` · $1,705m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000945114&type=10-K)
 
 **Failed (9)**
 - `2.5` revenue CAGR 7.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -21692,7 +21726,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 64% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 2.2% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.64x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 10.58 (P/E 23.1 ÷ EPS growth 2%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 11.06 (P/E 24.1 ÷ EPS growth 2%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 2.2%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -31.1x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 
@@ -21709,11 +21743,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 88% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -1.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 5,170,682 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 5,219,785 (need ≥ 50,000) — JUDGMENT threshold
 
 ### ADUS — Addus HomeCare Corp  _(borderline)_
 
-`score 60%` · `coverage 100%` · $2,283m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468328&type=10-K)
+`score 60%` · `coverage 100%` · $2,303m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468328&type=10-K)
 
 **Failed (9)**
 - `2.1` ROIC avg 8.1%, min 6.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21721,7 +21755,7 @@ it wanted to.
 - `2.5` revenue CAGR 11.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.11` gross margin = 32% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 51% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 1.61 (P/E 36.5 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.63 (P/E 36.8 ÷ EPS growth 23%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` interest coverage after a 30% revenue decline = -1.0x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.11` diluted share count +5.7%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.8` goodwill + intangibles ÷ assets = 51% (need ≤ 40%) — JUDGMENT threshold
@@ -21739,17 +21773,17 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 162% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -15.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 23,772,527 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 23,155,409 (need ≥ 50,000) — JUDGMENT threshold
 
 ### KRT — Karat Packaging Inc.  _(borderline)_
 
-`score 60%` · `coverage 100%` · $592m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001758021&type=10-K)
+`score 60%` · `coverage 100%` · $659m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001758021&type=10-K)
 
 **Failed (7)**
 - `2.3` return on incremental invested capital 14.1% (need ≥ 15%) — JUDGMENT
 - `2.5` revenue CAGR 5.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 10.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.98 (P/E 19.7 ÷ EPS growth 10%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.20 (P/E 22.0 ÷ EPS growth 10%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 10.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -5.4x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.11` diluted share count +6.8%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -21769,11 +21803,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 92% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -11.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,583,935 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,753,005 (need ≥ 50,000) — JUDGMENT threshold
 
 ### UDR — UDR, Inc.  _(borderline)_
 
-`score 60%` · `coverage 88%` · $11,234m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000074208&type=10-K)
+`score 60%` · `coverage 88%` · $11,652m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000074208&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 3.5%, min 2.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21790,13 +21824,13 @@ it wanted to.
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 83.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 3.48x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.30 (P/E 25.3 ÷ EPS growth 84%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.31 (P/E 26.2 ÷ EPS growth 84%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 83.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 1,601,517,000 due within 3 years vs 2,485,868,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `7.1` FCF ÷ net income (5y) = 382% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 129,307,506 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 129,307,519 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.11` gross margin: not derivable from filings
@@ -21805,7 +21839,7 @@ it wanted to.
 
 ### AXR — AMREP CORP.  _(borderline)_
 
-`score 60%` · `coverage 88%` · $105m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006207&type=10-K)
+`score 60%` · `coverage 88%` · $106m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006207&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 12.2%, min 7.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21828,7 +21862,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 82% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 146,880 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 136,144 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -21837,7 +21871,7 @@ it wanted to.
 
 ### BOSC — BOS BETTER ONLINE SOLUTIONS LTD  _(borderline)_
 
-`score 60%` · `coverage 84%` · $29m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005516&type=10-K)
+`score 60%` · `coverage 84%` · $31m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001005516&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 4.6%, min -4.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21859,7 +21893,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -1.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 114,882 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 129,150 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -21869,7 +21903,7 @@ it wanted to.
 
 ### VNDA — Vanda Pharmaceuticals Inc.  _(borderline)_
 
-`score 60%` · `coverage 84%` · $209m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001347178&type=10-K)
+`score 60%` · `coverage 84%` · $242m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001347178&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 4.5%, min -2.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21901,7 +21935,7 @@ it wanted to.
 
 ### MNDO — MIND CTI LTD  _(borderline)_
 
-`score 60%` · `coverage 84%` · $26m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001119083&type=10-K)
+`score 60%` · `coverage 84%` · $25m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001119083&type=10-K)
 
 **Failed (7)**
 - `2.3` return on incremental invested capital -1.3% (need ≥ 15%) — JUDGMENT
@@ -21910,7 +21944,7 @@ it wanted to.
 - `2.17` diluted EPS CAGR -1.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `3.7` EPS growth alone delivers -1.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `7.2` receivables growing +12.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 36,855 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 37,638 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (11)**
 - `2.1` ROIC avg 119.3%, min 23.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21933,7 +21967,7 @@ it wanted to.
 
 ### LXU — LSB INDUSTRIES, INC.  _(borderline)_
 
-`score 60%` · `coverage 84%` · $642m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000060714&type=10-K)
+`score 60%` · `coverage 84%` · $676m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000060714&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 10.1%, min -4.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21955,7 +21989,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 201% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -42.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,390,088 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,295,024 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -21965,7 +21999,7 @@ it wanted to.
 
 ### MCFT — MasterCraft Boat Holdings, Inc.  _(borderline)_
 
-`score 60%` · `coverage 84%` · $515m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001638290&type=10-K)
+`score 60%` · `coverage 84%` · $534m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001638290&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 38.8%, min -16.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -21987,7 +22021,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 139% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -31.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 13% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,772,300 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,779,100 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -22019,7 +22053,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 268% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 26% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 29,261,883 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 28,548,731 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
@@ -22029,12 +22063,12 @@ it wanted to.
 
 ### FR — FIRST INDUSTRIAL REALTY TRUST INC  _(borderline)_
 
-`score 59%` · `coverage 72%` · $7,033m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921825&type=10-K)
+`score 59%` · `coverage 72%` · $7,333m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921825&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 11.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 10.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 2.40 (P/E 25.6 ÷ EPS growth 11%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.50 (P/E 26.7 ÷ EPS growth 11%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 10.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.4` 1,247,266,000 due within 3 years vs 958,957,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 
@@ -22061,7 +22095,7 @@ it wanted to.
 
 ### NBHC — National Bank Holdings Corp  _(borderline)_
 
-`score 59%` · `coverage 72%` · $1,581m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001475841&type=10-K)
+`score 59%` · `coverage 72%` · $1,620m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001475841&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 13.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -22074,13 +22108,13 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 183% (need ≥ 80%) — SOURCED: Smith
 - `2.13` goodwill + intangibles = 4% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `3.2` PEG 1.19 (P/E 11.1 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.22 (P/E 11.4 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net cash position of 73,337,000 — JUDGMENT: net cash passes the leverage test outright
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 126% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,412,237 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,199,327 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -22093,7 +22127,7 @@ it wanted to.
 
 ### HHS — HARTE HANKS INC  _(borderline)_
 
-`score 59%` · `coverage 68%` · $27m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000045919&type=10-K)
+`score 59%` · `coverage 68%` · $28m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000045919&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -1.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -22111,7 +22145,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -6.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 133,000 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 135,192 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -22125,7 +22159,7 @@ it wanted to.
 
 ### CLDT — Chatham Lodging Trust  _(borderline)_
 
-`score 59%` · `coverage 68%` · $715m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001476045&type=10-K)
+`score 59%` · `coverage 68%` · $736m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001476045&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 1.1%, min -3.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22143,7 +22177,7 @@ it wanted to.
 - `5.11` diluted share count +1.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `6.15` stock-based comp ÷ revenue = 2.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,242,381 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,262,350 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -22157,7 +22191,7 @@ it wanted to.
 
 ### TALO — TALOS ENERGY INC.  _(borderline)_
 
-`score 59%` · `coverage 68%` · $2,474m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001724965&type=10-K)
+`score 59%` · `coverage 68%` · $2,480m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001724965&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 13.2%, min -16.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22189,14 +22223,14 @@ it wanted to.
 
 ### BTOC — Armlogi Holding Corp.  _(borderline)_
 
-`score 59%` · `coverage 68%` · $5m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001972529&type=10-K)
+`score 59%` · `coverage 68%` · $4m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001972529&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 100.9%, min -53.4% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.3` return on incremental invested capital -111.3% (need ≥ 15%) — JUDGMENT
 - `2.11` gross margin = -2% (need ≥ 35%) — JUDGMENT threshold
 - `5.11` diluted share count +2.2%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
-- `8.8` median daily dollar volume 14,274 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,935 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (9)**
 - `2.5` revenue CAGR 18.7% — near Mayer's band (SOURCED: Mayer)
@@ -22219,9 +22253,41 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue: not derivable from filings
 - `7.2` receivables or revenue history incomplete
 
+### EDUC — EDUCATIONAL DEVELOPMENT CORP  _(borderline)_
+
+`score 59%` · `coverage 64%` · $7m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000031667&type=10-K)
+
+**Failed (5)**
+- `2.5` revenue CAGR -37.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
+- `2.16` worst peak-to-trough revenue decline 83% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
+- `7.1` FCF ÷ net income (5y) = -88% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
+- `7.2` receivables growing +21.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
+- `8.8` median daily dollar volume 38,223 (need ≥ 50,000) — JUDGMENT threshold
+
+**Passed (8)**
+- `2.11` gross margin = 62% (need ≥ 35%) — JUDGMENT threshold
+- `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
+- `5.4` 5,400,000 due within 3 years vs 8,745,300 of cash plus 3 years of current FCF — JUDGMENT coverage test
+- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
+- `5.11` diluted share count +0.1%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
+- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
+- `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
+- `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
+
+**Unanswered (9)**
+- `2.1` fewer than 3 years of derivable ROIC
+- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
+- `2.10` FCF ÷ net income (3y): not derivable from filings
+- `2.17` EPS CAGR not derivable
+- `2.18` operating income growth ÷ revenue growth: not derivable from filings
+- `3.2` PEG needs price, positive earnings and positive EPS growth
+- `3.7` EPS growth not derivable
+- `5.1` net debt ÷ EBITDA: not derivable from filings
+- `5.5` interest coverage after a 30% revenue decline: not derivable from filings
+
 ### MTRX — MATRIX SERVICE CO  _(borderline)_
 
-`score 59%` · `coverage 64%` · $221m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866273&type=10-K)
+`score 59%` · `coverage 64%` · $223m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866273&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -25.5%, min -46.8% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22238,7 +22304,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -2.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,981,838 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,029,650 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -22253,7 +22319,7 @@ it wanted to.
 
 ### GSIT — GSI TECHNOLOGY INC  _(borderline)_
 
-`score 59%` · `coverage 64%` · $97m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001126741&type=10-K)
+`score 59%` · `coverage 64%` · $102m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001126741&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -30.1%, min -42.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22270,7 +22336,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -3.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 21% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,512,476 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,263,074 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -22285,7 +22351,7 @@ it wanted to.
 
 ### RSSS — Research Solutions, Inc.  _(borderline)_
 
-`score 59%` · `coverage 64%` · $73m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001386301&type=10-K)
+`score 59%` · `coverage 64%` · $107m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001386301&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 14.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -22302,7 +22368,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 4.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -4.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 56,238 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 58,903 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -22324,7 +22390,7 @@ it wanted to.
 - `2.11` gross margin = 6% (need ≥ 35%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -6.2x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
-- `8.8` median daily dollar volume 20,349 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 23,236 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (8)**
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -22366,7 +22432,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -1.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 18% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 162,345 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 159,444 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -22381,7 +22447,7 @@ it wanted to.
 
 ### RGP — RESOURCES CONNECTION, INC.  _(borderline)_
 
-`score 59%` · `coverage 96%` · $85m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001084765&type=10-K)
+`score 59%` · `coverage 96%` · $96m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001084765&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 14.6%, min 6.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22406,14 +22472,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 117% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -13.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,137,367 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,034,293 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### INFU — InfuSystem Holdings, Inc  _(borderline)_
 
-`score 59%` · `coverage 96%` · $287m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001337013&type=10-K)
+`score 59%` · `coverage 96%` · $296m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001337013&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 5.7%, min 2.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22438,14 +22504,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 330% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -0.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 10% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,581,680 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,633,156 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### GTIM — Good Times Restaurants Inc.  _(borderline)_
 
-`score 59%` · `coverage 96%` · $13m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000825324&type=10-K)
+`score 59%` · `coverage 96%` · $14m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000825324&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg -10.3%, min -86.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22470,14 +22536,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 151% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 50,566 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 50,850 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### KFRC — KFORCE INC  _(borderline)_
 
-`score 59%` · `coverage 96%` · $977m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000930420&type=10-K)
+`score 59%` · `coverage 96%` · $1,003m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000930420&type=10-K)
 
 **Failed (8)**
 - `2.3` return on incremental invested capital 4.5% (need ≥ 15%) — JUDGMENT
@@ -22485,7 +22551,7 @@ it wanted to.
 - `2.11` gross margin = 28% (need ≥ 35%) — JUDGMENT threshold
 - `2.17` diluted EPS CAGR 6.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.89x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 2.61 (P/E 16.0 ÷ EPS growth 6%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 2.68 (P/E 16.4 ÷ EPS growth 6%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 6.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -33.5x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 
@@ -22502,14 +22568,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 98% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -9.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,737,265 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,688,668 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### ERII — Energy Recovery, Inc.  _(borderline)_
 
-`score 59%` · `coverage 96%` · $328m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001421517&type=10-K)
+`score 59%` · `coverage 96%` · $353m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001421517&type=10-K)
 
 **Failed (8)**
 - `2.5` revenue CAGR 2.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -22541,7 +22607,7 @@ it wanted to.
 
 ### LTC — LTC PROPERTIES INC  _(borderline)_
 
-`score 59%` · `coverage 84%` · $2,374m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000887905&type=10-K)
+`score 59%` · `coverage 84%` · $2,443m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000887905&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 5.2%, min 2.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22595,7 +22661,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 203% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 653,737 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 642,244 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.11` gross margin: not derivable from filings
@@ -22619,7 +22685,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `7.1` FCF ÷ net income (5y) = 118% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 692,237 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 667,878 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (12)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -22634,38 +22700,6 @@ it wanted to.
 - `5.5` interest coverage after a 30% revenue decline: not derivable from filings
 - `5.11` share count history not derivable
 - `7.2` receivables or revenue history incomplete
-
-### VREX — Varex Imaging Corp  _(borderline)_
-
-`score 59%` · `coverage 80%` · $762m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001681622&type=10-K)
-
-**Failed (6)**
-- `2.1` ROIC avg 4.2%, min -3.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
-- `2.5` revenue CAGR 6.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
-- `2.11` gross margin = 32% (need ≥ 35%) — JUDGMENT threshold
-- `5.1` net debt ÷ EBITDA = 3.36x (need ≤ 1.50x) — JUDGMENT threshold
-- `5.5` interest coverage after a 30% revenue decline = -0.3x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
-- `5.11` diluted share count +5.5%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
-
-**Passed (11)**
-- `2.10` FCF ÷ net income (3y) = 169% (need ≥ 80%) — SOURCED: Smith
-- `2.13` goodwill + intangibles = 25% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `2.16` worst peak-to-trough revenue decline 5% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `5.4` 369,900,000 due within 3 years vs 447,500,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
-- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
-- `5.12` no preferred stock outstanding — JUDGMENT
-- `6.15` stock-based comp ÷ revenue = 1.5% (need ≤ 10.0%) — JUDGMENT threshold
-- `7.1` FCF ÷ net income (5y) = 384% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `7.2` receivables growing -6.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `7.8` goodwill + intangibles ÷ assets = 25% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,603,627 (need ≥ 50,000) — JUDGMENT threshold
-
-**Unanswered (5)**
-- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
-- `2.17` EPS CAGR not derivable
-- `2.18` operating income growth ÷ revenue growth: not derivable from filings
-- `3.2` PEG needs price, positive earnings and positive EPS growth
-- `3.7` EPS growth not derivable
 
 ### KEQU — KEWAUNEE SCIENTIFIC CORP /DE/  _(borderline)_
 
@@ -22690,7 +22724,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +2.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 64,998 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 64,226 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -22701,7 +22735,7 @@ it wanted to.
 
 ### LCUT — LIFETIME BRANDS, INC  _(borderline)_
 
-`score 59%` · `coverage 80%` · $161m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874396&type=10-K)
+`score 59%` · `coverage 80%` · $171m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874396&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 5.0%, min -7.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22733,7 +22767,7 @@ it wanted to.
 
 ### VRA — Vera Bradley, Inc.  _(borderline)_
 
-`score 59%` · `coverage 80%` · $142m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001495320&type=10-K)
+`score 59%` · `coverage 80%` · $169m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001495320&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -3.5%, min -43.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22754,7 +22788,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -6.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,340,035 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,619,104 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -22765,7 +22799,7 @@ it wanted to.
 
 ### ATEN — A10 Networks, Inc.  _(borderline)_
 
-`score 59%` · `coverage 80%` · $2,187m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001580808&type=10-K)
+`score 59%` · `coverage 80%` · $2,333m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001580808&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 68.2%, min -144.8% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22786,7 +22820,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 91% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 30,396,317 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 30,241,997 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -22797,7 +22831,7 @@ it wanted to.
 
 ### JL — J-Long Group Ltd  _(borderline)_
 
-`score 59%` · `coverage 96%` · $14m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001948436&type=10-K)
+`score 59%` · `coverage 96%` · $17m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001948436&type=10-K)
 
 **Failed (9)**
 - `2.3` return on incremental invested capital -5199.3% (need ≥ 15%) — JUDGMENT
@@ -22808,13 +22842,13 @@ it wanted to.
 - `5.5` interest coverage after a 30% revenue decline = -3291.4x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `7.1` FCF ÷ net income (5y) = 49% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +35.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,550 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,880 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (12)**
 - `2.1` ROIC avg 119.1%, min 15.8% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 0% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 31.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 0.55 (P/E 17.5 ÷ EPS growth 32%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.70 (P/E 22.3 ÷ EPS growth 32%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 31.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net cash position of 9,279,527 — JUDGMENT: net cash passes the leverage test outright
 - `5.4` 1,921,467 due within 3 years vs 10,671,354 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -22829,7 +22863,7 @@ it wanted to.
 
 ### GYRE — GYRE THERAPEUTICS, INC.  _(borderline)_
 
-`score 59%` · `coverage 76%` · $486m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001124105&type=10-K)
+`score 59%` · `coverage 76%` · $499m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001124105&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -59.8%, min -237.6% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22849,7 +22883,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 629,370 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 698,368 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -22861,7 +22895,7 @@ it wanted to.
 
 ### ZD — ZIFF DAVIS, INC.  _(borderline)_
 
-`score 59%` · `coverage 92%` · $1,634m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001084048&type=10-K)
+`score 59%` · `coverage 92%` · $1,669m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001084048&type=10-K)
 
 **Failed (9)**
 - `2.1` ROIC avg 6.2%, min 2.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22885,7 +22919,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 2.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 162% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 28,085,354 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 27,715,783 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -22893,7 +22927,7 @@ it wanted to.
 
 ### ZWS — Zurn Elkay Water Solutions Corp  _(borderline)_
 
-`score 59%` · `coverage 92%` · $7,256m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001439288&type=10-K)
+`score 59%` · `coverage 92%` · $7,603m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001439288&type=10-K)
 
 **Failed (9)**
 - `2.1` ROIC avg 9.0%, min 3.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -22917,7 +22951,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 192% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -15.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 41,006,095 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 40,245,247 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -22925,13 +22959,13 @@ it wanted to.
 
 ### PGNY — Progyny, Inc.  _(borderline)_
 
-`score 59%` · `coverage 92%` · $2,630m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551306&type=10-K)
+`score 59%` · `coverage 92%` · $2,681m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551306&type=10-K)
 
 **Failed (7)**
 - `2.5` revenue CAGR 46.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.11` gross margin = 22% (need ≥ 35%) — JUDGMENT threshold
 - `2.17` diluted EPS CAGR 9.5% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 4.45 (P/E 42.4 ÷ EPS growth 10%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 4.54 (P/E 43.2 ÷ EPS growth 10%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 9.5%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.11` diluted share count +78.6%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `6.15` stock-based comp ÷ revenue = 11.3% (need ≤ 10.0%) — JUDGMENT threshold
@@ -22957,7 +22991,7 @@ it wanted to.
 
 ### GEL — GENESIS ENERGY LP  _(borderline)_
 
-`score 59%` · `coverage 64%` · $1,094m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001022321&type=10-K)
+`score 59%` · `coverage 64%` · $1,117m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001022321&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR -1.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -22974,7 +23008,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,294,814 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,448,726 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23013,7 +23047,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 329% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 15% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 34,960,719 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 35,644,763 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
@@ -23053,7 +23087,7 @@ it wanted to.
 
 ### LTRX — LANTRONIX INC  _(borderline)_
 
-`score 58%` · `coverage 76%` · $161m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001114925&type=10-K)
+`score 58%` · `coverage 76%` · $171m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001114925&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -7.8%, min -14.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23073,7 +23107,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +0.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 26% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,388,515 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,382,742 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -23085,7 +23119,7 @@ it wanted to.
 
 ### QNST — QUINSTREET, INC  _(borderline)_
 
-`score 58%` · `coverage 76%` · $1,059m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001117297&type=10-K)
+`score 58%` · `coverage 76%` · $1,091m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001117297&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 1.4%, min -13.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23105,7 +23139,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 241% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 36% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 13,674,023 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,687,226 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -23117,7 +23151,7 @@ it wanted to.
 
 ### CRNT — CERAGON NETWORKS LTD  _(borderline)_
 
-`score 58%` · `coverage 76%` · $176m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001119769&type=10-K)
+`score 58%` · `coverage 76%` · $191m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001119769&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 0.7%, min -6.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23137,7 +23171,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +1.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 782,690 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 777,113 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -23149,7 +23183,7 @@ it wanted to.
 
 ### FIVN — Five9, Inc.  _(borderline)_
 
-`score 58%` · `coverage 76%` · $1,697m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001288847&type=10-K)
+`score 58%` · `coverage 76%` · $1,776m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001288847&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -17.8%, min -51.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23169,7 +23203,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -16.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 13% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 60,053,668 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 57,442,965 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -23181,7 +23215,7 @@ it wanted to.
 
 ### ATRC — AtriCure, Inc.  _(borderline)_
 
-`score 58%` · `coverage 76%` · $2,821m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001323885&type=10-K)
+`score 58%` · `coverage 76%` · $2,814m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001323885&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg -10.9%, min -38.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23213,7 +23247,7 @@ it wanted to.
 
 ### UPWK — UPWORK, INC  _(borderline)_
 
-`score 58%` · `coverage 76%` · $1,075m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001627475&type=10-K)
+`score 58%` · `coverage 76%` · $1,048m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001627475&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -104.9%, min -464.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23233,7 +23267,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -18.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 25,171,145 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 24,238,169 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -23245,7 +23279,7 @@ it wanted to.
 
 ### FEDU — Four Seasons Education (Cayman) Inc.  _(borderline)_
 
-`score 58%` · `coverage 76%` · $238m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001709819&type=10-K)
+`score 58%` · `coverage 76%` · $209m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001709819&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg -14.3%, min -55.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23254,7 +23288,7 @@ it wanted to.
 - `2.11` gross margin = 26% (need ≥ 35%) — JUDGMENT threshold
 - `2.16` worst peak-to-trough revenue decline 91% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
-- `8.8` median daily dollar volume 6,441 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,674 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (9)**
 - `2.3` return on incremental invested capital 19.5% (need ≥ 15%) — JUDGMENT
@@ -23277,7 +23311,7 @@ it wanted to.
 
 ### GTM — ZoomInfo Technologies Inc.  _(borderline)_
 
-`score 58%` · `coverage 76%` · $810m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001794515&type=10-K)
+`score 58%` · `coverage 76%` · $898m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001794515&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 5.8%, min 4.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23297,7 +23331,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 443% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -28.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 30% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 19,935,905 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 19,757,040 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.11` gross margin: not derivable from filings
@@ -23309,11 +23343,11 @@ it wanted to.
 
 ### BOH — BANK OF HAWAII CORP  _(borderline)_
 
-`score 58%` · `coverage 68%` · $2,576m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000046195&type=10-K)
+`score 58%` · `coverage 68%` · $2,646m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000046195&type=10-K)
 
 **Failed (5)**
 - `2.17` diluted EPS CAGR 4.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 3.72 (P/E 15.0 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.82 (P/E 15.5 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 4.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.12` preferred stock of 180,000,000 ranks ahead of common
 - `6.15` stock-based comp ÷ revenue = 13.5% (need ≤ 10.0%) — JUDGMENT threshold
@@ -23327,7 +23361,7 @@ it wanted to.
 - `5.11` diluted share count -1.3%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.1` FCF ÷ net income (5y) = 105% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 28,140,379 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 27,247,087 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23373,7 +23407,7 @@ it wanted to.
 
 ### PCOR — PROCORE TECHNOLOGIES, INC.  _(borderline)_
 
-`score 58%` · `coverage 60%` · $10,735m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001611052&type=10-K)
+`score 58%` · `coverage 60%` · $11,292m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001611052&type=10-K)
 
 **Failed (4)**
 - `2.13` goodwill + intangibles = 31% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
@@ -23389,7 +23423,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -4.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 31% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 161,117,127 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 157,902,142 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23405,7 +23439,7 @@ it wanted to.
 
 ### AIP — Arteris, Inc.  _(borderline)_
 
-`score 58%` · `coverage 60%` · $821m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001667011&type=10-K)
+`score 58%` · `coverage 60%` · $892m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001667011&type=10-K)
 
 **Failed (4)**
 - `5.5` interest coverage after a 30% revenue decline = -193.1x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
@@ -23421,7 +23455,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -1.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,474,200 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,829,921 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23453,7 +23487,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 7.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -66.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 22% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 292,334,500 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 273,792,907 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23469,7 +23503,7 @@ it wanted to.
 
 ### HSTM — HEALTHSTREAM INC  _(borderline)_
 
-`score 58%` · `coverage 88%` · $805m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001095565&type=10-K)
+`score 58%` · `coverage 88%` · $824m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001095565&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 3.7%, min 2.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23477,7 +23511,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 50% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 4.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.09x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 13.13 (P/E 52.9 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 13.43 (P/E 54.2 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 4.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 50% (need ≤ 40%) — JUDGMENT threshold
 
@@ -23501,7 +23535,7 @@ it wanted to.
 
 ### SBRA — Sabra Health Care REIT, Inc.  _(borderline)_
 
-`score 58%` · `coverage 64%` · $5,341m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001492298&type=10-K)
+`score 58%` · `coverage 64%` · $5,588m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001492298&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 14.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -23518,7 +23552,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 5609% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 45,660,171 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 45,084,155 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23533,7 +23567,7 @@ it wanted to.
 
 ### CHCT — Community Healthcare Trust Inc  _(borderline)_
 
-`score 58%` · `coverage 64%` · $409m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001631569&type=10-K)
+`score 58%` · `coverage 64%` · $423m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001631569&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 300.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -23550,7 +23584,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 7.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 325% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,613,966 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,526,588 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23582,7 +23616,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 241% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 18% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 45,421,458 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 44,601,870 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23597,7 +23631,7 @@ it wanted to.
 
 ### ABCL — AbCellera Biologics Inc.  _(borderline)_
 
-`score 58%` · `coverage 64%` · $3,165m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001703057&type=10-K)
+`score 58%` · `coverage 64%` · $3,534m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001703057&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 9.9%, min -18.5% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23629,7 +23663,7 @@ it wanted to.
 
 ### AFCG — Advanced Flower Capital Inc.  _(borderline)_
 
-`score 58%` · `coverage 64%` · $73m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001822523&type=10-K)
+`score 58%` · `coverage 64%` · $78m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001822523&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -21.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -23661,14 +23695,14 @@ it wanted to.
 
 ### ONTO — ONTO INNOVATION INC.  _(borderline)_
 
-`score 58%` · `coverage 100%` · $8,352m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000704532&type=10-K)
+`score 58%` · `coverage 100%` · $8,758m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000704532&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 6.8%, min -11.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.3` return on incremental invested capital 6.1% (need ≥ 15%) — JUDGMENT
 - `2.17` diluted EPS CAGR 9.0% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.73x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 7.67 (P/E 68.9 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 8.05 (P/E 72.3 ÷ EPS growth 9%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 9.0%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -35.1x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.11` diluted share count +11.9%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -23687,11 +23721,11 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 118% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -5.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 21% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 249,618,381 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 238,284,866 (need ≥ 50,000) — JUDGMENT threshold
 
 ### AIN — ALBANY INTERNATIONAL CORP /DE/  _(borderline)_
 
-`score 58%` · `coverage 100%` · $1,766m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000819793&type=10-K)
+`score 58%` · `coverage 100%` · $1,889m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000819793&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 12.2%, min 10.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23699,7 +23733,7 @@ it wanted to.
 - `2.5` revenue CAGR 8.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 5.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 0.04x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 3.03 (P/E 15.9 ÷ EPS growth 5%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.24 (P/E 17.0 ÷ EPS growth 5%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 5.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = 2.0x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 
@@ -23717,18 +23751,18 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 89% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +0.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,577,382 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 13,710,501 (need ≥ 50,000) — JUDGMENT threshold
 
 ### NEN — NEW ENGLAND REALTY ASSOCIATES LIMITED PARTNERSHIP  _(borderline)_
 
-`score 58%` · `coverage 60%` · $134m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000746514&type=10-K)
+`score 58%` · `coverage 60%` · $126m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000746514&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 10.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.16` worst peak-to-trough revenue decline 99% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.18` operating income growth ÷ revenue growth = 0.78x (need ≥ 1.00x) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 14.43x (need ≤ 1.50x) — JUDGMENT threshold
-- `8.8` median daily dollar volume 21,500 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,828 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (7)**
 - `2.10` FCF ÷ net income (3y) = 649% (need ≥ 80%) — SOURCED: Smith
@@ -23769,7 +23803,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 170,482 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 174,552 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23785,7 +23819,7 @@ it wanted to.
 
 ### IREN — IREN Ltd  _(borderline)_
 
-`score 58%` · `coverage 60%` · $4,224m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001878848&type=10-K)
+`score 58%` · `coverage 60%` · $4,864m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001878848&type=10-K)
 
 **Failed (5)**
 - `5.1` net debt ÷ EBITDA = 16.86x (need ≤ 1.50x) — JUDGMENT threshold
@@ -23801,7 +23835,7 @@ it wanted to.
 - `5.5` no material interest burden to stress — JUDGMENT: absence of interest expense on a tagged balance sheet is read as unlevered
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,620,373,827 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,609,664,698 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23817,7 +23851,7 @@ it wanted to.
 
 ### NCT — Intercont (Cayman) Ltd  _(borderline)_
 
-`score 58%` · `coverage 60%` · $138m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002018529&type=10-K)
+`score 58%` · `coverage 60%` · $149m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002018529&type=10-K)
 
 **Failed (5)**
 - `2.10` FCF ÷ net income (3y) = 53% (need ≥ 80%) — SOURCED: Smith
@@ -23865,7 +23899,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 52,328 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 50,752 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23897,7 +23931,7 @@ it wanted to.
 - `5.11` diluted share count -47.6%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 23% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,237,824 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,211,970 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -23913,7 +23947,7 @@ it wanted to.
 
 ### SHIM — Shimmick Corp  _(borderline)_
 
-`score 58%` · `coverage 60%` · $125m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001887944&type=10-K)
+`score 58%` · `coverage 60%` · $150m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001887944&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR -15.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -23929,7 +23963,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +2.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 3% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 288,357 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 292,000 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (10)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -23945,7 +23979,7 @@ it wanted to.
 
 ### RAIL — FreightCar America, Inc.  _(borderline)_
 
-`score 58%` · `coverage 72%` · $141m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001320854&type=10-K)
+`score 58%` · `coverage 72%` · $160m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001320854&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 19.3%, min -60.0% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23964,7 +23998,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -31.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 10% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,264,850 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,197,900 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -23977,7 +24011,7 @@ it wanted to.
 
 ### MAAS — Maase Inc.  _(borderline)_
 
-`score 58%` · `coverage 72%` · $4,059m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001750264&type=10-K)
+`score 58%` · `coverage 72%` · $4,921m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001750264&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg -203.4%, min -621.1% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -23996,7 +24030,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -24.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,376,400 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,256,546 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -24028,7 +24062,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -30.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 14% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 92,288 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 86,710 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -24041,7 +24075,7 @@ it wanted to.
 
 ### HUIZ — Huize Holding Ltd  _(borderline)_
 
-`score 58%` · `coverage 72%` · $1,027m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001778982&type=10-K)
+`score 58%` · `coverage 72%` · $1,010m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001778982&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -8.1%, min -41.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24073,7 +24107,7 @@ it wanted to.
 
 ### DH — Definitive Healthcare Corp.  _(borderline)_
 
-`score 58%` · `coverage 72%` · $129m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001861795&type=10-K)
+`score 58%` · `coverage 72%` · $154m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001861795&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -12.3%, min -55.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24092,7 +24126,7 @@ it wanted to.
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -21.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 332,005 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 350,220 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -24105,7 +24139,7 @@ it wanted to.
 
 ### LUNG — Pulmonx Corp  _(borderline)_
 
-`score 58%` · `coverage 72%` · $112m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001127537&type=10-K)
+`score 58%` · `coverage 72%` · $118m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001127537&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -45.3%, min -53.9% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24124,7 +24158,7 @@ it wanted to.
 - `5.4` 58,578,000 due within 3 years vs 70,905,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 781,750 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 886,705 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -24137,7 +24171,7 @@ it wanted to.
 
 ### CDXS — CODEXIS, INC.  _(borderline)_
 
-`score 58%` · `coverage 72%` · $111m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001200375&type=10-K)
+`score 58%` · `coverage 72%` · $115m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001200375&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -62.4%, min -98.9% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24156,7 +24190,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -23.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,201,764 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,190,070 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -24188,7 +24222,7 @@ it wanted to.
 - `5.4` 26,688,000 due within 3 years vs 293,130,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 20% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,148,704 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,422,588 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -24201,7 +24235,7 @@ it wanted to.
 
 ### FRPT — Freshpet, Inc.  _(borderline)_
 
-`score 58%` · `coverage 72%` · $3,004m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001611647&type=10-K)
+`score 58%` · `coverage 72%` · $3,108m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001611647&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -4.8%, min -9.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24220,7 +24254,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -8.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 69,514,846 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 70,088,094 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -24287,7 +24321,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -1.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 132,225 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 129,465 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -24297,7 +24331,7 @@ it wanted to.
 
 ### NAT — NORDIC AMERICAN TANKERS Ltd  _(borderline)_
 
-`score 57%` · `coverage 84%` · $1,319m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001000177&type=10-K)
+`score 57%` · `coverage 84%` · $1,376m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001000177&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 4.2%, min -13.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24313,7 +24347,7 @@ it wanted to.
 - `2.13` goodwill + intangibles = 2% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 12.1% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 4.85x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 1.10 (P/E 13.4 ÷ EPS growth 12%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.15 (P/E 13.9 ÷ EPS growth 12%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 12.1%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
@@ -24329,7 +24363,7 @@ it wanted to.
 
 ### TRNS — TRANSCAT INC  _(borderline)_
 
-`score 57%` · `coverage 96%` · $874m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000099302&type=10-K)
+`score 57%` · `coverage 96%` · $953m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000099302&type=10-K)
 
 **Failed (9)**
 - `2.1` ROIC avg 12.4%, min 7.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24337,7 +24371,7 @@ it wanted to.
 - `2.5` revenue CAGR 14.4% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.11` gross margin = 32% (need ≥ 35%) — JUDGMENT threshold
 - `2.13` goodwill + intangibles = 42% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 3.87 (P/E 64.1 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 4.22 (P/E 69.9 ÷ EPS growth 17%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` interest coverage after a 30% revenue decline = -2.9x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.11` diluted share count +2.2%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.8` goodwill + intangibles ÷ assets = 42% (need ≤ 40%) — JUDGMENT threshold
@@ -24354,14 +24388,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 133% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -2.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,908,390 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,964,502 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### MTSI — MACOM Technology Solutions Holdings, Inc.  _(borderline)_
 
-`score 57%` · `coverage 96%` · $14,967m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001493594&type=10-K)
+`score 57%` · `coverage 96%` · $16,091m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001493594&type=10-K)
 
 **Failed (9)**
 - `2.1` ROIC avg 14.7%, min 0.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24369,7 +24403,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 71% (need ≥ 80%) — SOURCED: Smith
 - `2.16` worst peak-to-trough revenue decline 28% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.18` operating income growth ÷ revenue growth = -0.49x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 7.89 (P/E 194.7 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 8.48 (P/E 209.4 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` interest coverage after a 30% revenue decline = -19.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.11` diluted share count +2.3%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.2` receivables growing +7.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
@@ -24386,14 +24420,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 119% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 20% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 375,511,797 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 376,926,893 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### BLBD — Blue Bird Corp  _(borderline)_
 
-`score 57%` · `coverage 96%` · $1,789m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001589526&type=10-K)
+`score 57%` · `coverage 96%` · $1,805m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001589526&type=10-K)
 
 **Failed (9)**
 - `2.1` ROIC avg 12.1%, min -35.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24401,7 +24435,7 @@ it wanted to.
 - `2.5` revenue CAGR 8.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.11` gross margin = 12% (need ≥ 35%) — JUDGMENT threshold
 - `2.16` worst peak-to-trough revenue decline 33% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
-- `3.2` PEG 4.19 (P/E 75.1 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 4.22 (P/E 75.8 ÷ EPS growth 18%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.5` interest coverage after a 30% revenue decline = 0.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.11` diluted share count +2.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `7.2` receivables growing +72.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
@@ -24418,14 +24452,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 132% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 30,108,578 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 29,780,624 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
 
 ### PRGS — PROGRESS SOFTWARE CORP /MA  _(borderline)_
 
-`score 57%` · `coverage 96%` · $1,633m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000876167&type=10-K)
+`score 57%` · `coverage 96%` · $1,776m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000876167&type=10-K)
 
 **Failed (9)**
 - `2.1` ROIC avg 13.8%, min 4.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24450,14 +24484,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 5.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 226% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +1.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 18,607,791 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 17,892,512 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### EVTC — EVERTEC, Inc.  _(borderline)_
 
-`score 57%` · `coverage 96%` · $1,766m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001559865&type=10-K)
+`score 57%` · `coverage 96%` · $1,928m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001559865&type=10-K)
 
 **Failed (9)**
 - `2.3` return on incremental invested capital -0.3% (need ≥ 15%) — JUDGMENT
@@ -24482,14 +24516,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 134% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,854,135 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,828,905 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### OEC — Orion S.A.  _(borderline)_
 
-`score 57%` · `coverage 96%` · $177m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001609804&type=10-K)
+`score 57%` · `coverage 96%` · $182m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001609804&type=10-K)
 
 **Failed (9)**
 - `2.1` ROIC avg 11.3%, min 5.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24507,21 +24541,21 @@ it wanted to.
 - `2.13` goodwill + intangibles = 5% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
 - `2.17` diluted EPS CAGR 79.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 2.17x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.02 (P/E 1.7 ÷ EPS growth 80%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.02 (P/E 1.8 ÷ EPS growth 80%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 79.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.11` diluted share count -0.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -28.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 5% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,436,896 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,350,348 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `5.4` maturity schedule not tagged in XBRL
 
 ### VVV — VALVOLINE INC  _(borderline)_
 
-`score 57%` · `coverage 96%` · $4,625m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001674910&type=10-K)
+`score 57%` · `coverage 96%` · $4,925m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001674910&type=10-K)
 
 **Failed (9)**
 - `2.10` FCF ÷ net income (3y) = -1% (need ≥ 80%) — SOURCED: Smith
@@ -24546,14 +24580,14 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -5.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 26% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 73,697,472 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 75,972,370 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### SPXC — SPX Technologies, Inc.  _(borderline)_
 
-`score 57%` · `coverage 96%` · $6,828m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000088205&type=10-K)
+`score 57%` · `coverage 96%` · $7,269m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000088205&type=10-K)
 
 **Failed (9)**
 - `2.1` ROIC avg 16.3%, min 3.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24578,14 +24612,14 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -3.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 91,861,805 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 91,088,839 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### RGR — STURM RUGER & CO INC  _(borderline)_
 
-`score 57%` · `coverage 84%` · $825m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000095029&type=10-K)
+`score 57%` · `coverage 84%` · $821m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000095029&type=10-K)
 
 **Failed (8)**
 - `2.3` return on incremental invested capital 12.3% (need ≥ 15%) — JUDGMENT
@@ -24607,7 +24641,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 87% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,047,132 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,124,368 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -24617,7 +24651,7 @@ it wanted to.
 
 ### CRSR — Corsair Gaming, Inc.  _(borderline)_
 
-`score 57%` · `coverage 84%` · $1,177m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001743759&type=10-K)
+`score 57%` · `coverage 84%` · $1,341m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001743759&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 6.6%, min -5.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24639,7 +24673,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 226% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 39% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 15,229,500 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 15,202,726 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -24649,7 +24683,7 @@ it wanted to.
 
 ### ACDC — ProFrac Holding Corp.  _(borderline)_
 
-`score 57%` · `coverage 84%` · $501m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001881487&type=10-K)
+`score 57%` · `coverage 84%` · $588m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001881487&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 2.4%, min -16.8% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24671,7 +24705,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 147% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -44.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 15% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 6,214,790 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 6,216,112 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.17` EPS CAGR not derivable
@@ -24681,7 +24715,7 @@ it wanted to.
 
 ### IRT — INDEPENDENCE REALTY TRUST, INC.  _(borderline)_
 
-`score 57%` · `coverage 72%` · $3,422m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001466085&type=10-K)
+`score 57%` · `coverage 72%` · $3,524m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001466085&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 46.1% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -24700,7 +24734,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 348% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 45,999,667 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 46,093,549 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -24713,7 +24747,7 @@ it wanted to.
 
 ### ETD — ETHAN ALLEN INTERIORS INC  _(borderline)_
 
-`score 57%` · `coverage 96%` · $381m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896156&type=10-K)
+`score 57%` · `coverage 96%` · $378m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896156&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 21.5%, min 3.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24721,7 +24755,7 @@ it wanted to.
 - `2.10` FCF ÷ net income (3y) = 78% (need ≥ 80%) — SOURCED: Smith
 - `2.16` worst peak-to-trough revenue decline 26% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 1.7% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 3.54 (P/E 6.0 ÷ EPS growth 2%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.51 (P/E 5.9 ÷ EPS growth 2%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 1.7%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -199.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 
@@ -24738,21 +24772,21 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 108% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -27.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 10,497,779 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 10,783,365 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
 
 ### ELS — EQUITY LIFESTYLE PROPERTIES INC  _(borderline)_
 
-`score 57%` · `coverage 84%` · $11,880m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000895417&type=10-K)
+`score 57%` · `coverage 84%` · $12,375m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000895417&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 4.8%, min 4.4% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.5` revenue CAGR 10.0% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.16` worst peak-to-trough revenue decline 98% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 10.4% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 3.47 (P/E 36.0 ÷ EPS growth 10%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.61 (P/E 37.5 ÷ EPS growth 10%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 10.4%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 6.25x (need ≤ 1.50x) — JUDGMENT threshold
 
@@ -24767,7 +24801,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 137% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 96,421,424 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 98,645,033 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (4)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -24777,7 +24811,7 @@ it wanted to.
 
 ### ACCO — ACCO BRANDS Corp  _(borderline)_
 
-`score 57%` · `coverage 80%` · $498m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000712034&type=10-K)
+`score 57%` · `coverage 80%` · $515m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000712034&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 4.8%, min 1.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24798,7 +24832,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 272% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -9.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 3,088,490 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 3,144,771 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -24809,7 +24843,7 @@ it wanted to.
 
 ### MRDN — Meridian Holdings Inc./NV  _(borderline)_
 
-`score 57%` · `coverage 80%` · $50m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001437925&type=10-K)
+`score 57%` · `coverage 80%` · $56m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001437925&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 10.1%, min 1.5% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24830,7 +24864,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 347% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -156.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 609,063 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 584,355 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -24841,7 +24875,7 @@ it wanted to.
 
 ### FBNC — FIRST BANCORP /NC/  _(borderline)_
 
-`score 57%` · `coverage 72%` · $2,515m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000811589&type=10-K)
+`score 57%` · `coverage 72%` · $2,599m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000811589&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 13.8% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -24860,7 +24894,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 111% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,275,554 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,116,064 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -24873,7 +24907,7 @@ it wanted to.
 
 ### WD — Walker & Dunlop, Inc.  _(borderline)_
 
-`score 57%` · `coverage 72%` · $1,365m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001497770&type=10-K)
+`score 57%` · `coverage 72%` · $1,531m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001497770&type=10-K)
 
 **Failed (6)**
 - `2.16` worst peak-to-trough revenue decline 89% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
@@ -24892,7 +24926,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.1` FCF ÷ net income (5y) = 140% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 25% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 17,456,922 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 17,558,313 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -24905,13 +24939,13 @@ it wanted to.
 
 ### ALLY — Ally Financial Inc.  _(borderline)_
 
-`score 57%` · `coverage 72%` · $10,897m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040729&type=10-K)
+`score 57%` · `coverage 72%` · $11,626m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040729&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 8.7% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.16` worst peak-to-trough revenue decline 86% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 2.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 3.90 (P/E 11.4 ÷ EPS growth 3%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 4.17 (P/E 12.1 ÷ EPS growth 3%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 2.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.12` preferred stock of 2,324,000,000 ranks ahead of common
 
@@ -24924,7 +24958,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 7.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 265% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 141,402,016 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 138,998,283 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (7)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -24935,9 +24969,41 @@ it wanted to.
 - `5.5` interest coverage after a 30% revenue decline: not derivable from filings
 - `7.2` receivables or revenue history incomplete
 
+### ALCO — ALICO, INC.  _(borderline)_
+
+`score 57%` · `coverage 68%` · $280m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000003545&type=10-K)
+
+**Failed (7)**
+- `2.1` ROIC avg -21.0%, min -97.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
+- `2.5` revenue CAGR -26.5% — outside 15–35% (SOURCED: Mayer's 20–25%)
+- `2.11` gross margin = -73% (need ≥ 35%) — JUDGMENT threshold
+- `2.16` worst peak-to-trough revenue decline 74% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
+- `5.5` interest coverage after a 30% revenue decline = -35.6x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
+- `5.10` capex exceeds operating cash over 3 years — growth needs outside money, Cassel's principal micro-cap risk — JUDGMENT
+- `7.2` receivables growing +72.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
+
+**Passed (7)**
+- `2.13` goodwill + intangibles = 1% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
+- `5.4` 3,200,000 due within 3 years vs 82,254,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
+- `5.11` diluted share count +0.4%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
+- `5.12` no preferred stock outstanding — JUDGMENT
+- `6.15` stock-based comp ÷ revenue = 1.7% (need ≤ 10.0%) — JUDGMENT threshold
+- `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
+- `8.8` median daily dollar volume 745,357 (need ≥ 50,000) — JUDGMENT threshold
+
+**Unanswered (8)**
+- `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
+- `2.10` FCF ÷ net income (3y): not derivable from filings
+- `2.17` EPS CAGR not derivable
+- `2.18` operating income growth ÷ revenue growth: not derivable from filings
+- `3.2` PEG needs price, positive earnings and positive EPS growth
+- `3.7` EPS growth not derivable
+- `5.1` net debt ÷ EBITDA: not derivable from filings
+- `7.1` FCF ÷ net income (5y): not derivable from filings
+
 ### LE — LANDS' END, INC.  _(borderline)_
 
-`score 57%` · `coverage 68%` · $247m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000799288&type=10-K)
+`score 57%` · `coverage 68%` · $268m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000799288&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg 2.5%, min -12.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -24955,7 +25021,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -2.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 34% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,848,808 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,785,878 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -24969,7 +25035,7 @@ it wanted to.
 
 ### GH — Guardant Health, Inc.  _(borderline)_
 
-`score 57%` · `coverage 68%` · $19,729m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001576280&type=10-K)
+`score 57%` · `coverage 68%` · $21,110m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001576280&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -256.8%, min -644.8% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25001,14 +25067,14 @@ it wanted to.
 
 ### ZJK — ZJK Industrial Co., Ltd.  _(borderline)_
 
-`score 57%` · `coverage 68%` · $57m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001941506&type=10-K)
+`score 57%` · `coverage 68%` · $58m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001941506&type=10-K)
 
 **Failed (5)**
 - `2.3` return on incremental invested capital -67.2% (need ≥ 15%) — JUDGMENT
 - `2.10` FCF ÷ net income (3y) = 33% (need ≥ 80%) — SOURCED: Smith
 - `2.18` operating income growth ÷ revenue growth = 0.01x (need ≥ 1.00x) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 33% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
-- `8.8` median daily dollar volume 17,945 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 18,656 (need ≥ 50,000) — JUDGMENT threshold
 
 **Passed (9)**
 - `2.11` gross margin = 38% (need ≥ 35%) — JUDGMENT threshold
@@ -25051,7 +25117,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -41.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 222,444 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 227,925 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -25065,7 +25131,7 @@ it wanted to.
 
 ### FOSL — Fossil Group, Inc.  _(borderline)_
 
-`score 57%` · `coverage 68%` · $431m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000883569&type=10-K)
+`score 57%` · `coverage 68%` · $515m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000883569&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg -14.9%, min -56.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25083,7 +25149,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -9.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,353,635 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,585,781 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -25097,7 +25163,7 @@ it wanted to.
 
 ### HAIN — HAIN CELESTIAL GROUP INC  _(borderline)_
 
-`score 57%` · `coverage 68%` · $9m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000910406&type=10-K)
+`score 57%` · `coverage 68%` · $10m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000910406&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg -3.8%, min -25.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25115,7 +25181,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +4.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 330,484 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 320,268 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -25129,7 +25195,7 @@ it wanted to.
 
 ### PRTS — CarParts.com, Inc.  _(borderline)_
 
-`score 57%` · `coverage 68%` · $59m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001378950&type=10-K)
+`score 57%` · `coverage 68%` · $57m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001378950&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -23.9%, min -93.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25161,7 +25227,7 @@ it wanted to.
 
 ### AROC — Archrock, Inc.  _(borderline)_
 
-`score 57%` · `coverage 68%` · $4,449m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001389050&type=10-K)
+`score 57%` · `coverage 68%` · $4,745m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001389050&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 4.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -25193,7 +25259,7 @@ it wanted to.
 
 ### VISN — Vistance Networks, Inc.  _(borderline)_
 
-`score 57%` · `coverage 68%` · $778m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001517228&type=10-K)
+`score 57%` · `coverage 68%` · $831m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001517228&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -4.8%, min -12.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25211,7 +25277,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 2.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -5.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 20% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 30,040,751 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 30,257,600 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -25225,7 +25291,7 @@ it wanted to.
 
 ### LIVN — LivaNova PLC  _(borderline)_
 
-`score 57%` · `coverage 68%` · $4,998m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001639691&type=10-K)
+`score 57%` · `coverage 68%` · $5,238m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001639691&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -6.0%, min -15.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25257,7 +25323,7 @@ it wanted to.
 
 ### SPRU — SPRUCE POWER HOLDING CORP  _(borderline)_
 
-`score 57%` · `coverage 68%` · $18m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001772720&type=10-K)
+`score 57%` · `coverage 68%` · $19m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001772720&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -5.3%, min -7.3% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25275,7 +25341,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -54.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 87,438 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 89,091 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -25289,7 +25355,7 @@ it wanted to.
 
 ### HSAI — Hesai Group  _(borderline)_
 
-`score 57%` · `coverage 68%` · $1,847m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001861737&type=10-K)
+`score 57%` · `coverage 68%` · $2,060m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001861737&type=10-K)
 
 **Failed (5)**
 - `2.1` ROIC avg -16.6%, min -40.3% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25307,7 +25373,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing +1.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 22,390,740 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 22,063,329 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -25321,7 +25387,7 @@ it wanted to.
 
 ### BJRI — BJs RESTAURANTS INC  _(borderline)_
 
-`score 57%` · `coverage 92%` · $1,259m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001013488&type=10-K)
+`score 57%` · `coverage 92%` · $1,385m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001013488&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 4.2%, min -18.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25345,7 +25411,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 143% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -8.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 29,673,534 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 29,426,137 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
@@ -25353,13 +25419,13 @@ it wanted to.
 
 ### CORT — CORCEPT THERAPEUTICS INC  _(borderline)_
 
-`score 57%` · `coverage 92%` · $6,963m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001088856&type=10-K)
+`score 57%` · `coverage 92%` · $7,265m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001088856&type=10-K)
 
 **Failed (8)**
 - `2.5` revenue CAGR 10.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 3.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = -0.53x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 18.09 (P/E 65.6 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 18.87 (P/E 68.4 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 3.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -20.9x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `6.15` stock-based comp ÷ revenue = 10.1% (need ≤ 10.0%) — JUDGMENT threshold
@@ -25377,7 +25443,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.1` FCF ÷ net income (5y) = 134% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 95,206,604 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 94,460,300 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -25385,7 +25451,7 @@ it wanted to.
 
 ### FLXS — FLEXSTEEL INDUSTRIES INC  _(borderline)_
 
-`score 56%` · `coverage 80%` · $284m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000037472&type=10-K)
+`score 56%` · `coverage 80%` · $283m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000037472&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 4.2%, min -13.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25417,7 +25483,7 @@ it wanted to.
 
 ### OMCL — OMNICELL, INC.  _(borderline)_
 
-`score 56%` · `coverage 80%` · $1,495m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000926326&type=10-K)
+`score 56%` · `coverage 80%` · $1,636m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000926326&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 5.3%, min -4.2% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25438,7 +25504,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 424% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -6.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 20,090,825 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 19,952,710 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -25449,7 +25515,7 @@ it wanted to.
 
 ### SLAB — SILICON LABORATORIES INC.  _(borderline)_
 
-`score 56%` · `coverage 80%` · $7,352m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001038074&type=10-K)
+`score 56%` · `coverage 80%` · $7,389m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001038074&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg -86.5%, min -328.3% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25470,7 +25536,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -33.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 34% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 67,573,693 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 67,785,866 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.17` EPS CAGR not derivable
@@ -25481,13 +25547,13 @@ it wanted to.
 
 ### HTO — H2O AMERICA  _(borderline)_
 
-`score 56%` · `coverage 92%` · $2,774m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000766829&type=10-K)
+`score 56%` · `coverage 92%` · $2,882m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000766829&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 3.9%, min 1.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.5` revenue CAGR 7.3% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 7.8% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 4.20 (P/E 32.6 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 4.36 (P/E 33.9 ÷ EPS growth 8%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 7.8%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 6.60x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.11` diluted share count +8.2%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -25513,7 +25579,7 @@ it wanted to.
 
 ### SOTK — SONO TEK CORP  _(borderline)_
 
-`score 56%` · `coverage 92%` · $62m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000806172&type=10-K)
+`score 56%` · `coverage 92%` · $69m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000806172&type=10-K)
 
 **Failed (9)**
 - `2.3` return on incremental invested capital -11.8% (need ≥ 15%) — JUDGMENT
@@ -25537,7 +25603,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 3.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 285,120 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 277,070 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -25545,7 +25611,7 @@ it wanted to.
 
 ### CODA — Coda Octopus Group, Inc.  _(borderline)_
 
-`score 56%` · `coverage 92%` · $85m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001334325&type=10-K)
+`score 56%` · `coverage 92%` · $93m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001334325&type=10-K)
 
 **Failed (7)**
 - `2.3` return on incremental invested capital 0.7% (need ≥ 15%) — JUDGMENT
@@ -25577,7 +25643,7 @@ it wanted to.
 
 ### ULH — UNIVERSAL LOGISTICS HOLDINGS, INC.  _(borderline)_
 
-`score 56%` · `coverage 92%` · $736m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001308208&type=10-K)
+`score 56%` · `coverage 92%` · $752m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001308208&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 13.3%, min 7.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25593,7 +25659,7 @@ it wanted to.
 - `2.16` worst peak-to-trough revenue decline 18% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
 - `2.17` diluted EPS CAGR 25.6% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
 - `2.18` operating income growth ÷ revenue growth = 3.58x (need ≥ 1.00x) — JUDGMENT threshold
-- `3.2` PEG 0.31 (P/E 7.9 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 0.32 (P/E 8.1 ÷ EPS growth 26%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 25.6%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
 - `5.11` diluted share count -1.5%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -25601,7 +25667,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.0% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -11.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 16% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 834,926 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 905,141 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (2)**
 - `2.11` gross margin: not derivable from filings
@@ -25609,7 +25675,7 @@ it wanted to.
 
 ### ORN — Orion Group Holdings Inc  _(borderline)_
 
-`score 56%` · `coverage 68%` · $276m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001402829&type=10-K)
+`score 56%` · `coverage 68%` · $272m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001402829&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 0.7%, min -4.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25627,7 +25693,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 0.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 4,122,690 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 4,050,144 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -25641,7 +25707,7 @@ it wanted to.
 
 ### XHR — Xenia Hotels & Resorts, Inc.  _(borderline)_
 
-`score 56%` · `coverage 68%` · $1,984m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001616000&type=10-K)
+`score 56%` · `coverage 68%` · $2,012m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001616000&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 0.2%, min -8.7% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25659,7 +25725,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 1.3% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 14,798,477 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 14,878,230 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -25673,7 +25739,7 @@ it wanted to.
 
 ### CCCC — C4 Therapeutics, Inc.  _(borderline)_
 
-`score 56%` · `coverage 68%` · $326m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001662579&type=10-K)
+`score 56%` · `coverage 68%` · $465m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001662579&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -45.5%, min -67.5% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25691,7 +25757,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `7.2` receivables growing -10.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,075,340 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,058,945 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -25705,7 +25771,7 @@ it wanted to.
 
 ### EVCM — EverCommerce Inc.  _(borderline)_
 
-`score 56%` · `coverage 68%` · $1,129m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001853145&type=10-K)
+`score 56%` · `coverage 68%` · $1,138m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001853145&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -13.2%, min -44.3% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25723,7 +25789,7 @@ it wanted to.
 - `5.12` no preferred stock outstanding — JUDGMENT
 - `6.15` stock-based comp ÷ revenue = 4.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -25.0%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,211,213 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,138,955 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -25737,12 +25803,12 @@ it wanted to.
 
 ### CXW — CoreCivic, Inc.  _(borderline)_
 
-`score 56%` · `coverage 80%` · $2,589m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001070985&type=10-K)
+`score 56%` · `coverage 80%` · $2,621m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001070985&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR -0.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.17` diluted EPS CAGR 9.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 3.88 (P/E 38.3 ÷ EPS growth 10%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.93 (P/E 38.8 ÷ EPS growth 10%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 9.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `5.1` net debt ÷ EBITDA = 2.33x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.4` 616,519,000 due within 3 years vs 599,943,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
@@ -25758,7 +25824,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 204% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +0.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 56,915,694 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 57,193,702 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (5)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -25784,7 +25850,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 824,584 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 862,270 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -25801,7 +25867,7 @@ it wanted to.
 
 ### IPSC — Century Therapeutics, Inc.  _(borderline)_
 
-`score 56%` · `coverage 56%` · $212m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001850119&type=10-K)
+`score 56%` · `coverage 56%` · $300m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001850119&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 8.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -25816,7 +25882,7 @@ it wanted to.
 - `5.4` 13,148,000 due within 3 years vs 189,292,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.8` goodwill + intangibles ÷ assets = 10% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,066,527 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,054,745 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (11)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -25833,7 +25899,7 @@ it wanted to.
 
 ### STAG — STAG Industrial, Inc.  _(borderline)_
 
-`score 56%` · `coverage 68%` · $6,938m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001479094&type=10-K)
+`score 56%` · `coverage 68%` · $7,266m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001479094&type=10-K)
 
 **Failed (5)**
 - `2.5` revenue CAGR 13.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -25851,7 +25917,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.6% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 202% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 51,423,592 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 50,449,516 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (8)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -25865,7 +25931,7 @@ it wanted to.
 
 ### DSGR — Distribution Solutions Group, Inc.  _(borderline)_
 
-`score 56%` · `coverage 88%` · $1,621m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000703604&type=10-K)
+`score 56%` · `coverage 88%` · $1,625m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000703604&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 6.3%, min 2.5% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25888,7 +25954,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 543% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing +1.5%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 39% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,153,455 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,031,620 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.17` EPS CAGR not derivable
@@ -25897,14 +25963,14 @@ it wanted to.
 
 ### DGII — DIGI INTERNATIONAL INC  _(borderline)_
 
-`score 56%` · `coverage 100%` · $1,945m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000854775&type=10-K)
+`score 56%` · `coverage 100%` · $2,122m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000854775&type=10-K)
 
 **Failed (9)**
 - `2.1` ROIC avg 5.0%, min 1.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
 - `2.3` return on incremental invested capital 8.8% (need ≥ 15%) — JUDGMENT
 - `2.5` revenue CAGR 11.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.13` goodwill + intangibles = 75% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
-- `3.2` PEG 3.44 (P/E 86.4 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 3.75 (P/E 94.3 ÷ EPS growth 25%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `5.1` net debt ÷ EBITDA = 1.69x (need ≤ 1.50x) — JUDGMENT threshold
 - `5.5` interest coverage after a 30% revenue decline = -1.7x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
 - `5.11` diluted share count +5.3%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
@@ -25923,11 +25989,41 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.1% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 279% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -3.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 25,314,689 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 26,095,372 (need ≥ 50,000) — JUDGMENT threshold
+
+### JBI — Janus International Group, Inc.  _(borderline)_
+
+`score 56%` · `coverage 100%` · $516m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001839839&type=10-K)
+
+**Failed (9)**
+- `2.1` ROIC avg 14.1%, min 10.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
+- `2.13` goodwill + intangibles = 47% of assets (need ≤ 30%) — JUDGMENT proxy for acquisitive growth
+- `2.17` diluted EPS CAGR 2.3% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
+- `3.2` PEG 1.66 (P/E 3.8 ÷ EPS growth 2%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.7` EPS growth alone delivers 2.3%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
+- `5.1` net debt ÷ EBITDA = 1.80x (need ≤ 1.50x) — JUDGMENT threshold
+- `5.5` interest coverage after a 30% revenue decline = 1.8x (need ≥ 3.0x) — JUDGMENT: both the 30% shock and the 3x floor are my choices
+- `5.11` diluted share count +22.2%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
+- `7.8` goodwill + intangibles ÷ assets = 47% (need ≤ 40%) — JUDGMENT threshold
+
+**Passed (13)**
+- `2.3` return on incremental invested capital 50.9% (need ≥ 15%) — JUDGMENT
+- `2.5` revenue CAGR 24.8% — in Mayer's band (SOURCED: Mayer)
+- `2.10` FCF ÷ net income (3y) = 115% (need ≥ 80%) — SOURCED: Smith
+- `2.11` gross margin = 42% (need ≥ 35%) — JUDGMENT threshold
+- `2.16` worst peak-to-trough revenue decline 0% over available history (need ≤ 25%) — JUDGMENT; large declines suggest Lynch's cyclical, not a fast grower
+- `2.18` operating income growth ÷ revenue growth = 1.51x (need ≥ 1.00x) — JUDGMENT threshold
+- `5.4` 20,100,000 due within 3 years vs 666,400,000 of cash plus 3 years of current FCF — JUDGMENT coverage test
+- `5.10` operating cash covers capex over 3 years — JUDGMENT: cumulative FCF above zero is my operationalization of Cassel's self-funding test
+- `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
+- `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
+- `7.1` FCF ÷ net income (5y) = 130% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
+- `7.2` receivables growing -16.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,411,385 (need ≥ 50,000) — JUDGMENT threshold
 
 ### AD — ARRAY DIGITAL INFRASTRUCTURE, INC.  _(borderline)_
 
-`score 56%` · `coverage 88%` · $1,447m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000821130&type=10-K)
+`score 56%` · `coverage 88%` · $1,517m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000821130&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 1.7%, min -2.0% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -25982,7 +26078,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 2% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 2,277,796 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 2,292,238 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
@@ -25991,7 +26087,7 @@ it wanted to.
 
 ### FORR — FORRESTER RESEARCH, INC.  _(borderline)_
 
-`score 56%` · `coverage 88%` · $157m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001023313&type=10-K)
+`score 56%` · `coverage 88%` · $166m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001023313&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 5.5%, min -10.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26014,7 +26110,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 3.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 442% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -16.2%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
-- `8.8` median daily dollar volume 1,099,542 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 1,095,984 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (3)**
 - `2.18` operating income growth ÷ revenue growth: not derivable from filings
@@ -26023,7 +26119,7 @@ it wanted to.
 
 ### KRMD — KORU Medical Systems, Inc.  _(borderline)_
 
-`score 56%` · `coverage 76%` · $138m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000704440&type=10-K)
+`score 56%` · `coverage 76%` · $157m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000704440&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -42.8%, min -62.8% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26055,7 +26151,7 @@ it wanted to.
 
 ### CRVL — CORVEL CORP  _(borderline)_
 
-`score 56%` · `coverage 76%` · $4,445m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874866&type=10-K)
+`score 56%` · `coverage 76%` · $4,706m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874866&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 12.9% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -26075,7 +26171,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 95% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -4.9%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 7% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 12,239,832 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 12,956,215 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -26087,7 +26183,7 @@ it wanted to.
 
 ### PEN — Penumbra Inc  _(borderline)_
 
-`score 56%` · `coverage 76%` · $12,578m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001321732&type=10-K)
+`score 56%` · `coverage 76%` · $12,714m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001321732&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg 2.3%, min -4.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26107,7 +26203,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 4.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -15.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 100,805,851 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 99,784,251 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.17` EPS CAGR not derivable
@@ -26119,7 +26215,7 @@ it wanted to.
 
 ### CLAR — Clarus Corp  _(borderline)_
 
-`score 56%` · `coverage 76%` · $182m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000913277&type=10-K)
+`score 56%` · `coverage 76%` · $172m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000913277&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -3.8%, min -15.4% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26139,7 +26235,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 1.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -21.4%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 12% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 461,807 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 474,918 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -26151,7 +26247,7 @@ it wanted to.
 
 ### IZEA — IZEA Worldwide, Inc.  _(borderline)_
 
-`score 56%` · `coverage 76%` · $40m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001495231&type=10-K)
+`score 56%` · `coverage 76%` · $44m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001495231&type=10-K)
 
 **Failed (6)**
 - `2.1` ROIC avg -72.9%, min -132.8% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26171,7 +26267,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 6.5% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -28.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 0% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 98,988 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 101,100 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.10` FCF ÷ net income (3y): not derivable from filings
@@ -26183,7 +26279,7 @@ it wanted to.
 
 ### MEC — Mayville Engineering Company, Inc.  _(borderline)_
 
-`score 56%` · `coverage 76%` · $297m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001766368&type=10-K)
+`score 56%` · `coverage 76%` · $320m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001766368&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 2.6%, min -2.9% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26203,7 +26299,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 399% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -21.6%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 32% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,845,644 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 8,520,120 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.17` EPS CAGR not derivable
@@ -26232,7 +26328,7 @@ it wanted to.
 - `5.11` diluted share count -38.7%/yr over 5 years (need ≤ +2%) — JUDGMENT threshold on Fisher #13
 - `6.15` stock-based comp ÷ revenue = 5.2% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 11% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 111,077 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 95,110 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -26247,7 +26343,7 @@ it wanted to.
 
 ### GRPN — Groupon, Inc.  _(borderline)_
 
-`score 56%` · `coverage 64%` · $394m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001490281&type=10-K)
+`score 56%` · `coverage 64%` · $435m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001490281&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR -28.6% — outside 15–35% (SOURCED: Mayer's 20–25%)
@@ -26264,7 +26360,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 2.8% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 30% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 19,096,049 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 18,863,211 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -26279,7 +26375,7 @@ it wanted to.
 
 ### BL — BLACKLINE, INC.  _(borderline)_
 
-`score 56%` · `coverage 64%` · $1,412m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001666134&type=10-K)
+`score 56%` · `coverage 64%` · $1,649m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001666134&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -31.3%, min -50.4% over 3y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26296,7 +26392,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -6.3%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 28% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 27,425,640 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 27,240,564 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -26311,7 +26407,7 @@ it wanted to.
 
 ### GDYN — GRID DYNAMICS HOLDINGS, INC.  _(borderline)_
 
-`score 56%` · `coverage 64%` · $1,017m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001743725&type=10-K)
+`score 56%` · `coverage 64%` · $1,159m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001743725&type=10-K)
 
 **Failed (4)**
 - `2.1` ROIC avg -7.6%, min -15.5% over 4y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26328,7 +26424,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `7.2` receivables growing -19.8%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 17% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 8,997,080 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 9,203,229 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (9)**
 - `2.3` ROIIC not derivable (capital did not grow, or gaps in data)
@@ -26343,7 +26439,7 @@ it wanted to.
 
 ### PUMP — ProPetro Holding Corp.  _(borderline)_
 
-`score 55%` · `coverage 76%` · $780m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001680247&type=10-K)
+`score 55%` · `coverage 76%` · $806m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001680247&type=10-K)
 
 **Failed (7)**
 - `2.1` ROIC avg 2.9%, min -11.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26363,7 +26459,7 @@ it wanted to.
 - `6.15` stock-based comp ÷ revenue = 0.9% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.2` receivables growing -12.1%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 6% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 37,766,264 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 37,503,433 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.11` gross margin: not derivable from filings
@@ -26375,7 +26471,7 @@ it wanted to.
 
 ### MSA — MSA Safety Inc  _(borderline)_
 
-`score 55%` · `coverage 96%` · $6,550m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000066570&type=10-K)
+`score 55%` · `coverage 96%` · $6,883m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000066570&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 10.2%, min 1.6% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26400,14 +26496,14 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 116% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -6.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 38% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 41,508,334 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 41,800,193 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
 
 ### AEIS — ADVANCED ENERGY INDUSTRIES INC  _(borderline)_
 
-`score 55%` · `coverage 96%` · $7,699m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000927003&type=10-K)
+`score 55%` · `coverage 96%` · $8,380m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000927003&type=10-K)
 
 **Failed (8)**
 - `2.1` ROIC avg 13.4%, min 6.1% over 5y (need avg ≥ 15% and min ≥ 10%) — JUDGMENT threshold
@@ -26432,7 +26528,7 @@ it wanted to.
 - `7.1` FCF ÷ net income (5y) = 86% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 - `7.2` receivables growing -12.7%/yr faster than revenue (need ≤ +5pp) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 19% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 148,377,119 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 147,170,103 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (1)**
 - `3.2` PEG needs price, positive earnings and positive EPS growth
@@ -26459,7 +26555,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 1.4% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 4% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 11,498,331 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 11,329,713 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.11` gross margin: not derivable from filings
@@ -26471,13 +26567,13 @@ it wanted to.
 
 ### EIG — Employers Holdings, Inc.  _(borderline)_
 
-`score 55%` · `coverage 76%` · $822m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001379041&type=10-K)
+`score 55%` · `coverage 76%` · $817m · [filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001379041&type=10-K)
 
 **Failed (6)**
 - `2.5` revenue CAGR 6.2% — outside 15–35% (SOURCED: Mayer's 20–25%)
 - `2.10` FCF ÷ net income (3y) = 56% (need ≥ 80%) — SOURCED: Smith
 - `2.17` diluted EPS CAGR 3.9% (need ≥ 12%) — growth that survives dilution — JUDGMENT threshold
-- `3.2` PEG 1.77 (P/E 7.0 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
+- `3.2` PEG 1.76 (P/E 6.9 ÷ EPS growth 4%); need ≤ 1.5 — SOURCED: Mayer's 'not much above 1'
 - `3.7` EPS growth alone delivers 3.9%/yr with no multiple expansion (need ≥ 12%) — JUDGMENT threshold
 - `7.1` FCF ÷ net income (5y) = 56% (need ≥ 70%) — JUDGMENT threshold; persistent shortfall means reported profit is not turning into cash
 
@@ -26491,7 +26587,7 @@ it wanted to.
 - `5.12` no preferred stock reported — JUDGMENT: absence on a tagged balance sheet is read as none outstanding
 - `6.15` stock-based comp ÷ revenue = 0.7% (need ≤ 10.0%) — JUDGMENT threshold
 - `7.8` goodwill + intangibles ÷ assets = 1% (need ≤ 40%) — JUDGMENT threshold
-- `8.8` median daily dollar volume 7,608,319 (need ≥ 50,000) — JUDGMENT threshold
+- `8.8` median daily dollar volume 7,588,230 (need ≥ 50,000) — JUDGMENT threshold
 
 **Unanswered (6)**
 - `2.1` fewer than 3 years of derivable ROIC
@@ -26542,7 +26638,7 @@ it wanted to.
 | ACLS | worth reading | 93% | 92% | ROIC avg 261.0%, min 9.6% over 4y (need avg ≥ 15% and min ≥ 10%) |
 | INMD | worth reading | 93% | 92% | diluted share count +19.7%/yr over 5 years (need ≤ +2%) |
 | BKE | worth reading | 93% | 88% | revenue CAGR 11.8% |
-| MANH | worth reading | 92% | 84% | PEG 2.89 (P/E 79.9 ÷ EPS growth 28%); need ≤ 1.5 |
+| MANH | worth reading | 92% | 84% | PEG 3.01 (P/E 83.3 ÷ EPS growth 28%); need ≤ 1.5 |
 | ALX | worth reading | 92% | 76% | revenue CAGR 4.1% |
 | UVE | worth reading | 92% | 76% | revenue CAGR 9.1% |
 | WING | worth reading | 92% | 100% | net debt ÷ EBITDA = 7.08x (need ≤ 1.50x) |
@@ -26554,7 +26650,7 @@ it wanted to.
 | NSSC | worth reading | 92% | 96% | FCF ÷ net income (3y) = 75% (need ≥ 80%) |
 | PCTY | worth reading | 92% | 96% | stock-based comp ÷ revenue = 11.4% (need ≤ 10.0%) |
 | IOSP | worth reading | 92% | 96% | ROIC avg 10.9%, min 2.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
-| FIX | worth reading | 92% | 92% | PEG 3.74 (P/E 112.8 ÷ EPS growth 30%); need ≤ 1.5 |
+| FIX | worth reading | 92% | 92% | PEG 4.05 (P/E 122.1 ÷ EPS growth 30%); need ≤ 1.5 |
 | CMRE | worth reading | 92% | 76% | ROIC avg 8.2%, min 1.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | CAAS | insufficient data | 92% | 36% | — |
 | XZO | insufficient data | 92% | 36% | — |
@@ -26601,7 +26697,6 @@ it wanted to.
 | BGC | worth reading | 87% | 64% | revenue CAGR -1.7% |
 | BRBR | worth reading | 87% | 92% | net debt ÷ EBITDA = 2.66x (need ≤ 1.50x) |
 | CELH | worth reading | 87% | 92% | revenue CAGR 116.0% |
-| FCFS | worth reading | 87% | 76% | revenue CAGR 8.7% |
 | SXC | worth reading | 87% | 88% | ROIC avg 5.1%, min -9.6% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | APOG | worth reading | 87% | 100% | ROIC avg 12.0%, min 2.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | LWAY | worth reading | 87% | 100% | ROIC avg 14.7%, min 2.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -26614,7 +26709,7 @@ it wanted to.
 | NRP | worth reading | 86% | 64% | revenue CAGR 13.4% |
 | AGYS | worth reading | 86% | 76% | diluted share count +3.7%/yr over 5 years (need ≤ +2%) |
 | INVX | worth reading | 86% | 76% | ROIC avg 11.8%, min -13.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
-| QLYS | worth reading | 86% | 88% | PEG 1.99 (P/E 42.8 ÷ EPS growth 22%); need ≤ 1.5 |
+| QLYS | worth reading | 86% | 88% | PEG 2.21 (P/E 47.5 ÷ EPS growth 22%); need ≤ 1.5 |
 | CIX | worth reading | 86% | 96% | revenue CAGR 12.1% |
 | CRAI | worth reading | 86% | 84% | revenue CAGR 7.1% |
 | MPTI | worth reading | 86% | 84% | FCF ÷ net income (3y) = 76% (need ≥ 80%) |
@@ -26623,7 +26718,7 @@ it wanted to.
 | UE | worth reading | 85% | 76% | revenue CAGR 8.1% |
 | AX | worth reading | 85% | 76% | FCF ÷ net income (3y) = 63% (need ≥ 80%) |
 | TXO | worth reading | 85% | 52% | diluted share count +10.0%/yr over 5 years (need ≤ +2%) |
-| HIT | worth reading | 85% | 52% | median daily dollar volume 44,544 (need ≥ 50,000) |
+| HIT | worth reading | 85% | 52% | median daily dollar volume 43,818 (need ≥ 50,000) |
 | BRCB | insufficient data | 85% | 44% | net debt ÷ EBITDA = 7.57x (need ≤ 1.50x) |
 | PAYS | worth reading | 85% | 72% | interest coverage after a 30% revenue decline = -112.0x (need ≥ 3.0x) |
 | MTUS | worth reading | 85% | 72% | interest coverage after a 30% revenue decline = -19.1x (need ≥ 3.0x) |
@@ -26643,7 +26738,7 @@ it wanted to.
 | ROOT | worth reading | 84% | 56% | revenue CAGR 9.5% |
 | MSGK | worth reading | 84% | 56% | revenue CAGR 35.2% |
 | ODD | worth reading | 84% | 80% | ROIC avg 17.1%, min 8.6% over 3y (need avg ≥ 15% and min ≥ 10%) |
-| EGP | worth reading | 84% | 72% | PEG 3.01 (P/E 51.4 ÷ EPS growth 17%); need ≤ 1.5 |
+| EGP | worth reading | 84% | 72% | PEG 3.14 (P/E 53.6 ÷ EPS growth 17%); need ≤ 1.5 |
 | ZION | worth reading | 84% | 72% | revenue CAGR 7.8% |
 | PGC | worth reading | 84% | 72% | revenue CAGR 6.6% |
 | NMIH | worth reading | 84% | 72% | revenue CAGR 10.1% |
@@ -26711,6 +26806,7 @@ it wanted to.
 | YRD | worth reading | 79% | 68% | diluted EPS CAGR -64.3% (need ≥ 12%) |
 | EBC | worth reading | 79% | 68% | revenue CAGR -20.8% |
 | VTS | worth reading | 79% | 64% | ROIC avg 15.8%, min 5.0% over 3y (need avg ≥ 15% and min ≥ 10%) |
+| FCFS | worth reading | 79% | 76% | revenue CAGR 8.7% |
 | LMB | worth reading | 79% | 100% | revenue CAGR 1.7% |
 | KAI | worth reading | 79% | 100% | ROIC avg 11.0%, min 8.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | VTSI | worth reading | 79% | 100% | FCF ÷ net income (3y) = -5% (need ≥ 80%) |
@@ -26774,7 +26870,7 @@ it wanted to.
 | SCOR | worth reading | 76% | 72% | ROIC avg -28.9%, min -61.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | BYRN | worth reading | 76% | 72% | ROIC avg -1.9%, min -24.1% over 3y (need avg ≥ 15% and min ≥ 10%) |
 | HRMY | worth reading | 76% | 80% | revenue CAGR 53.9% |
-| TRNO | worth reading | 76% | 72% | PEG 2.98 (P/E 47.0 ÷ EPS growth 16%); need ≤ 1.5 |
+| TRNO | worth reading | 76% | 72% | PEG 3.07 (P/E 48.5 ÷ EPS growth 16%); need ≤ 1.5 |
 | WTFC | worth reading | 76% | 72% | revenue CAGR 9.0% |
 | OPXS | worth reading | 76% | 88% | ROIC avg 16.5%, min -3.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | ARRY | worth reading | 76% | 96% | ROIC avg 9.9%, min -3.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -26839,6 +26935,7 @@ it wanted to.
 | REXR | borderline | 73% | 72% | 1,400,883,000 due within 3 years vs 1,338,615,000 of cash plus 3 years of current FCF |
 | RMR | borderline | 73% | 72% | revenue CAGR -31.6% |
 | SBLK | borderline | 73% | 92% | ROIC avg 19.8%, min 4.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
+| ROAD | borderline | 73% | 92% | ROIC avg 5.5%, min 3.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | NNN | borderline | 73% | 84% | ROIC avg 8.7%, min 7.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | NTWK | borderline | 73% | 72% | ROIC avg -1.0%, min -37.8% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | PRPO | borderline | 73% | 72% | ROIC avg -66.3%, min -96.6% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -26869,7 +26966,6 @@ it wanted to.
 | AIRO | insufficient data | 72% | 44% | interest coverage after a 30% revenue decline = -9.0x (need ≥ 3.0x) |
 | VRSN | borderline | 72% | 88% | revenue CAGR 5.7% |
 | AWI | borderline | 72% | 88% | return on incremental invested capital -8.0% (need ≥ 15%) |
-| SPH | borderline | 72% | 88% | revenue CAGR 8.9% |
 | GHI | borderline | 72% | 56% | FCF ÷ net income (3y) = 36% (need ≥ 80%) |
 | TRDA | borderline | 72% | 56% | ROIC avg -1.9%, min -30.3% over 3y (need avg ≥ 15% and min ≥ 10%) |
 | SMA | borderline | 72% | 68% | ROIC avg 7.9%, min -5.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -26917,7 +27013,6 @@ it wanted to.
 | IIPR | borderline | 70% | 84% | ROIC avg 15.7%, min 6.3% over 4y (need avg ≥ 15% and min ≥ 10%) |
 | MKTX | borderline | 70% | 84% | return on incremental invested capital 11.5% (need ≥ 15%) |
 | RNGR | borderline | 70% | 84% | ROIC avg 0.4%, min -13.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
-| EDUC | borderline | 70% | 64% | revenue CAGR -37.8% |
 | PRSU | borderline | 70% | 64% | revenue CAGR -5.5% |
 | OSPN | borderline | 70% | 64% | ROIC avg -8.3%, min -19.0% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | NTGR | borderline | 70% | 64% | ROIC avg 1.7%, min -16.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -26973,6 +27068,7 @@ it wanted to.
 | GSG | borderline | 68% | 52% | revenue CAGR 141.3% |
 | EPRT | borderline | 68% | 88% | ROIC avg 3.1%, min 2.1% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | PEBO | borderline | 68% | 88% | ROIC avg 7.8%, min 5.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
+| MNRO | borderline | 68% | 88% | ROIC avg 7.6%, min 6.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | FHI | borderline | 68% | 88% | return on incremental invested capital 5.8% (need ≥ 15%) |
 | STHO | borderline | 68% | 56% | revenue CAGR -32.8% |
 | TLN | borderline | 68% | 56% | ROIC avg 1.6%, min -4.1% over 3y (need avg ≥ 15% and min ≥ 10%) |
@@ -26987,7 +27083,6 @@ it wanted to.
 | ALRM | borderline | 68% | 84% | revenue CAGR 12.6% |
 | ARHS | borderline | 68% | 84% | revenue CAGR 36.4% |
 | SITC | borderline | 68% | 76% | revenue CAGR -46.7% |
-| VICR | borderline | 67% | 92% | ROIC avg 11.6%, min 5.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | SPSC | borderline | 67% | 92% | diluted EPS CAGR 11.8% (need ≥ 12%) |
 | EVI | borderline | 67% | 96% | ROIC avg 4.9%, min 2.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | LOVE | borderline | 67% | 96% | ROIC avg 17.7%, min -42.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -27037,6 +27132,7 @@ it wanted to.
 | SDGR | borderline | 67% | 60% | diluted share count +7.7%/yr over 5 years (need ≤ +2%) |
 | CGTL | borderline | 67% | 60% | stock-based comp ÷ revenue = 28.3% (need ≤ 10.0%) |
 | WRBY | borderline | 67% | 60% | diluted share count +22.3%/yr over 5 years (need ≤ +2%) |
+| SYM | borderline | 67% | 60% | revenue CAGR 92.2% |
 | GRDN | insufficient data | 67% | 48% | interest coverage after a 30% revenue decline = -41.6x (need ≥ 3.0x) |
 | MIAX | insufficient data | 67% | 48% | interest coverage after a 30% revenue decline = -3.9x (need ≥ 3.0x) |
 | WBI | insufficient data | 67% | 48% | net debt ÷ EBITDA = 6.52x (need ≤ 1.50x) |
@@ -27108,11 +27204,13 @@ it wanted to.
 | AMTD | borderline | 64% | 56% | FCF ÷ net income (3y) = 31% (need ≥ 80%) |
 | WWW | borderline | 64% | 76% | ROIC avg 7.8%, min -8.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | SILC | borderline | 64% | 76% | ROIC avg 2.4%, min -25.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
+| VREX | borderline | 64% | 76% | ROIC avg 4.2%, min -3.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | ANIK | borderline | 64% | 76% | ROIC avg 0.8%, min -14.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | BTMD | borderline | 64% | 76% | revenue CAGR 12.3% |
 | APAM | borderline | 64% | 84% | return on incremental invested capital -1.7% (need ≥ 15%) |
 | GDHG | borderline | 64% | 84% | return on incremental invested capital -30.9% (need ≥ 15%) |
 | PRDO | borderline | 64% | 84% | return on incremental invested capital 13.8% (need ≥ 15%) |
+| LEDS | borderline | 64% | 72% | ROIC avg -55.3%, min -84.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | AIFU | borderline | 64% | 72% | ROIC avg 11.2%, min -18.4% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | NPKI | borderline | 64% | 72% | ROIC avg -1.2%, min -10.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | PBYI | borderline | 64% | 72% | ROIC avg 332.7%, min -78.6% over 4y (need avg ≥ 15% and min ≥ 10%) |
@@ -27185,11 +27283,9 @@ it wanted to.
 | VIRT | borderline | 62% | 68% | revenue CAGR -8.8% |
 | IBKR | borderline | 62% | 68% | revenue CAGR 6.6% |
 | PSTL | borderline | 62% | 88% | ROIC avg 2.3%, min 0.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
-| MNRO | borderline | 62% | 88% | ROIC avg 7.6%, min 6.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | RBC | borderline | 62% | 100% | ROIC avg 7.6%, min 3.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | HAE | borderline | 62% | 100% | ROIC avg 7.0%, min 4.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | NOVT | borderline | 62% | 100% | ROIC avg 8.0%, min 6.1% over 5y (need avg ≥ 15% and min ≥ 10%) |
-| JBI | borderline | 62% | 100% | ROIC avg 14.1%, min 10.0% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | ATMU | borderline | 62% | 100% | return on incremental invested capital 4.8% (need ≥ 15%) |
 | MEI | borderline | 62% | 80% | ROIC avg 7.7%, min -9.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | FLWS | borderline | 62% | 80% | ROIC avg 8.1%, min -5.1% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -27212,6 +27308,7 @@ it wanted to.
 | CVEO | borderline | 61% | 76% | ROIC avg -3.7%, min -25.8% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | ONT | borderline | 61% | 76% | ROIC avg -6.3%, min -12.4% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | HIW | borderline | 61% | 80% | revenue CAGR 4.2% |
+| VICR | borderline | 61% | 92% | ROIC avg 11.6%, min 5.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | DTI | borderline | 61% | 92% | revenue CAGR 9.2% |
 | FLYW | borderline | 61% | 56% | revenue CAGR 45.2% |
 | KPLT | borderline | 61% | 56% | revenue CAGR -6.6% |
@@ -27272,6 +27369,7 @@ it wanted to.
 | CLDT | borderline | 59% | 68% | ROIC avg 1.1%, min -3.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | TALO | borderline | 59% | 68% | ROIC avg 13.2%, min -16.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | BTOC | borderline | 59% | 68% | ROIC avg 100.9%, min -53.4% over 3y (need avg ≥ 15% and min ≥ 10%) |
+| EDUC | borderline | 59% | 64% | revenue CAGR -37.8% |
 | MTRX | borderline | 59% | 64% | ROIC avg -25.5%, min -46.8% over 4y (need avg ≥ 15% and min ≥ 10%) |
 | GSIT | borderline | 59% | 64% | ROIC avg -30.1%, min -42.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | RSSS | borderline | 59% | 64% | revenue CAGR 14.2% |
@@ -27285,7 +27383,6 @@ it wanted to.
 | LTC | borderline | 59% | 84% | ROIC avg 5.2%, min 2.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | SAMG | borderline | 59% | 84% | return on incremental invested capital 13.6% (need ≥ 15%) |
 | MNSB | borderline | 59% | 52% | revenue CAGR -4.0% |
-| VREX | borderline | 59% | 80% | ROIC avg 4.2%, min -3.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | KEQU | borderline | 59% | 80% | ROIC avg 10.3%, min -5.4% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | LCUT | borderline | 59% | 80% | ROIC avg 5.0%, min -7.6% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | VRA | borderline | 59% | 80% | ROIC avg -3.5%, min -43.4% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -27361,6 +27458,7 @@ it wanted to.
 | FBNC | borderline | 57% | 72% | revenue CAGR 13.8% |
 | WD | borderline | 57% | 72% | diluted EPS CAGR -25.6% (need ≥ 12%) |
 | ALLY | borderline | 57% | 72% | revenue CAGR 8.7% |
+| ALCO | borderline | 57% | 68% | ROIC avg -21.0%, min -97.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | LE | borderline | 57% | 68% | ROIC avg 2.5%, min -12.8% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | GH | borderline | 57% | 68% | ROIC avg -256.8%, min -644.8% over 3y (need avg ≥ 15% and min ≥ 10%) |
 | ZJK | borderline | 57% | 68% | return on incremental invested capital -67.2% (need ≥ 15%) |
@@ -27392,6 +27490,7 @@ it wanted to.
 | STAG | borderline | 56% | 68% | revenue CAGR 13.6% |
 | DSGR | borderline | 56% | 88% | ROIC avg 6.3%, min 2.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | DGII | borderline | 56% | 100% | ROIC avg 5.0%, min 1.4% over 5y (need avg ≥ 15% and min ≥ 10%) |
+| JBI | borderline | 56% | 100% | ROIC avg 14.1%, min 10.0% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | AD | borderline | 56% | 88% | ROIC avg 1.7%, min -2.0% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | HBB | borderline | 56% | 88% | return on incremental invested capital 13.8% (need ≥ 15%) |
 | FORR | borderline | 56% | 88% | ROIC avg 5.5%, min -10.6% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -27461,7 +27560,6 @@ it wanted to.
 | SYNA | not yet | 50% | 92% | ROIC avg 13.0%, min -4.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | AWX | not yet | 50% | 84% | ROIC avg 1.2%, min 0.1% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | IH | not yet | 50% | 76% | revenue CAGR -6.9% |
-| LEDS | not yet | 50% | 68% | ROIC avg -42.9%, min -54.8% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | BQ | not yet | 50% | 68% | ROIC avg -74.0%, min -197.0% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | ARKR | not yet | 50% | 68% | ROIC avg -0.3%, min -20.4% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | PTRN | insufficient data | 50% | 36% | interest coverage after a 30% revenue decline = -3866.0x (need ≥ 3.0x) |
@@ -27470,6 +27568,7 @@ it wanted to.
 | BSET | not yet | 49% | 80% | ROIC avg 8.0%, min -8.8% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | LGND | not yet | 49% | 80% | ROIC avg 90.5%, min 0.4% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | TWI | not yet | 49% | 80% | ROIC avg 7.1%, min -4.0% over 5y (need avg ≥ 15% and min ≥ 10%) |
+| SPH | not yet | 49% | 80% | revenue CAGR 1.0% |
 | SPHR | not yet | 49% | 72% | ROIC avg -0.7%, min -5.4% over 3y (need avg ≥ 15% and min ≥ 10%) |
 | KC | not yet | 48% | 72% | ROIC avg -23.9%, min -36.8% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | HTT | not yet | 48% | 72% | ROIC avg -1.8%, min -8.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -27577,7 +27676,6 @@ it wanted to.
 | AIRG | not yet | 44% | 64% | ROIC avg -29.2%, min -38.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | VCYT | not yet | 44% | 64% | ROIC avg -14.6%, min -30.6% over 3y (need avg ≥ 15% and min ≥ 10%) |
 | NET | not yet | 44% | 64% | ROIC avg -23.5%, min -30.8% over 4y (need avg ≥ 15% and min ≥ 10%) |
-| PLCEQ | not yet | 44% | 60% | ROIC avg 4.2%, min -32.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | IVVD | insufficient data | 44% | 44% | ROIC avg -93.2%, min -129.2% over 3y (need avg ≥ 15% and min ≥ 10%) |
 | EQPT | insufficient data | 44% | 44% | net debt ÷ EBITDA = 3.93x (need ≤ 1.50x) |
 | ACU | not yet | 44% | 88% | ROIC avg 10.0%, min 4.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -27665,7 +27763,6 @@ it wanted to.
 | CUZ | not yet | 40% | 88% | ROIC avg 5.5%, min 5.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | TFX | not yet | 40% | 88% | ROIC avg 7.8%, min 3.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | NC | not yet | 40% | 88% | ROIC avg 8.5%, min -11.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
-| ROAD | not yet | 40% | 88% | ROIC avg 8.3%, min 3.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | LEU | not yet | 40% | 84% | revenue CAGR 9.0% |
 | LXFR | not yet | 40% | 84% | ROIC avg 8.6%, min 1.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | BDN | not yet | 40% | 72% | ROIC avg 6.3%, min -0.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -27694,9 +27791,9 @@ it wanted to.
 | PTLO | not yet | 39% | 72% | ROIC avg 7.8%, min 4.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | FOXF | not yet | 39% | 92% | ROIC avg 18.2%, min 8.7% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | SVC | not yet | 39% | 56% | net debt ÷ EBITDA = 7.40x (need ≤ 1.50x) |
+| CMP | not yet | 39% | 56% | ROIC avg 3.1%, min -7.1% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | GTY | not yet | 39% | 80% | ROIC avg 5.2%, min 4.4% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | PINE | not yet | 39% | 80% | ROIC avg 2.5%, min 0.4% over 5y (need avg ≥ 15% and min ≥ 10%) |
-| MERC | not yet | 39% | 76% | ROIC avg 5.7%, min -8.0% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | XBP | insufficient data | 39% | 44% | ROIC avg -6126.5%, min -9166.5% over 3y (need avg ≥ 15% and min ≥ 10%) |
 | LZ | not yet | 39% | 72% | revenue CAGR 12.0% |
 | UTZ | not yet | 39% | 72% | ROIC avg 0.9%, min 0.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -27742,7 +27839,6 @@ it wanted to.
 | AIV | not yet | 36% | 56% | ROIC avg 1.8%, min -0.9% over 4y (need avg ≥ 15% and min ≥ 10%) |
 | HTLD | not yet | 36% | 84% | ROIC avg 10.2%, min 3.1% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | RECT | not yet | 36% | 84% | ROIC avg 14.3%, min 8.3% over 3y (need avg ≥ 15% and min ≥ 10%) |
-| ALCO | not yet | 36% | 84% | ROIC avg 1.6%, min -11.8% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | AHRT | not yet | 36% | 88% | ROIC avg 3.2%, min 2.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | PRAA | not yet | 35% | 64% | ROIC avg 18.9%, min 7.9% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | SWIM | not yet | 35% | 76% | ROIC avg 3.9%, min -5.3% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -27793,7 +27889,6 @@ it wanted to.
 | DCO | not yet | 30% | 92% | ROIC avg 6.7%, min 3.8% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | IONQ | not yet | 30% | 56% | ROIC avg -119.6%, min -286.0% over 3y (need avg ≥ 15% and min ≥ 10%) |
 | SLQT | not yet | 30% | 72% | ROIC avg 5.2%, min -20.6% over 5y (need avg ≥ 15% and min ≥ 10%) |
-| CMP | not yet | 30% | 72% | ROIC avg 5.2%, min 3.2% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | ABTC | not yet | 30% | 68% | ROIC avg -50.9%, min -82.8% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | AEI | not yet | 30% | 68% | ROIC avg -6.8%, min -13.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
 | TCI | not yet | 30% | 72% | ROIC avg -0.9%, min -1.5% over 5y (need avg ≥ 15% and min ≥ 10%) |
@@ -27848,93 +27943,94 @@ it wanted to.
 | WHK | insufficient data | — | 8% | — |
 | SOBO | insufficient data | — | 8% | — |
 | ARXS | insufficient data | — | 8% | — |
+| ELMT | insufficient data | — | 8% | — |
 | MBGL | insufficient data | — | 8% | — |
 | JAN | insufficient data | — | 8% | — |
 | FFLY | insufficient data | — | 4% | — |
 
-## Excluded at the gates (755)
+## Excluded at the gates (754)
 
-- **UCFI** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-Q 2025-11-14 — JUDGMENT: 2-year recency window
-- **KG** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-Q 2025-08-11 — JUDGMENT: 2-year recency window
+- **UCFI** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-Q 2025-11-14 — JUDGMENT: 2-year recency window
+- **KG** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-Q 2025-08-11 — JUDGMENT: 2-year recency window
 - **FIGR** — 0.12: operations burn cash; financing covers 197% of the gap — funded by issuance, not by customers
 - **LIFE** — 0.12: operations burn cash; financing covers 200% of the gap — funded by issuance, not by customers
-- **HIVE** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-08-11, NT 10-K 2026-06-02 — JUDGMENT: 2-year recency window
-- **MGN** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 20-F 2026-04-30 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 132% of the gap — funded by issuance, not by customers
+- **HIVE** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-08-11, NT 10-K 2026-06-02 — JUDGMENT: 2-year recency window
+- **MGN** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 20-F 2026-04-30 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 132% of the gap — funded by issuance, not by customers
 - **ANTA** — 0.12: operations burn cash; financing covers 388% of the gap — funded by issuance, not by customers
 - **NSRX** — 0.12: operations burn cash; financing covers 103% of the gap — funded by issuance, not by customers
-- **INFQ** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-08-17 — JUDGMENT: 2-year recency window
-- **GVH** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 20-F 2026-01-28, NT 20-F 2025-01-31 — JUDGMENT: 2-year recency window
+- **INFQ** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-08-17 — JUDGMENT: 2-year recency window
+- **GVH** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 20-F 2026-01-28, NT 20-F 2025-01-31 — JUDGMENT: 2-year recency window
 - **MPU** — 0.12: operations burn cash; financing covers 107% of the gap — funded by issuance, not by customers
 - **BBNX** — 0.12: operations burn cash; financing covers 194% of the gap — funded by issuance, not by customers
 - **SLGB** — 0.12: operations burn cash; financing covers 82% of the gap — funded by issuance, not by customers
 - **PLBL** — 0.12: operations burn cash; financing covers 150% of the gap — funded by issuance, not by customers
 - **FBLA** — 0.12: operations burn cash; financing covers 3566% of the gap — funded by issuance, not by customers
 - **AMBQ** — 0.12: operations burn cash; financing covers 275% of the gap — funded by issuance, not by customers
-- **JLHL** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 20-F 2026-01-30 — JUDGMENT: 2-year recency window
-- **CASH** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 10-Q 2025-08-11, NT 10-Q 2025-05-12 — JUDGMENT: 2-year recency window
+- **JLHL** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 20-F 2026-01-30 — JUDGMENT: 2-year recency window
+- **CASH** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 10-Q 2025-08-11, NT 10-Q 2025-05-12 — JUDGMENT: 2-year recency window
 - **BBXIB** — 0.11: listed on OTC
 - **ROLR** — 0.12: operations burn cash; financing covers 234% of the gap — funded by issuance, not by customers
 - **LZMH** — 0.12: operations burn cash; financing covers 210% of the gap — funded by issuance, not by customers
 - **ALAB** — 0.12: operations burn cash; financing covers 311% of the gap — funded by issuance, not by customers
-- **MGTE** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-K 2025-03-31 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
-- **MNTK** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-11-10 — JUDGMENT: 2-year recency window
-- **LHAI** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-Q 2025-05-15 — JUDGMENT: 2-year recency window
-- **SOAR** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-11-17, NT 10-Q 2024-11-14 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 94% of the gap — funded by issuance, not by customers
-- **GRUSF** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-K 2026-03-30, NT 20-F 2024-03-01, NT 20-F 2023-03-01, NT 20-F 2022-03-01 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
-- **ITXP** — 0.11: listed on OTC; 0.12: pre-revenue
+- **MGTE** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-K 2025-03-31 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
+- **MNTK** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-11-10 — JUDGMENT: 2-year recency window
+- **LHAI** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-Q 2025-05-15 — JUDGMENT: 2-year recency window
+- **SOAR** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-11-17, NT 10-Q 2024-11-14 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 94% of the gap — funded by issuance, not by customers
+- **GRUSF** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-K 2026-03-30, NT 20-F 2024-03-01, NT 20-F 2023-03-01, NT 20-F 2022-03-01 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
 - **AISP** — 0.12: operations burn cash; financing covers 179% of the gap — funded by issuance, not by customers
 - **SDSYA** — 0.11: listed on OTC
 - **PONY** — 0.12: operations burn cash; financing covers 104% of the gap — funded by issuance, not by customers
-- **RCT** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 20-F 2026-04-30, NT 20-F 2025-04-30 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 97% of the gap — funded by issuance, not by customers
-- **KLNG** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 10-Q 2025-05-15, NT 10-K 2025-03-31, NT 10-K 2019-04-01, NT 10-Q 2011-05-17 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
-- **TRUG** — 0.6: 4 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-05-15, NT 10-K 2026-03-31, NT 10-Q 2025-08-15, NT 10-K 2025-03-31 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 1312% of the gap — funded by issuance, not by customers
+- **RCT** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 20-F 2026-04-30, NT 20-F 2025-04-30 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 97% of the gap — funded by issuance, not by customers
+- **KLNG** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 10-Q 2025-05-15, NT 10-K 2025-03-31, NT 10-K 2019-04-01, NT 10-Q 2011-05-17 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
+- **TRUG** — 0.6: 4 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-05-15, NT 10-K 2026-03-31, NT 10-Q 2025-08-15, NT 10-K 2025-03-31 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 1312% of the gap — funded by issuance, not by customers
 - **IBTA** — 0.12: operations burn cash; financing covers 226% of the gap — funded by issuance, not by customers
 - **URGN** — 0.12: operations burn cash; financing covers 157% of the gap — funded by issuance, not by customers
 - **TTSH** — 0.11: listed on OTC
-- **LNZA** — 0.6: 4 late-filing notice(s) since 2024-11-22: NT 10-Q 2025-11-17, NT 10-Q 2025-08-15, NT 10-Q 2025-05-09, NT 10-K 2025-04-01 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 84% of the gap — funded by issuance, not by customers
+- **LNZA** — 0.6: 4 late-filing notice(s) since 2024-11-29: NT 10-Q 2025-11-17, NT 10-Q 2025-08-15, NT 10-Q 2025-05-09, NT 10-K 2025-04-01 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 84% of the gap — funded by issuance, not by customers
 - **BFRI** — 0.12: operations burn cash; financing covers 73% of the gap — funded by issuance, not by customers
-- **PNRG** — 0.6: 6 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-05-14, NT 10-K 2026-04-01, NT 10-Q 2025-11-14, NT 10-Q 2025-08-15 — JUDGMENT: 2-year recency window
-- **TH** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 10-Q 2025-05-08, NT 10-K 2025-03-11 — JUDGMENT: 2-year recency window
+- **PNRG** — 0.6: 6 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-05-14, NT 10-K 2026-04-01, NT 10-Q 2025-11-14, NT 10-Q 2025-08-15 — JUDGMENT: 2-year recency window
+- **TH** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 10-Q 2025-05-08, NT 10-K 2025-03-11 — JUDGMENT: 2-year recency window
 - **CODQL** — 0.11: listed on OTC
-- **SVA** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 20-F 2026-04-30, NT 20-F 2025-04-29, NT 20-F/A 2018-05-08, NT 20-F 2018-04-30 — JUDGMENT: 2-year recency window
+- **SVA** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 20-F 2026-04-30, NT 20-F 2025-04-29, NT 20-F/A 2018-05-08, NT 20-F 2018-04-30 — JUDGMENT: 2-year recency window
 - **NXB** — 0.12: operations burn cash; financing covers 118% of the gap — funded by issuance, not by customers
 - **FTCO** — 0.11: listed on OTC
-- **ZYBT** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 20-F 2025-04-29 — JUDGMENT: 2-year recency window
-- **FLUX** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-Q 2025-02-14, NT 10-Q 2024-11-15, NT 10-K 2024-09-30 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 89% of the gap — funded by issuance, not by customers
-- **GNE** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-05-12, NT 10-K 2026-03-16, NT 10-K 2019-03-19 — JUDGMENT: 2-year recency window
+- **ZYBT** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 20-F 2025-04-29 — JUDGMENT: 2-year recency window
+- **FLUX** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-Q 2025-02-14, NT 10-Q 2024-11-15, NT 10-K 2024-09-30 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 89% of the gap — funded by issuance, not by customers
+- **GNE** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-05-12, NT 10-K 2026-03-16, NT 10-K 2019-03-19 — JUDGMENT: 2-year recency window
 - **PLNH** — 0.11: listed on OTC; 0.12: operations burn cash; financing covers 56% of the gap — funded by issuance, not by customers
-- **PREM** — 0.6: 4 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-11-16, NT 10-K 2026-03-31, NT 10-Q 2025-08-15, NT 10-K 2025-03-31 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
-- **IAUX** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-K 2025-04-01 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 93% of the gap — funded by issuance, not by customers
-- **FIP** — 0.6: 4 late-filing notice(s) since 2024-11-22: NT 10-K 2026-03-03, NT 10-Q 2025-08-12, NT 10-Q 2025-05-13, NT 10-K 2025-03-04 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 1389% of the gap — funded by issuance, not by customers
+- **PREM** — 0.6: 4 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-11-16, NT 10-K 2026-03-31, NT 10-Q 2025-08-15, NT 10-K 2025-03-31 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
+- **IAUX** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-K 2025-04-01 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 93% of the gap — funded by issuance, not by customers
+- **FIP** — 0.6: 4 late-filing notice(s) since 2024-11-29: NT 10-K 2026-03-03, NT 10-Q 2025-08-12, NT 10-Q 2025-05-13, NT 10-K 2025-03-04 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 1389% of the gap — funded by issuance, not by customers
 - **LEEEF** — 0.11: listed on OTC; 0.12: operations burn cash; financing covers 346% of the gap — funded by issuance, not by customers
-- **ESEA** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 20-F 2025-04-30 — JUDGMENT: 2-year recency window
+- **ESEA** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 20-F 2025-04-30 — JUDGMENT: 2-year recency window
 - **NLCP** — 0.11: listed on OTC
 - **UTGN** — 0.11: listed on OTC
-- **QXL** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-11-16, NT 10-Q 2025-08-14, NT 10-Q 2024-11-12, NT 10-Q 2024-05-15 — JUDGMENT: 2-year recency window
+- **QXL** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-11-16, NT 10-Q 2025-08-14, NT 10-Q 2024-11-12, NT 10-Q 2024-05-15 — JUDGMENT: 2-year recency window
 - **REAL** — 0.12: operations burn cash; financing covers 87% of the gap — funded by issuance, not by customers
-- **CURR** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 10-Q 2025-05-14, NT 10-K 2025-03-31, NT 10-Q 2024-11-14, NT 10-Q 2024-08-15 — JUDGMENT: 2-year recency window
-- **ICTSF** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 20-F 2025-04-25, NT 20-F 2024-04-26, NT 20-F 2023-04-24, NT 20-F 2022-04-27 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
-- **ORRF** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-K 2025-03-18 — JUDGMENT: 2-year recency window
-- **WYY** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-K 2025-03-31 — JUDGMENT: 2-year recency window
+- **CURR** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 10-Q 2025-05-14, NT 10-K 2025-03-31, NT 10-Q 2024-11-14, NT 10-Q 2024-08-15 — JUDGMENT: 2-year recency window
+- **ICTSF** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 20-F 2025-04-25, NT 20-F 2024-04-26, NT 20-F 2023-04-24, NT 20-F 2022-04-27 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
+- **ORRF** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-K 2025-03-18 — JUDGMENT: 2-year recency window
+- **WYY** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-K 2025-03-31 — JUDGMENT: 2-year recency window
 - **KEEL** — 0.12: operations burn cash; financing covers 83% of the gap — funded by issuance, not by customers
 - **KURA** — 0.12: pre-revenue
 - **GOSS** — 0.12: pre-revenue
-- **ELWT** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-08-14 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 92% of the gap — funded by issuance, not by customers
+- **ELWT** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-08-14 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 92% of the gap — funded by issuance, not by customers
 - **BUR** — 0.12: operations burn cash; financing covers 93% of the gap — funded by issuance, not by customers
 - **MRP** — 0.12: operations burn cash; financing covers 100% of the gap — funded by issuance, not by customers
 - **CMDB** — 0.12: pre-revenue
 - **MLCI** — 0.12: operations burn cash; financing covers 201% of the gap — funded by issuance, not by customers
 - **NOBH** — 0.11: listed on OTC
-- **KRMN** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 10-K 2026-04-01, NT 10-K 2025-04-01 — JUDGMENT: 2-year recency window
+- **KRMN** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 10-K 2026-04-01, NT 10-K 2025-04-01 — JUDGMENT: 2-year recency window
 - **CBLL** — 0.12: operations burn cash; financing covers 302% of the gap — funded by issuance, not by customers
 - **MYO** — 0.12: operations burn cash; financing covers 158% of the gap — funded by issuance, not by customers
-- **DCM** — 0.6: 6 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-11-16, NT 10-K 2026-06-29, NT 10-Q 2026-02-13, NT 10-Q 2025-11-13 — JUDGMENT: 2-year recency window
+- **DCM** — 0.6: 6 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-11-16, NT 10-K 2026-06-29, NT 10-Q 2026-02-13, NT 10-Q 2025-11-13 — JUDGMENT: 2-year recency window
 - **RNAC** — 0.12: operations burn cash; financing covers 154% of the gap — funded by issuance, not by customers
-- **QDMI** — 0.6: 1 late-filing notice(s) since 2024-11-22: NT 10-K 2025-07-01, NT 10-Q 2024-08-15, NT 10-K 2021-06-30, NT 10-Q 2021-02-17 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
+- **QDMI** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-K 2025-07-01, NT 10-Q 2024-08-15, NT 10-K 2021-06-30, NT 10-Q 2021-02-17 — JUDGMENT: 2-year recency window; 0.11: listed on OTC
 - **SPCB** — 0.12: operations burn cash; financing covers 174% of the gap — funded by issuance, not by customers
-- **CNTY** — 0.6: 2 late-filing notice(s) since 2024-11-22: NT 10-Q 2026-11-16, NT 10-Q 2025-11-10 — JUDGMENT: 2-year recency window
+- **CNTY** — 0.6: 2 late-filing notice(s) since 2024-11-29: NT 10-Q 2026-11-16, NT 10-Q 2025-11-10 — JUDGMENT: 2-year recency window
 - **TEM** — 0.12: operations burn cash; financing covers 96% of the gap — funded by issuance, not by customers
-- _…and 675 more_
+- **MUX** — 0.6: 1 late-filing notice(s) since 2024-11-29: NT 10-K 2026-03-17, NT 10-Q 2022-08-09 — JUDGMENT: 2-year recency window; 0.12: operations burn cash; financing covers 274% of the gap — funded by issuance, not by customers
+- _…and 674 more_
 
 ---
 
